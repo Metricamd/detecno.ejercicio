@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:300;src:url(poppins-latin-300-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:500;src:url(poppins-latin-500-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(poppins-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(poppins-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#14254A;--brand:#2C4B95;--cyan:#22C3F0;}
+body{width:1080px;height:1620px;overflow:hidden;font-family:Poppins,sans-serif;background:#E1E5ED}
+.stage{position:relative;width:1080px;height:1620px;overflow:hidden}
+.photo{position:absolute;left:0;top:-40px;width:1080px;height:1620px;background:url(fixed.png) center top/cover}
+.topfade{position:absolute;left:0;top:0;width:100%;height:480px;background:linear-gradient(#E3E7EE 0%,#E3E7EE 30%,rgba(227,231,238,.85) 60%,rgba(227,231,238,0) 100%)}
+.botfade{position:absolute;left:0;bottom:0;width:100%;height:620px;background:linear-gradient(rgba(12,24,50,0) 0%,rgba(12,24,50,.8) 40%,#0B1730 72%)}
+.head{position:absolute;left:72px;right:72px;top:58px;display:flex;justify-content:space-between;align-items:center}
+.logo{height:40px}
+.pill{display:flex;align-items:center;gap:10px;background:var(--navy);color:#fff;border-radius:999px;padding:11px 22px;font-weight:600;font-size:17px;letter-spacing:.14em}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+.title{position:absolute;left:72px;right:72px;top:150px}
+.kicker{font-weight:600;font-size:20px;letter-spacing:.16em;color:var(--brand);text-transform:uppercase;margin-bottom:10px}
+h1{font-weight:800;font-size:82px;line-height:.98;letter-spacing:-.025em;color:var(--navy)}
+h1 span{background:linear-gradient(90deg,#2C4B95,#1AA6DA);-webkit-background-clip:text;color:transparent}
+h2{margin-top:20px;font-weight:500;font-size:29px;line-height:1.28;color:#24345C;max-width:900px}
+h2 b{font-weight:700;color:var(--brand)}
+.bottom{position:absolute;left:60px;right:60px;bottom:56px}
+.sub{color:#E6EEFA;font-weight:400;font-size:23px;line-height:1.42;margin:0 12px 26px;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.sub b{color:#7FE1FF;font-weight:600}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{position:relative;border-radius:24px;padding:22px 26px;background:rgba(255,255,255,.08);border:1px solid rgba(130,220,255,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 0 1px rgba(255,255,255,.04) inset,0 20px 50px rgba(0,0,0,.35),0 0 30px rgba(34,195,240,.12)}
+.opt{font-size:15px;font-weight:600;letter-spacing:.16em;color:var(--cyan);margin-bottom:8px}
+.day{color:#fff;font-weight:700;font-size:30px;line-height:1.1}
+.date{color:#fff;font-weight:300;font-size:22px;margin-top:2px}
+.time{margin-top:12px;display:flex;align-items:center;gap:8px;color:#CFE6F5;font-size:19px;font-weight:500}
+.time svg{flex:none}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;padding:0 6px}
+.cta{background:linear-gradient(90deg,#22C3F0,#2C7BE5);color:#fff;font-weight:700;font-size:21px;letter-spacing:.04em;padding:15px 30px;border-radius:999px;box-shadow:0 10px 30px rgba(34,195,240,.35)}
+.tz{color:#9DB3D3;font-size:17px;font-weight:400;text-align:right;line-height:1.35}
+.tz b{color:#fff;font-weight:600}
+</style></head><body><div class="stage">
+<div class="photo"></div><div class="topfade"></div><div class="botfade"></div>
+<div class="head"><img class="logo" src="logo.png"><div class="pill"><i></i>WEBINAR EN VIVO</div></div>
+<div class="title">
+ <div class="kicker">Te invitamos</div>
+ <h1>Blindaje Laboral<br>y Fiscal <span>2027</span></h1>
+ <h2>Cómo conectar el <b>control de asistencia</b>, la <b>nómina</b> y el <b>time&nbsp;stamping</b> sin fricciones.</h2>
+</div>
+<div class="bottom">
+ <p class="sub">Asegura la <b>validez legal</b> de tus registros de jornada, <b>automatiza</b> tus incidencias y <b>evita multas</b> ante las nuevas exigencias de fiscalización en México.</p>
+ <div class="dates">
+  <div class="card"><div class="opt">OPCIÓN A</div><div class="day">Martes 9</div><div class="date">de febrero de 2027</div>
+   <div class="time"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C3F0" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10:00 – 11:00 a. m.</div></div>
+  <div class="card"><div class="opt">OPCIÓN B</div><div class="day">Jueves 25</div><div class="date">de febrero de 2027</div>
+   <div class="time"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22C3F0" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>11:00 a. m. – 12:00 p. m.</div></div>
+ </div>
+ <div class="foot"><div class="cta">Regístrate ahora →</div><div class="tz">Hora del Centro de México<br><b>detecno.com</b></div></div>
+</div>
+</div></body></html>
