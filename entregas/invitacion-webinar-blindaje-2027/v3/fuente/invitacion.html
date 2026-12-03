@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:300;src:url(poppins-latin-300-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:500;src:url(poppins-latin-500-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(poppins-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(poppins-latin-800-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:800;src:url(barlow-latin-800-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:900;src:url(barlow-latin-900-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;src:url(barlow-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#030F27;--cy:#38D3FF;--bl:#3C6BFF}
+body{width:1080px;height:1620px;overflow:hidden;font-family:Poppins,sans-serif;background:var(--bg)}
+.stage{position:relative;width:1080px;height:1620px;overflow:hidden;
+ background:radial-gradient(700px 500px at 90% 8%,rgba(60,107,255,.28),transparent 70%),radial-gradient(600px 500px at 0% 60%,rgba(56,211,255,.14),transparent 70%),var(--bg)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,255,.06) 1px,transparent 1px);background-size:60px 60px;-webkit-mask-image:radial-gradient(800px 700px at 70% 20%,#000,transparent 75%)}
+.head{position:absolute;left:72px;right:72px;top:64px;display:flex;justify-content:space-between;align-items:center}
+.logo{height:36px}
+.tag{display:flex;align-items:center;gap:12px;padding:12px 24px 12px 20px;border-radius:999px;border:1.5px solid rgba(56,211,255,.55);background:rgba(56,211,255,.08);color:#fff;font-family:Barlow;font-weight:800;font-size:22px;letter-spacing:.22em}
+.tag i{width:12px;height:12px;border-radius:50%;background:#FF3B5C;box-shadow:0 0 0 5px rgba(255,59,92,.22),0 0 14px #FF3B5C}
+.title{position:absolute;left:68px;top:150px;right:60px}
+.t1{font-family:Barlow;font-weight:900;font-size:176px;line-height:.86;letter-spacing:-.01em;color:#fff;text-transform:uppercase}
+.t2{font-family:Barlow;font-weight:900;font-size:92px;line-height:.95;text-transform:uppercase;letter-spacing:.005em;background:linear-gradient(90deg,#38D3FF 0%,#5B8CFF 60%,#8A7BFF 100%);-webkit-background-clip:text;color:transparent;margin-top:6px}
+.yr{position:absolute;right:58px;top:252px;font-family:Barlow;font-weight:900;font-size:150px;line-height:1;color:transparent;-webkit-text-stroke:2.5px rgba(56,211,255,.9);text-shadow:0 0 30px rgba(56,211,255,.35);transform:rotate(-90deg) translate(0,0);transform-origin:right top;display:none}
+.tl{margin-top:26px;max-width:600px!important;font-weight:500;font-size:28px;line-height:1.35;color:#D5E1F7;max-width:900px;padding-left:22px;border-left:4px solid var(--cy)}
+.tl b{color:#fff;font-weight:700}
+.card{position:absolute;left:72px;right:72px;top:590px;height:610px;border-radius:36px;overflow:hidden;
+ background:url(n1.png) -150px -372px/1102px auto no-repeat,#061634;border:1.5px solid rgba(120,200,255,.35);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 60px rgba(56,160,255,.18)}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,15,39,0) 75%,rgba(3,15,39,.6) 100%)}
+.big{position:absolute;right:66px;top:388px;font-family:Barlow;font-weight:900;font-size:150px;line-height:1;color:transparent;-webkit-text-stroke:3px #38D3FF;text-shadow:0 0 26px rgba(56,211,255,.45);z-index:3;letter-spacing:-.01em}
+.sub{position:absolute;left:72px;right:72px;top:1228px;z-index:3;color:#B9C9E4;font-size:21px;line-height:1.42;font-weight:400}
+.sched{position:absolute;left:72px;right:72px;top:1330px;display:grid;grid-template-columns:190px 1fr;gap:20px;height:190px}
+.cal{border-radius:26px;overflow:hidden;background:#fff;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.cal .m{background:linear-gradient(90deg,#38D3FF,#3C6BFF);color:#fff;font-family:Barlow;font-weight:800;font-size:26px;letter-spacing:.18em;padding:10px 0}
+.cal .d{font-family:Barlow;font-weight:900;font-size:90px;line-height:.95;color:#0B1A3A;margin-top:4px}
+.cal .w{font-family:Barlow;font-weight:800;font-size:22px;letter-spacing:.2em;color:#3C6BFF}
+.right{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+.time{display:flex;align-items:center;gap:20px;border-radius:24px;padding:0 26px;background:rgba(255,255,255,.06);border:1.5px solid rgba(120,200,255,.3)}
+.time .ic{width:56px;height:56px;border-radius:16px;background:rgba(56,211,255,.14);display:grid;place-items:center;flex:none}
+.time .h{font-family:Barlow;font-weight:800;font-size:40px;color:#fff;letter-spacing:.01em;line-height:1}
+.time .z{font-size:17px;color:#9FB6DA;margin-top:4px}
+.cta{display:flex;align-items:center;justify-content:space-between;border-radius:24px;padding:0 30px;background:linear-gradient(90deg,#38D3FF,#3C6BFF);color:#fff;font-family:Barlow;font-weight:900;font-size:36px;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 14px 40px rgba(56,150,255,.45)}
+.foot{position:absolute;left:72px;right:72px;bottom:46px;display:flex;justify-content:space-between;color:#7F95BC;font-size:18px;font-weight:500;letter-spacing:.04em}
+.foot b{color:#fff;font-weight:600}
+</style></head><body><div class="stage"><div class="grid"></div>
+<div class="head"><img class="logo" src="logo-white.png"><div class="tag"><i></i>WEBINAR EN VIVO</div></div>
+<div class="title">
+ <div class="t1">Blindaje</div>
+ <div class="t2">Laboral y Fiscal</div>
+ <div class="tl">Cómo conectar el <b>control de asistencia</b>, la <b>nómina</b> y el <b>time&nbsp;stamping</b> sin fricciones.</div>
+</div>
+<div class="card"></div>
+<div class="big">2027</div>
+<div class="sub">Asegura la validez legal de tus registros de jornada, automatiza tus incidencias y evita multas ante las nuevas exigencias de fiscalización en México.</div>
+<div class="sched">
+ <div class="cal"><div class="m">FEB · 2027</div><div class="d">09</div><div class="w">MARTES</div></div>
+ <div class="right">
+  <div class="time"><div class="ic"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#38D3FF" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div>
+   <div><div class="h">10:00 – 11:00 a. m.</div><div class="z">Hora del Centro de México · En línea</div></div></div>
+  <div class="cta">Regístrate <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+ </div>
+</div>
+<div class="foot"><span></span><b>detecno.com</b></div>
+</div></body></html>
