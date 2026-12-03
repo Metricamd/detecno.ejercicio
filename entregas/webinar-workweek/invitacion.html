@@ -9,40 +9,96 @@
   @font-face { font-family: Barlow; src: url(barlow-latin-700-normal.woff2); font-weight: 700; }
   @font-face { font-family: Barlow; src: url(barlow-latin-800-normal.woff2); font-weight: 800; }
   @font-face { font-family: Mono; src: url(jetbrains-mono-latin-700-normal.woff2); font-weight: 700; }
-  :root { --navy: #1F3C88; --ink: #14234F; --cyan: #29B6F6; --muted: #4E5F8A; }
+  :root { --cyan: #29B6F6; --cyan2: #7FDBFF; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: 1080px; height: 1350px; }
-  body { font-family: Barlow, sans-serif; color: var(--ink); overflow: hidden; position: relative;
-         background: #F1F5FC url(fondo-magnific.jpg) center 62% / cover no-repeat; }
-  .wrap { position: absolute; inset: 0; padding: 78px 76px 64px; display: flex; flex-direction: column; }
-  .k { font-size: 84px; line-height: .98; font-weight: 800; letter-spacing: -0.03em; color: var(--navy); }
-  .k span { color: var(--cyan); }
-  h1 { margin-top: 18px; font-size: 46px; line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; color: var(--ink); max-width: 900px; }
-  h1 em { font-style: normal; color: var(--navy); background: linear-gradient(transparent 60%, #BFE8FC 60%, #BFE8FC 94%, transparent 94%); }
-  .sub { margin-top: 24px; font-size: 27px; line-height: 1.34; font-weight: 500; color: var(--muted); max-width: 900px; }
-  .bottom { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .field { background: rgba(255,255,255,.92); border-radius: 20px; border: 1px solid #D9E1F2; padding: 18px 22px;
-           display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(31,60,136,.10); }
-  .ico { width: 48px; height: 48px; border-radius: 12px; background: #E3F5FE; display: grid; place-items: center; flex: none; }
-  .ico svg { width: 26px; height: 26px; }
-  .lbl { font-family: Mono; font-size: 15px; letter-spacing: .1em; color: var(--muted); }
-  .blank { margin-top: 10px; height: 34px; width: 300px; border-bottom: 2px dashed #B8C3DD; }
+  html, body { width: 1080px; height: 1440px; }
+  body { font-family: Barlow, sans-serif; color: #fff; overflow: hidden; position: relative; background: #010A23; }
+  .bg { position: absolute; left: 0; top: 170px; width: 1080px; height: 1440px;
+        background: url(fondo-magnific-oscuro.jpg) center / cover no-repeat; }
+  .fade { position: absolute; left: 0; right: 0; top: 170px; height: 420px;
+          background: linear-gradient(#010A23, rgba(1,10,35,.85) 35%, rgba(1,10,35,0)); }
+  .glow { position: absolute; width: 900px; height: 900px; right: -380px; top: -420px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(41,182,246,.38), rgba(41,182,246,0) 65%); }
+  .glow2 { position: absolute; width: 700px; height: 700px; left: -360px; top: 280px; border-radius: 50%;
+           background: radial-gradient(circle, rgba(70,90,255,.22), rgba(70,90,255,0) 65%); }
+  .grid { position: absolute; inset: 0 0 auto 0; height: 760px; opacity: .22;
+          background-image: linear-gradient(rgba(127,219,255,.35) 1px, transparent 1px), linear-gradient(90deg, rgba(127,219,255,.35) 1px, transparent 1px);
+          background-size: 60px 60px; -webkit-mask-image: radial-gradient(ellipse 80% 70% at 70% 0%, #000 20%, transparent 75%); }
+
+  .wrap { position: absolute; inset: 0; padding: 72px 72px 60px; display: flex; flex-direction: column; }
+  .pill { align-self: flex-start; font-family: Mono; font-size: 19px; letter-spacing: .16em; color: var(--cyan2);
+          border: 1.5px solid rgba(127,219,255,.55); background: rgba(41,182,246,.12); padding: 11px 20px; border-radius: 999px;
+          display: flex; align-items: center; gap: 12px; }
+  .pill i { width: 11px; height: 11px; border-radius: 50%; background: #FF4D5E; box-shadow: 0 0 12px #FF4D5E; display: block; }
+
+  .k { margin-top: 34px; font-size: 118px; line-height: .9; font-weight: 800; letter-spacing: -0.035em; text-transform: uppercase; }
+  .k .l2 { display: flex; align-items: baseline; gap: 26px; }
+  .k .yr { font-size: 132px; background: linear-gradient(180deg, #CFF3FF 0%, #29B6F6 55%, #1E6BFF 100%);
+           -webkit-background-clip: text; background-clip: text; color: transparent;
+           filter: drop-shadow(0 0 28px rgba(41,182,246,.65)); }
+  h1 { margin-top: 30px; font-size: 40px; line-height: 1.15; font-weight: 600; color: #DCE8FF; max-width: 900px; letter-spacing: -0.005em; }
+  h1 b { color: #fff; font-weight: 800; }
+  h1 em { font-style: normal; color: var(--cyan2); font-weight: 800; }
+
+  .chips { margin-top: 38px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .chip { position: relative; border-radius: 22px; padding: 20px 20px 22px; background: linear-gradient(160deg, rgba(41,182,246,.20), rgba(20,40,110,.30));
+          border: 1.5px solid rgba(127,219,255,.40); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 18px 40px rgba(0,0,0,.35);
+          backdrop-filter: blur(14px); }
+  .chip .ic { width: 54px; height: 54px; border-radius: 15px; display: grid; place-items: center;
+              background: linear-gradient(145deg, #29B6F6, #1E5BFF); box-shadow: 0 0 24px rgba(41,182,246,.6); }
+  .chip .ic svg { width: 30px; height: 30px; }
+  .chip p { margin-top: 16px; font-size: 23px; line-height: 1.2; font-weight: 600; color: #DCE8FF; }
+  .chip p b { color: #fff; font-weight: 800; display: block; font-size: 26px; }
+
+  .bottom { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr 1.15fr; gap: 14px; align-items: stretch; }
+  .field { border-radius: 20px; padding: 16px 20px; background: rgba(4,16,52,.72); border: 1.5px solid rgba(127,219,255,.35);
+           backdrop-filter: blur(12px); }
+  .lbl { font-family: Mono; font-size: 16px; letter-spacing: .14em; color: var(--cyan2); display: flex; align-items: center; gap: 10px; }
+  .lbl svg { width: 22px; height: 22px; }
+  .blank { margin-top: 14px; height: 30px; border-bottom: 2px dashed rgba(127,219,255,.5); }
+  .cta { border-radius: 20px; display: flex; align-items: center; justify-content: center; gap: 14px;
+         font-size: 31px; font-weight: 800; color: #021033; background: linear-gradient(135deg, #8BE3FF, #29B6F6 55%, #1E8BFF);
+         box-shadow: 0 0 0 4px rgba(41,182,246,.25), 0 0 46px rgba(41,182,246,.75); }
+  .cta svg { width: 30px; height: 30px; }
+  body.layers .t { visibility: hidden; }
 </style>
 </head>
 <body>
+<div class="bg"></div><div class="fade"></div><div class="glow"></div><div class="glow2"></div><div class="grid"></div>
 <div class="wrap">
-  <div class="k">Blindaje Laboral<br>y Fiscal <span>2027:</span></div>
-  <h1>Cómo conectar el control de asistencia, la nómina y el <em>time stamping</em> sin fricciones.</h1>
-  <p class="sub">Asegura la validez legal de tus registros de jornada, automatiza tus incidencias y evita multas ante las nuevas exigencias de fiscalización en México.</p>
+  <div class="pill"><i></i><span class="t">WEBINAR EN VIVO</span></div>
+
+  <div class="k t">
+    <div>Blindaje Laboral</div>
+    <div class="l2"><span>y Fiscal</span><span class="yr">2027</span></div>
+  </div>
+  <h1 class="t">Cómo conectar el <b>control de asistencia</b>, la <b>nómina</b> y el <em>time stamping</em> sin fricciones.</h1>
+
+  <div class="chips">
+    <div class="chip">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+      <p class="t"><b>Validez legal</b>de tus registros de jornada</p>
+    </div>
+    <div class="chip">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+      <p class="t"><b>Incidencias</b>automatizadas, sin captura manual</p>
+    </div>
+    <div class="chip">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/><path d="M14.5 8.5h-3.2a1.8 1.8 0 000 3.6h1.4a1.8 1.8 0 010 3.6H9.5M12 7v1.5M12 15.7v1.3"/></svg></div>
+      <p class="t"><b>Evita multas</b>ante la nueva fiscalización en México</p>
+    </div>
+  </div>
+
   <div class="bottom">
     <div class="field">
-      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1F3C88" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
-      <div><div class="lbl">FECHA</div><div class="blank"></div></div>
+      <div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="#7FDBFF" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="t">FECHA</span></div>
+      <div class="blank"></div>
     </div>
     <div class="field">
-      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1F3C88" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-      <div><div class="lbl">HORARIO</div><div class="blank"></div></div>
+      <div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="#7FDBFF" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="t">HORARIO</span></div>
+      <div class="blank"></div>
     </div>
+    <div class="cta"><span class="t">Reserva tu lugar</span><svg viewBox="0 0 24 24" fill="none" stroke="#021033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
   </div>
 </div>
 </body>

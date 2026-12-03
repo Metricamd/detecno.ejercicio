@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Blindaje Laboral y Fiscal 2027</title>
+<style>
+  @font-face { font-family: Barlow; src: url(barlow-latin-500-normal.woff2); font-weight: 500; }
+  @font-face { font-family: Barlow; src: url(barlow-latin-600-normal.woff2); font-weight: 600; }
+  @font-face { font-family: Barlow; src: url(barlow-latin-700-normal.woff2); font-weight: 700; }
+  @font-face { font-family: Barlow; src: url(barlow-latin-800-normal.woff2); font-weight: 800; }
+  @font-face { font-family: Mono; src: url(jetbrains-mono-latin-700-normal.woff2); font-weight: 700; }
+  :root { --navy: #1F3C88; --ink: #14234F; --cyan: #29B6F6; --muted: #4E5F8A; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; }
+  body { font-family: Barlow, sans-serif; color: var(--ink); overflow: hidden; position: relative;
+         background: #F1F5FC url(fondo-magnific.jpg) center 62% / cover no-repeat; }
+  .wrap { position: absolute; inset: 0; padding: 78px 76px 64px; display: flex; flex-direction: column; }
+  .k { font-size: 84px; line-height: .98; font-weight: 800; letter-spacing: -0.03em; color: var(--navy); }
+  .k span { color: var(--cyan); }
+  h1 { margin-top: 18px; font-size: 46px; line-height: 1.1; font-weight: 700; letter-spacing: -0.015em; color: var(--ink); max-width: 900px; }
+  h1 em { font-style: normal; color: var(--navy); background: linear-gradient(transparent 60%, #BFE8FC 60%, #BFE8FC 94%, transparent 94%); }
+  .sub { margin-top: 24px; font-size: 27px; line-height: 1.34; font-weight: 500; color: var(--muted); max-width: 900px; }
+  .bottom { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .field { background: rgba(255,255,255,.92); border-radius: 20px; border: 1px solid #D9E1F2; padding: 18px 22px;
+           display: flex; align-items: center; gap: 16px; box-shadow: 0 14px 34px rgba(31,60,136,.10); }
+  .ico { width: 48px; height: 48px; border-radius: 12px; background: #E3F5FE; display: grid; place-items: center; flex: none; }
+  .ico svg { width: 26px; height: 26px; }
+  .lbl { font-family: Mono; font-size: 15px; letter-spacing: .1em; color: var(--muted); }
+  .blank { margin-top: 10px; height: 34px; width: 300px; border-bottom: 2px dashed #B8C3DD; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="k">Blindaje Laboral<br>y Fiscal <span>2027:</span></div>
+  <h1>Cómo conectar el control de asistencia, la nómina y el <em>time stamping</em> sin fricciones.</h1>
+  <p class="sub">Asegura la validez legal de tus registros de jornada, automatiza tus incidencias y evita multas ante las nuevas exigencias de fiscalización en México.</p>
+  <div class="bottom">
+    <div class="field">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1F3C88" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+      <div><div class="lbl">FECHA</div><div class="blank"></div></div>
+    </div>
+    <div class="field">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1F3C88" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <div><div class="lbl">HORARIO</div><div class="blank"></div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
