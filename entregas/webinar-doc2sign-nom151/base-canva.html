@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Webinar Doc2sign + NOM-151</title>
+<!-- Invitación webinar 4:6 (1200 × 1800) · Brand Toolkit Detecno.
+     Imagen principal generada en Magnific (magnific/a.png, Prompt 01 adaptado).
+     Barlow (texto) + Raleway ExtraBold (titular de impacto) · paleta institucional · sin colores cálidos.
+     Fecha y hora son de muestra (22 de diciembre · 10:00 a.m.): se cambian en el editable. -->
+<style>
+  @font-face { font-family: Barlow; font-weight: 400; src: url(../../editor/public/fonts/barlow-latin-400-normal.woff2); }
+  @font-face { font-family: Barlow; font-weight: 600; src: url(../../editor/public/fonts/barlow-latin-600-normal.woff2); }
+  @font-face { font-family: Barlow; font-weight: 700; src: url(../../editor/public/fonts/barlow-latin-700-normal.woff2); }
+  @font-face { font-family: Barlow; font-weight: 800; src: url(../../editor/public/fonts/barlow-latin-800-normal.woff2); }
+  @font-face { font-family: Raleway; font-weight: 800; src: url(../../editor/public/fonts/raleway-latin-800-normal.woff2); }
+
+  :root { --rey: #0A52D8; --navy: #0A2440; --cian: #21B5F0; --celeste: #76D3FC; --niebla: #EEF4FB; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 1800px; }
+  body { font-variant-numeric: lining-nums; font-feature-settings: 'lnum' 1; font-family: Barlow, sans-serif; color: #fff; overflow: hidden; background: var(--navy); }
+
+  .canvas { position: relative; width: 1200px; height: 1800px; overflow: hidden; }
+  .bg { position: absolute; left: -40px; top: -40px; width: 1280px; height: 1920px; object-fit: cover; }
+  .veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,36,64,.85) 0%, rgba(10,36,64,.55) 30%, rgba(10,36,64,0) 50%, rgba(10,36,64,0) 78%, rgba(10,36,64,.6) 100%); }
+
+  .header { position: absolute; top: 74px; left: 90px; right: 90px; display: flex; align-items: center; justify-content: space-between; }
+  .header img { height: 40px; filter: brightness(0) invert(1); }
+  .live {
+    display: flex; align-items: center; gap: 12px; padding: 13px 24px; border-radius: 999px;
+    background: rgba(255,255,255,.12); border: 1.5px solid rgba(255,255,255,.35);
+    font-weight: 700; font-size: 21px; letter-spacing: 3px;
+  }
+  .live i { width: 12px; height: 12px; border-radius: 50%; background: var(--cian); box-shadow: 0 0 0 6px rgba(33,181,240,.3), 0 0 18px var(--cian); }
+
+  /* Lockup protagonista: doc2sign + NOM-151 */
+  .lockup {
+    position: absolute; top: 186px; left: 90px; display: flex; align-items: center; gap: 26px;
+    padding: 22px 26px 22px 36px; border-radius: 999px;
+    background: linear-gradient(90deg, rgba(255,255,255,.16), rgba(255,255,255,.06));
+    border: 1.5px solid rgba(255,255,255,.35);
+    box-shadow: 0 24px 50px rgba(3,14,40,.35), inset 0 1px 0 rgba(255,255,255,.35);
+  }
+  .lockup img { height: 82px; }
+  .lockup .plus {
+    width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--cian); flex: none;
+    box-shadow: 0 0 24px rgba(33,181,240,.8);
+  }
+  .lockup .nom {
+    padding: 12px 32px; border-radius: 999px; background: #fff; color: var(--rey);
+    font-family: Raleway, sans-serif; font-weight: 800; font-size: 60px; letter-spacing: -.5px; line-height: 1.05;
+    box-shadow: 0 10px 30px rgba(33,181,240,.45);
+  }
+
+  /* Titular */
+  .title { position: absolute; top: 376px; left: 90px; width: 1040px; }
+  .t1, .t3 { font-size: 60px; font-weight: 600; line-height: 1.1; letter-spacing: -.3px; text-shadow: 0 4px 20px rgba(3,14,40,.4); }
+  .t2 {
+    font-family: Raleway, sans-serif; font-weight: 800; font-size: 134px; line-height: .96; letter-spacing: -3.5px;
+    margin: 8px 0 12px;
+    background: linear-gradient(95deg, #FFFFFF 0%, var(--celeste) 45%, var(--cian) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 6px 26px rgba(33,181,240,.45));
+  }
+  .t3 b { font-weight: 700; color: #fff; }
+  .bar { width: 140px; height: 6px; border-radius: 6px; background: linear-gradient(90deg, var(--cian), var(--celeste)); margin-top: 26px; box-shadow: 0 0 16px rgba(33,181,240,.8); }
+
+  /* Fecha / hora / CTA */
+  .card {
+    position: absolute; left: 70px; right: 70px; bottom: 64px; height: 190px; border-radius: 44px;
+    background: rgba(10,36,64,.42); border: 1.5px solid rgba(255,255,255,.38);
+    backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 30px 60px rgba(3,14,40,.4), inset 0 1px 0 rgba(255,255,255,.3);
+    display: flex; align-items: center; padding: 0 28px; gap: 26px;
+  }
+  .cal {
+    width: 126px; height: 134px; border-radius: 26px; overflow: hidden; background: #fff; flex: none;
+    box-shadow: 0 14px 30px rgba(3,14,40,.35); text-align: center;
+  }
+  .cal .m { background: linear-gradient(90deg, var(--rey), var(--cian)); color: #fff; font-size: 22px; font-weight: 800; letter-spacing: 3px; padding: 8px 0 6px; }
+  .cal .d { font-family: Raleway, sans-serif; font-weight: 800; font-size: 70px; line-height: 1.22; color: var(--navy); letter-spacing: -2px; }
+  .when .day { font-size: 22px; font-weight: 700; letter-spacing: 3px; color: var(--celeste); }
+  .when .time { font-family: Raleway, sans-serif; font-weight: 800; font-size: 58px; line-height: 1.05; letter-spacing: -1px; margin-top: 4px; }
+  .when .time small { font-family: Barlow, sans-serif; font-size: 30px; font-weight: 700; letter-spacing: 0; margin-left: 4px; }
+  .when .tz { font-size: 21px; font-weight: 600; color: rgba(255,255,255,.75); margin-top: 4px; }
+  .cta {
+    margin-left: auto; display: flex; align-items: center; gap: 16px;
+    padding: 30px 32px 30px 42px; border-radius: 999px; background: #fff; color: var(--rey);
+    font-size: 36px; font-weight: 800; box-shadow: 0 0 0 8px rgba(255,255,255,.16), 0 18px 44px rgba(33,181,240,.6);
+  }
+  .base .cal .m, .base .cal .d, .base .when { visibility: hidden; }
+</style>
+</head>
+<body>
+<div class="canvas base">
+  <img class="bg" src="magnific/a.png" alt="">
+  <div class="veil"></div>
+
+  <div class="header">
+    <img src="../../editor/public/siconfio/detecno.png" alt="detecno">
+    <div class="live"><i></i>WEBINAR EN VIVO</div>
+  </div>
+
+  <div class="lockup">
+    <img src="../../editor/public/doc2sign/logo-white.png" alt="doc2sign">
+    <div class="plus"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M13 3v20M3 13h20" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></div>
+    <div class="nom">NOM-151</div>
+  </div>
+
+  <div class="title">
+    <div class="t1">Cómo dar</div>
+    <div class="t2">certeza e<br>integridad</div>
+    <div class="t3">a los <b>documentos digitales</b></div>
+    <div class="bar"></div>
+  </div>
+
+  <div class="card">
+    <div class="cal"><div class="m">DIC</div><div class="d">22</div></div>
+    <div class="when">
+      <div class="day">MARTES</div>
+      <div class="time">10:00<small>a.m.</small></div>
+      <div class="tz">Hora CDMX · En línea</div>
+    </div>
+    <div class="cta">Regístrate
+      <svg width="54" height="32" viewBox="0 0 54 30" fill="none"><path d="M4 4l11 11L4 26" stroke="#21B5F0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 4l11 11-11 11" stroke="#0A52D8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+</div>
+</body>
+</html>
