@@ -14,6 +14,7 @@ import { DOC2SIGN7_DURATION, Doc2Sign7Video } from "./doc2sign7/Video";
 import { EXPPEDIFY2_DURATION, Exppedify2Video } from "./exppedify2/Video";
 import { EXPPEDIFY3_DURATION, Exppedify3Video } from "./exppedify3/Video";
 import { EXPPEDIFY4_DURATION, Exppedify4Video } from "./exppedify4/Video";
+import { EXPPEDIFY5_DURATION, Exppedify5Video } from "./exppedify5/Video";
 import { FISPAL2_DURATION, Fispal2Video } from "./fispal2/Video";
 import { MULTIPAC_DURATION, MultipacVideo } from "./multipac/Video";
 import { PSC_DURATION, PscVideo } from "./psc/Video";
@@ -71,6 +72,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Psc" component={PscVideo} durationInFrames={PSC_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Multipac" component={MultipacVideo} durationInFrames={MULTIPAC_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Fispal2" component={Fispal2Video} durationInFrames={FISPAL2_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="Exppedify5" component={Exppedify5Video} durationInFrames={EXPPEDIFY5_DURATION} fps={30} width={1080} height={1920} defaultProps={{ showSafeZone: false }} />
       <Composition id="Exppedify4" component={Exppedify4Video} durationInFrames={EXPPEDIFY4_DURATION} fps={30} width={1080} height={1920} defaultProps={{ showSafeZone: false }} />
       <Composition id="Exppedify3" component={Exppedify3Video} durationInFrames={EXPPEDIFY3_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Exppedify2" component={Exppedify2Video} durationInFrames={EXPPEDIFY2_DURATION} fps={30} width={1080} height={1920} />
