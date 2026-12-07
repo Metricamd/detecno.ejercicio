@@ -93,3 +93,11 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
   - Se entrega **solo la versión 9:16**, sin los recortes 4:5 ni 1:1.
   - Los subtítulos de ese video (caja índigo con el borde inferior en y = 1240) gustaron, pero en el siguiente van **un poco más abajo**: el borde inferior en **y ≈ 1300**. Los diagramas, tarjetas y palabras clave siguen dentro de la franja y 430–1250.
   - Se aprobó el resto del estilo de ese video: close-ups y planos abiertos alternados en los cortes, dolly in/out, inserts con diagramas sobre índigo con transición de zoom y desenfoque, música de 124 BPM bajo la voz (~−28 LUFS) y mezcla final a −14 LUFS.
+- **multiPAC.ai: identidad del Brand Toolkit** (2026-12-07, Canva DAHZUqPtzLE, aplicada en `src/multipac2`). Reemplaza el look provisional "detecno" del primer video de Multipac.
+  - Colores: navy profundo #040D3D (fondos), azul del wordmark #001B91 (títulos sobre blanco), azul de transición #1134A6 (degradados), cian de campaña #25FAFE (CTA, rutas, palabras clave), turquesa #43F4FD (luces), hielo #EEF9FC y niebla #DDEBF1 (superficies y bordes). Rojo y verde solo para estados funcionales.
+  - Tipografía: títulos en **Open Sans ExtraBold**, subtítulos y apoyos en **Barlow SemiBold**.
+  - Logo original exportado de Canva: `public/multipac2/logo-white.png` y `logo-blue.png` (no se reconstruye).
+  - Fondos de los inserts: degradado navy → azul con un halo cian abajo y rutas punteadas que avanzan despacio. Píldoras cian, tarjetas blancas con borde suave, flechas tipo chevron.
+  - Ilustración: 3D de documentos blanco satinado con bordes azules y conexiones cian, más los personajes CFDI (cuerpo de documento, guantes y zapatos azules). Se generan en Magnific (gpt-2-6, PNG transparente) con los prompts del toolkit y la página 8 como referencia.
+  - Fotos (Magnific, Nano Banana): adultos latinoamericanos, oficina, luz azul/cian, sin logos ni texto legible, tercio superior despejado; con paneo lateral o dolly.
+  - Cambio de escena: barrido de chevrones cian sobre el zoom con desenfoque.
