@@ -89,3 +89,7 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
   - Cada concepto tiene su objeto, que aparece **justo cuando la voz lo nombra**: entra con un giro y un spring con rebote, sale en 6 fotogramas y flota ligeramente mientras está en pantalla.
   - Equivalencias usadas en Fispal: contratar = contrato con sello · plan = tarjeta · personalizar = bloques que encajan · CFDI = pila de facturas · RFC = credencial · módulos = cubos · colaboradores = personas · API = nodos conectados · mensual/anual = calendario · ahorro = pilas de monedas · flexibilidad = nudo · control = perilla · marca = esfera verde con anillo.
   - El 3D ocupa la franja superior (≈ y 90–650) o la franja libre entre el gráfico y los subtítulos. Nunca tapa los subtítulos.
+- **Videos para Meta Ads: solo 9:16 y subtítulos un poco más abajo** (2026-12-07, aprobado con `entregas/exppedify/exppedify-video-4-9x16.mp4`).
+  - Se entrega **solo la versión 9:16**, sin los recortes 4:5 ni 1:1.
+  - Los subtítulos de ese video (caja índigo con el borde inferior en y = 1240) gustaron, pero en el siguiente van **un poco más abajo**: el borde inferior en **y ≈ 1300**. Los diagramas, tarjetas y palabras clave siguen dentro de la franja y 430–1250.
+  - Se aprobó el resto del estilo de ese video: close-ups y planos abiertos alternados en los cortes, dolly in/out, inserts con diagramas sobre índigo con transición de zoom y desenfoque, música de 124 BPM bajo la voz (~−28 LUFS) y mezcla final a −14 LUFS.
