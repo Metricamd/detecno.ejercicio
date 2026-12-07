@@ -810,7 +810,7 @@ const POPS = [1.54, 2.56, 3.6, 11.4, 24.6, 26.98, 27.88, 30.7, 36.54, 37.64, 39.
 
 const Sound: React.FC = () => (
   <>
-    <Audio src={staticFile("music/exppedify4.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, EXPPEDIFY4_DURATION - 30, EXPPEDIFY4_DURATION], [0, 0.09, 0.09, 0.2, 0.2, 0], clamp)} />
+    <Audio src={staticFile("music/exppedify4.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, EXPPEDIFY4_DURATION - 30, EXPPEDIFY4_DURATION], [0, 0.2, 0.2, 0.38, 0.38, 0], clamp)} />
     {WHOOSHES.map((s) => (
       <Sequence key={`w${s}`} from={Math.max(0, t(s) - 4)} durationInFrames={30}>
         <Audio src={staticFile("sfx/whoosh.wav")} volume={0.22} />
