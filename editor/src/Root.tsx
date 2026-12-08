@@ -22,6 +22,7 @@ import { TIMBRAME3_DURATION, Timbrame3Video } from "./timbrame3/Video";
 import { TIMBRAME4_DURATION, Timbrame4Video } from "./timbrame4/Video";
 import { TIMBRAME5_DURATION, Timbrame5Video } from "./timbrame5/Video";
 import { MyComposition } from "./Composition";
+import { ABUELO_DURATION, AbueloReel } from "./abuelo/Reel";
 import { CUENTA_DURATION, CuentaReel } from "./cuenta/Reel";
 import { FispalReel, REEL_DURATION } from "./fispal/Reel";
 import { BUSCAR_DURATION, BuscarReel } from "./buscar/Reel";
@@ -185,6 +186,7 @@ export const RemotionRoot: React.FC = () => {
         height={1350}
         defaultProps={{ name: "correo-1" }}
       />
+      <Composition id="AbueloReel" component={AbueloReel} durationInFrames={ABUELO_DURATION} fps={30} width={1080} height={1920} />
     </>
   );
 };

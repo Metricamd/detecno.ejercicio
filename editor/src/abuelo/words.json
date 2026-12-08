@@ -1,0 +1,652 @@
+[
+{
+"text": "Estamos",
+"start": 0.0,
+"end": 0.16
+},
+{
+"text": "aquí",
+"start": 0.16,
+"end": 0.54
+},
+{
+"text": "con",
+"start": 0.54,
+"end": 0.74
+},
+{
+"text": "Andy",
+"start": 0.74,
+"end": 1.1
+},
+{
+"text": "ya",
+"start": 1.1,
+"end": 1.56
+},
+{
+"text": "viendo",
+"start": 1.56,
+"end": 2.12
+},
+{
+"text": "todos",
+"start": 2.12,
+"end": 2.8
+},
+{
+"text": "sus",
+"start": 2.8,
+"end": 3.06
+},
+{
+"text": "donativos,",
+"start": 3.06,
+"end": 3.76
+},
+{
+"text": "de",
+"start": 3.96,
+"end": 4.08
+},
+{
+"text": "todo",
+"start": 4.08,
+"end": 4.22
+},
+{
+"text": "lo",
+"start": 4.22,
+"end": 4.38
+},
+{
+"text": "que",
+"start": 4.38,
+"end": 4.44
+},
+{
+"text": "se",
+"start": 4.44,
+"end": 4.68
+},
+{
+"text": "recolectó",
+"start": 4.68,
+"end": 5.26
+},
+{
+"text": "para",
+"start": 5.26,
+"end": 5.6
+},
+{
+"text": "justamente",
+"start": 5.6,
+"end": 6.36
+},
+{
+"text": "la",
+"start": 6.36,
+"end": 6.86
+},
+{
+"text": "casa",
+"start": 6.86,
+"end": 7.22
+},
+{
+"text": "de",
+"start": 7.22,
+"end": 7.32
+},
+{
+"text": "abuelos",
+"start": 7.32,
+"end": 7.78
+},
+{
+"text": "El",
+"start": 7.78,
+"end": 7.94
+},
+{
+"text": "Abuelo",
+"start": 7.94,
+"end": 8.24
+},
+{
+"text": "Feliz.",
+"start": 8.24,
+"end": 8.64
+},
+{
+"text": "La",
+"start": 9.04,
+"end": 9.08
+},
+{
+"text": "verdad",
+"start": 9.08,
+"end": 9.4
+},
+{
+"text": "es",
+"start": 9.4,
+"end": 9.74
+},
+{
+"text": "que",
+"start": 9.74,
+"end": 10.0
+},
+{
+"text": "juntamos",
+"start": 10.0,
+"end": 10.52
+},
+{
+"text": "ahí",
+"start": 10.52,
+"end": 10.7
+},
+{
+"text": "bastante,",
+"start": 10.7,
+"end": 11.18
+},
+{
+"text": "si",
+"start": 11.22,
+"end": 11.34
+},
+{
+"text": "quieres",
+"start": 11.34,
+"end": 11.66
+},
+{
+"text": "puedes",
+"start": 11.66,
+"end": 12.08
+},
+{
+"text": "grabar",
+"start": 12.08,
+"end": 12.54
+},
+{
+"text": "cositas",
+"start": 12.54,
+"end": 13.08
+},
+{
+"text": "para",
+"start": 13.08,
+"end": 13.46
+},
+{
+"text": "que",
+"start": 13.46,
+"end": 13.68
+},
+{
+"text": "vean",
+"start": 13.68,
+"end": 13.9
+},
+{
+"text": "que",
+"start": 13.9,
+"end": 14.04
+},
+{
+"text": "sus",
+"start": 14.04,
+"end": 14.22
+},
+{
+"text": "donativos",
+"start": 14.22,
+"end": 14.78
+},
+{
+"text": "sí",
+"start": 14.78,
+"end": 15.18
+},
+{
+"text": "realmente",
+"start": 15.18,
+"end": 15.72
+},
+{
+"text": "están",
+"start": 15.72,
+"end": 16.24
+},
+{
+"text": "llegando",
+"start": 16.24,
+"end": 17.0
+},
+{
+"text": "a",
+"start": 17.0,
+"end": 17.26
+},
+{
+"text": "las",
+"start": 17.26,
+"end": 17.52
+},
+{
+"text": "manos",
+"start": 17.52,
+"end": 17.9
+},
+{
+"text": "de",
+"start": 17.9,
+"end": 18.5
+},
+{
+"text": "quien",
+"start": 18.5,
+"end": 18.58
+},
+{
+"text": "lo",
+"start": 18.58,
+"end": 18.92
+},
+{
+"text": "necesita.",
+"start": 18.92,
+"end": 19.28
+},
+{
+"text": "Entonces",
+"start": 19.66,
+"end": 19.96
+},
+{
+"text": "pues",
+"start": 19.96,
+"end": 20.5
+},
+{
+"text": "ahora",
+"start": 20.5,
+"end": 20.94
+},
+{
+"text": "sí",
+"start": 20.94,
+"end": 21.16
+},
+{
+"text": "que",
+"start": 21.16,
+"end": 21.58
+},
+{
+"text": "te",
+"start": 21.58,
+"end": 21.96
+},
+{
+"text": "entregamos,",
+"start": 21.96,
+"end": 22.68
+},
+{
+"text": "son",
+"start": 22.94,
+"end": 23.66
+},
+{
+"text": "pañales,",
+"start": 23.66,
+"end": 24.5
+},
+{
+"text": "son",
+"start": 24.98,
+"end": 24.98
+},
+{
+"text": "más",
+"start": 24.98,
+"end": 25.9
+},
+{
+"text": "que",
+"start": 25.9,
+"end": 26.08
+},
+{
+"text": "nada",
+"start": 26.08,
+"end": 26.56
+},
+{
+"text": "pues",
+"start": 26.56,
+"end": 26.78
+},
+{
+"text": "cosas",
+"start": 26.78,
+"end": 27.22
+},
+{
+"text": "de",
+"start": 27.22,
+"end": 27.46
+},
+{
+"text": "limpieza,",
+"start": 27.46,
+"end": 27.88
+},
+{
+"text": "¿no?",
+"start": 28.02,
+"end": 28.22
+},
+{
+"text": "Porque",
+"start": 28.22,
+"end": 28.66
+},
+{
+"text": "sabemos",
+"start": 28.66,
+"end": 29.1
+},
+{
+"text": "que",
+"start": 29.1,
+"end": 29.86
+},
+{
+"text": "luego",
+"start": 29.86,
+"end": 30.14
+},
+{
+"text": "los",
+"start": 30.14,
+"end": 30.54
+},
+{
+"text": "alimentos",
+"start": 30.54,
+"end": 31.0
+},
+{
+"text": "que",
+"start": 31.0,
+"end": 31.84
+},
+{
+"text": "necesitan",
+"start": 31.84,
+"end": 32.42
+},
+{
+"text": "son",
+"start": 32.82,
+"end": 33.06
+},
+{
+"text": "diferentes",
+"start": 33.06,
+"end": 33.58
+},
+{
+"text": "o",
+"start": 33.58,
+"end": 33.74
+},
+{
+"text": "cosas",
+"start": 33.74,
+"end": 33.88
+},
+{
+"text": "así,",
+"start": 33.88,
+"end": 34.1
+},
+{
+"text": "hay",
+"start": 34.46,
+"end": 34.72
+},
+{
+"text": "gente",
+"start": 34.72,
+"end": 35.14
+},
+{
+"text": "enferma",
+"start": 35.14,
+"end": 35.58
+},
+{
+"text": "de",
+"start": 35.58,
+"end": 35.62
+},
+{
+"text": "diabetes",
+"start": 35.62,
+"end": 36.1
+},
+{
+"text": "o",
+"start": 36.1,
+"end": 36.28
+},
+{
+"text": "cosas",
+"start": 36.28,
+"end": 36.48
+},
+{
+"text": "así,",
+"start": 36.48,
+"end": 36.82
+},
+{
+"text": "pues",
+"start": 36.94,
+"end": 36.98
+},
+{
+"text": "no",
+"start": 36.98,
+"end": 37.18
+},
+{
+"text": "queríamos",
+"start": 37.18,
+"end": 37.54
+},
+{
+"text": "como",
+"start": 37.54,
+"end": 38.06
+},
+{
+"text": "arriesgarnos",
+"start": 38.06,
+"end": 38.9
+},
+{
+"text": "en",
+"start": 38.9,
+"end": 39.34
+},
+{
+"text": "su",
+"start": 39.34,
+"end": 40.2
+},
+{
+"text": "alimentación.",
+"start": 40.2,
+"end": 40.82
+},
+{
+"text": "Pero",
+"start": 41.16,
+"end": 41.26
+},
+{
+"text": "cuéntanos,",
+"start": 41.26,
+"end": 41.62
+},
+{
+"text": "¿necesitan",
+"start": 41.7,
+"end": 42.28
+},
+{
+"text": "algo",
+"start": 42.28,
+"end": 42.54
+},
+{
+"text": "más?",
+"start": 42.54,
+"end": 43.06
+},
+{
+"text": "Pues",
+"start": 43.66,
+"end": 44.08
+},
+{
+"text": "agradecemos",
+"start": 44.08,
+"end": 45.14
+},
+{
+"text": "el",
+"start": 45.14,
+"end": 45.68
+},
+{
+"text": "apoyo",
+"start": 45.68,
+"end": 45.88
+},
+{
+"text": "que",
+"start": 45.88,
+"end": 46.02
+},
+{
+"text": "nos",
+"start": 46.02,
+"end": 46.18
+},
+{
+"text": "están",
+"start": 46.18,
+"end": 46.34
+},
+{
+"text": "brindando",
+"start": 46.34,
+"end": 46.88
+},
+{
+"text": "y",
+"start": 46.88,
+"end": 47.52
+},
+{
+"text": "a",
+"start": 47.52,
+"end": 47.6
+},
+{
+"text": "nombre",
+"start": 47.6,
+"end": 47.8
+},
+{
+"text": "del",
+"start": 47.8,
+"end": 47.96
+},
+{
+"text": "Hogar",
+"start": 47.96,
+"end": 48.16
+},
+{
+"text": "del",
+"start": 48.16,
+"end": 48.28
+},
+{
+"text": "Abuelo",
+"start": 48.28,
+"end": 48.54
+},
+{
+"text": "Feliz,",
+"start": 48.54,
+"end": 48.82
+},
+{
+"text": "nos",
+"start": 49.36,
+"end": 49.56
+},
+{
+"text": "sentimos",
+"start": 49.56,
+"end": 50.02
+},
+{
+"text": "agradecidos",
+"start": 50.02,
+"end": 50.66
+},
+{
+"text": "que",
+"start": 50.66,
+"end": 50.96
+},
+{
+"text": "nos",
+"start": 50.96,
+"end": 51.12
+},
+{
+"text": "hayan",
+"start": 51.12,
+"end": 51.28
+},
+{
+"text": "tomado",
+"start": 51.28,
+"end": 51.52
+},
+{
+"text": "en",
+"start": 51.52,
+"end": 51.64
+},
+{
+"text": "cuenta.",
+"start": 51.64,
+"end": 51.88
+}
+]
