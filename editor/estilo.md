@@ -106,3 +106,10 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
   - Todo lo demás termina arriba de **y ≈ 1170**: 3D, etiquetas, botones, la barbilla del que habla en cada plano y las caras de las fotos.
   - Se verifica antes de renderizar: detección de caras (OpenCV) sobre el clip con la cámara virtual aplicada y sobre cada foto, y cuadros de prueba con una guía en y = 1170.
   - Si la cara de una foto cae baja, la foto se amplía anclada al borde inferior (`lift`) para subirla. En el cierre, el botón y la URL aparecen cuando ya terminaron los subtítulos.
+- **SíConf.io: identidad desde el logo oficial** (2026-12-08, aplicada en `src/siconfio3`). Reemplaza los azules de la referencia Buen Fin de los dos primeros videos.
+  - Colores del logo: azul #3372B1 (círculo "Sí" y punto) y negro #1E1E1E del wordmark sobre blanco. Apoyos: hielo #F2F6FB, azul claro #8EC0F0 para palabras clave sobre negro.
+  - Estatus del SAT con color funcional: confiable verde #1FA971, presunto ámbar #F0A23B, definitivo rojo #E5484D, desvirtuado azul de marca.
+  - Tipografía: **Montserrat** (ExtraBold en títulos, Bold en subtítulos), parecida al lema del logo.
+  - Escenarios claros (blanco/hielo) con círculos azules que repiten el "Sí". Cambio de escena: un círculo que se abre desde el centro con un aro azul.
+  - Logo oficial en `public/siconfio3/logo.png` (más `logo-white.png` y `mark.png`).
+  - 3D de Magnific (gpt-2-6, PNG transparente): plástico brillante blanco y azul #3372B1, bordes redondeados, rojo solo para alertas. Fotos con Nano Banana: oficinas claras con acentos azules.

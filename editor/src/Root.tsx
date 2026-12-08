@@ -23,6 +23,7 @@ import { MULTIPAC3_DURATION, Multipac3Video } from "./multipac3/Video";
 import { MULTIPAC_DURATION, MultipacVideo } from "./multipac/Video";
 import { PSC_DURATION, PscVideo } from "./psc/Video";
 import { SICONFIO2_DURATION, Siconfio2Video } from "./siconfio2/Video";
+import { SICONFIO3_DURATION, Siconfio3Video } from "./siconfio3/Video";
 import { TIMBRAME2_DURATION, Timbrame2Video } from "./timbrame2/Video";
 import { TIMBRAME3_DURATION, Timbrame3Video } from "./timbrame3/Video";
 import { TIMBRAME4_DURATION, Timbrame4Video } from "./timbrame4/Video";
@@ -73,6 +74,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Timbrame3" component={Timbrame3Video} durationInFrames={TIMBRAME3_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Timbrame2" component={Timbrame2Video} durationInFrames={TIMBRAME2_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Siconfio2" component={Siconfio2Video} durationInFrames={SICONFIO2_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="Siconfio3" component={Siconfio3Video} durationInFrames={SICONFIO3_DURATION} fps={30} width={1080} height={1920} defaultProps={{ showSafeZone: false }} />
       <Composition id="Psc" component={PscVideo} durationInFrames={PSC_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Multipac" component={MultipacVideo} durationInFrames={MULTIPAC_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Fispal2" component={Fispal2Video} durationInFrames={FISPAL2_DURATION} fps={30} width={1080} height={1920} />
