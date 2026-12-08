@@ -1,91 +1,98 @@
-# estilo.md — guía de edición (basada en `ref/referencia.mp4`)
+# estilo.md — guía de edición: vlog a cámara (basada en `ref/referencia.mp4`)
 
-Referencia: 464×832 (9:16), 30 fps, 46,8 s (42,4 s de contenido + 4,4 s de cierre de TikTok que **no** forma parte del estilo).
-Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]` = no medible con certeza en los fotogramas o el audio.
+> La guía anterior, de reels de motion graphics de marca (Fispal, Venvers, etc.), está en `estilo-fispal.md`. Los comentarios `estilo.md §…` de `src/fispal`, `src/cuenta` y `src/conciliacion` se refieren a esa guía.
+
+Referencia: 576×1024 (9:16), 30 fps, 73,4 s (69,3 s de contenido + 4,1 s de cierre de TikTok, que **no** forma parte del estilo).
+Formato: vlog hablado a cámara, con una creadora sentada en el suelo y plano fijo. La integración patrocinada empieza en el segundo 49.
+Valores en px convertidos a lienzo **1080×1920** (factor ×1,875). `[SUPOSICION]` = no medible con certeza en los fotogramas o el audio.
 
 ## 1. Ritmo de cortes
-- Dos tipos de plano alternados: **A-roll** (persona a cámara) y **plano gráfico** (motion graphics sobre fondo claro).
-- Cambios de plano medidos (s): 2,43 · 5,43 · 6,80 · 10,43 · 12,47 · 23,30 · 24,10 · 26,97 · 29,40 · 32,07 · 37,63 · 38,77 · 41,90.
-- Duración media de plano: **2,3 s** (mín. 0,8 s, máx. 10,8 s en una explicación con gráfico).
-- Dentro de un plano gráfico hay un cambio de estado cada **0,5–1,5 s** (aparece un elemento, se marca un check, cambia un color). Nunca pasan más de **1,5 s** sin movimiento.
-- Proporción: **~65 % gráfico / 35 % A-roll**. Empieza con un gráfico (gancho visual) y no con la cara.
-- Cero silencios: no hay pausas > 0,15 s por debajo de −45 dB entre 0 y 43,8 s.
+- Se han medido 29 cortes en 69,3 s: uno cada **2,3 s** de media (mediana 2,27 s; mín. ≈ 0,4 s; máx. 6,3 s).
+  Tiempos (s): 3,23 · 4,57 · 5,30 · 6,37 · 8,20 · 9,53 · 12,10 · 13,53 · 16,37 · 17,97 · 22,23 · 22,63 · 24,53 · 26,30 · 28,90 · 33,07 · 36,10 · 38,87 · 41,20 · 43,67 · 48,23 · 49,07 · 51,03 · 53,50 · 56,13 · 58,03 · 60,23 · 63,03.
+- La mayoría son **jump cuts** dentro del mismo A-roll, para quitar silencios y tomas falsas. Cada corte cambia de encuadre (ver §6).
+- **Silencios eliminados:** entre palabras, el hueco mediano es de **0 ms** y el máximo de **320 ms**. Solo 6 huecos superan los 200 ms, y todos caen en un punto o una coma.
+  - **Regla:** se corta todo silencio de más de **0,3 s** y se dejan **≤ 0,08 s de aire** a cada lado del corte.
+- Velocidad de habla resultante: **218 palabras/min**.
+- Estructura:
+  - Gancho con pregunta (0–5,3 s).
+  - Presentación y título de la serie (5,3–8,2 s).
+  - Desarrollo en pasos (8,2–49 s).
+  - Integración de producto (49–63 s).
+  - Cierre reflexivo (63–69,3 s).
 
-## 2. Subtítulos
-- Fuente: sans geométrica redondeada en negrita (la "t" tiene la cola curva y la "a" es de dos pisos). [SUPOSICION] Parecida a **Gilroy Bold / Poppins SemiBold**; en Remotion se usa `Poppins` 600/800.
-- **Estructura en 3 líneas, centradas:**
-  - Línea de contexto: 1–4 palabras, **46 px**, peso 600.
-  - Palabra destacada: 1 palabra, **100–110 px**, peso 800, interletrado −2 %.
-  - Línea de cola (opcional): 1–2 palabras, **38 px**, peso 600, justo debajo.
-- Palabras por bloque: **3–6** (media 4). Un bloque cambia a cada frase o cada **~1,2 s**.
-- Aparición: **palabra por palabra**, sincronizada con la voz. Cada palabra entra con desenfoque 8 px → 0, opacidad 0 → 1 y desplazamiento Y +10 px → 0 en **6 fotogramas (0,2 s)**. Las que aún no se han dicho son invisibles: no hay karaoke de color.
-- Salida: el bloque entero se desenfoca y se desvanece en 4–6 fotogramas.
-- Palabra destacada: la palabra clave de la frase (verbo o sustantivo con más peso: "editado", "fácil", "referencia", "colores", "replicar").
-  - Sobre fondo claro: **azul #0353FF**.
-  - Sobre A-roll: **blanco #FFFFFF** con sombra `0 2px 12px rgba(0,0,0,.35)`.
-- Texto normal: **#131313** sobre fondo claro, **#FFFFFF** sobre A-roll.
-- Posición:
-  - En A-roll: arriba, con el centro del bloque al **6–12 % de la altura** (y ≈ 115–230 px), sobre la cabeza.
-  - En planos gráficos: debajo del gráfico, al **78–88 %** (y ≈ 1500–1700 px), o arriba si el gráfico ocupa la mitad inferior.
-- Puntuación: se conservan las comas y el punto final en la palabra destacada ("fácil,", "pídeselo.").
+## 2. Subtítulos (cuerpo del vídeo, de 8,2 s al final)
+- Fuente: sans geométrica redondeada en negrita, con la "a" de un piso y la "t" corta. [SUPOSICION] Parecida a **Poppins SemiBold 600**, que es la que se usa en Remotion.
+- Tamaño: **44 px** (altura de mayúscula ≈ 32 px), en minúsculas y con las tildes que da Whisper. Sin punto final.
+- Color: **blanco #FFFFFF**, con una sombra de contorno suave `0 0 6px rgba(0,0,0,.45)`.
+  - [SUPOSICION] La sombra tiene un ligero tono rosado (#E8A0BC) en algunos fotogramas.
+- Posición: centrado en horizontal, con la **primera línea a y ≈ 1190 px (62 % de la altura)**, a la altura de las manos y la cintura. Así no tapa la cara ni el logo inferior.
+  - La misma posición se mantiene sobre el b-roll.
+- Ancho máximo: **640 px** (≈ 60 %), con **2 líneas como máximo** e interlineado de 1,05.
+- Palabras por bloque: **3–8** (media ≈ 5). El bloque se reinicia al final de cada frase o cuando llena 2 líneas.
+- Animación: las palabras se **acumulan una a una, sincronizadas con la voz**. Cada palabra aparece de golpe (corte, en 1 fotograma) cuando empieza a decirse.
+  - No hay karaoke de color, rebote ni salida animada: el bloque desaparece cuando empieza el siguiente.
+- Palabra destacada: en los subtítulos pequeños **no** hay ninguna. El énfasis se hace con los textos grandes de §3.
 
 ## 3. Textos en pantalla (aparte de los subtítulos)
-- **Píldoras/etiquetas:** fondo #131313, radio 999 px, texto en monoespaciada mayúscula de 22 px y blanco, interletrado +8 %, con un punto separador "·". Ej.: `VÍDEO 1 · EDITADO CON IA`. [SUPOSICION] La fuente es JetBrains Mono o similar.
-- **Etiquetas de archivo:** chip blanco con icono de archivo y texto mono de 22 px (`referencia.mp4`).
-- **Listas numeradas:** tarjeta blanca de 560×70 px, círculo azul #0353FF de 34 px con el número en blanco y texto de 32 px en #131313. Cada ítem entra 0,4 s después del anterior.
-- **Números grandes:** cifra de 300 px, peso 800, con degradado vertical #131313 → #3A4A6B y la palabra en cursiva azul de 90 px debajo ("2 pasos").
-- **Checklist:** casilla azul #0353FF con check blanco. Los ítems pendientes se muestran al 30 % de opacidad y pasan a 100 % al marcarse, uno cada 0,5 s y sincronizados con la voz.
+1. **Gancho cinético (0–5,3 s):** sustituye a los subtítulos.
+   - Fuente: sans grotesca neutra **Helvetica Neue Medium 500**. [SUPOSICION] Se usa Inter 500 como equivalente.
+   - Tamaño y estilo: **115 px**, interletrado **−6 %** e interlineado de 0,85, en blanco con sombra `0 4px 16px rgba(0,0,0,.25)`.
+   - Las palabras aparecen **una a una, al decirse**, en una composición **escalonada en diagonal**: cada palabra nueva se desplaza unos 60–120 px a la derecha y unos 40 px hacia abajo respecto a la anterior, con 2–3 palabras por "escalón".
+   - Ocupa el tercio superior (y 200–500 px) y luego la franja central (y 750–900 px). Al acabar cada frase se vacía y empieza de nuevo.
+2. **Nombre con sticker (5,3 s):** "soy c[cara]mila". El recorte de la cara sustituye a la letra "a" y tiene el mismo alto que la palabra, a **150 px**.
+3. **Tarjeta de título de la serie (6,4–8,2 s, 1,8 s):**
+   - Tarjeta **rosa #F7C6D9** que cubre el 85 % del ancho y va de y 170 a 1220 px.
+   - Título en sans **condensada extra-negrita** (≈ Anton / Bebas). [SUPOSICION] Va en rosa fuerte **#FF5FA8** con contorno blanco de 3 px, en 2 líneas de **105 px**.
+   - Etiqueta "The series" de 28 px en rojo #F0443A, arriba a la derecha.
+   - Estrellas de contorno rosa repartidas al azar.
+   - Recorte de la cara en el centro, con **3 expresiones distintas que cambian cada ~0,5 s** (stop-motion).
+4. **Palabra clave gigante (16,4–17,9 s):** se usa en la frase-tesis ("ESCUCHAR MI / IDEA").
+   - Fuente: **condensada tipo Impact con textura desgastada (grunge)**, en blanco y MAYÚSCULAS.
+   - Línea 1: **125 px** a y ≈ 230 px.
+   - Palabra clave: **360 px** a y ≈ 1060 px, sobre el cuerpo.
+   - Dura **1,5 s**, aparece de golpe y oculta los subtítulos mientras está en pantalla.
+   - Frecuencia: **una vez por vídeo**, en la idea principal.
+5. **Collage de referencias (3,0–5,0 s):** 4–6 miniaturas (capturas o fotos) aparecen alrededor de la persona, una cada **~0,3 s**, con un corte seco.
+   - Miden **220–300 px** de ancho y se colocan en los bordes izquierdo y derecho, sin tapar la cara.
+   - [SUPOSICION] Cada una aparece con un pop de escala de 0,8 a 1 en 3 fotogramas.
+6. **Rótulo de producto (53,5–56,1 s):** texto sobre el b-roll del producto, en **Poppins SemiBold de 86 px**, blanco y centrado a y ≈ 1000 px.
+   - Muestra 2 rótulos seguidos de ~1,3 s cada uno: el nombre de la marca y el nombre del modelo, en MAYÚSCULAS.
 
-## 4. B-roll y gráficos
-- El b-roll son **mockups**, no vídeo de stock: un teléfono con contorno negro de 6 px y radio de 60 px, tarjetas blancas, una ventana de terminal oscura (#151826, con tres puntos rojo, amarillo y verde) y capturas de la interfaz.
-- Las tarjetas son blancas, con radio de **24 px**, sombra `0 20px 60px rgba(30,60,160,.12)` y borde de 1 px rgba(0,0,0,.05).
-- El fondo de los planos gráficos es **#F8F9FF** con dos manchas radiales difuminadas: lavanda #E3E6FF en la esquina superior derecha y azul #DCE7FF en la esquina inferior izquierda, a un 60 % de opacidad.
-- Marco de "escaneo": esquinas azules en forma de L (#0353FF, trazo de 6 px) alrededor del mockup.
-- Los elementos entran con un spring (damping 14, ~0,4 s) y una escala de 0,9 a 1 con fundido.
-- Secuencias de elección (v1, v2, v3): las versiones descartadas se muestran en gris y desaturadas, y la elegida lleva un borde azul de 4 px y una insignia con check.
-- Diagramas de nodos con líneas discontinuas azules (dash 6/6) que se dibujan en 0,4 s.
+## 4. B-roll
+- Supone el **17 % del tiempo** (≈ 11,8 s de 69,3 s), en 5 clips de **0,4–4,3 s**.
+- Es metraje propio que **ilustra literalmente lo que se dice** ("escribo los temas" → manos escribiendo; "me desconecto, pongo mis canciones" → ponerse los auriculares; "paleta de colores en Pinterest" → cenital con la tableta y las impresiones; "audífonos QCY" → primer plano del producto).
+- Ángulos: por encima del hombro, cenital (top-down), perfil y primer plano de manos y producto con fondo desenfocado.
+- Entra en el primer fotograma de la palabra que ilustra y sale al terminar la frase.
+- Dura lo mismo que la frase: unos 2–4 s.
 
 ## 5. Transiciones
-- Entre A-roll y gráfico: **fundido cruzado con desenfoque de 4–6 fotogramas** (en el fotograma de 10,5 s se ven las dos capas superpuestas).
-- Entre estados de un mismo gráfico no hay corte: los elementos se animan dentro de la misma escena.
-- Sin cortinillas, sin barridos y sin transiciones 3D.
+- **100 % cortes secos.** No hay fundidos, barridos, desenfoques ni whooshes visuales.
+- Los textos y stickers también entran y salen con un corte seco o con un pop de 2–3 fotogramas.
 
 ## 6. Zooms
-- A-roll: alterna el encuadre entre segmentos, con un plano normal a escala **1,0** y un punch-in a escala **1,12–1,18** (por ejemplo, 8,0 s frente a 10,5 s). El cambio es un **corte seco**, sin rampa.
-- [SUPOSICION] Dentro de cada segmento hay un zoom lento de 1,00 a 1,04.
-- En los gráficos, los mockups hacen un zoom lento de 1,0 a 1,05 mientras permanecen en pantalla.
+- Encuadre base: plano general, con la persona sentada de cuerpo entero (escala **1,00**).
+- **Punch-in** en jump cuts alternos: escala **1,15–1,25**, centrada en la cara (por ejemplo, 8,0 s a 1,0 frente a 9,5 s a ≈ 1,2). El cambio es un **corte seco, sin rampa**.
+- Patrón: se alternan el plano normal y el punch-in en cada corte. Nunca hay dos segmentos seguidos con la misma escala.
+- No hay zooms animados dentro de un segmento. El plano es estático, con trípode.
 
 ## 7. Color
-- Paleta: fondo #F8F9FF · texto #131313 · acento **#0353FF** · blanco #FFFFFF · gris inactivo #C9CDD8.
-- Un único color de acento por vídeo, usado en la palabra destacada, los checks, los números y los bordes de selección.
-- A-roll: luz natural cálida, sin LUT aparente. [SUPOSICION] Contraste +5 % y saturación −5 %.
+- Aspecto natural, luminoso y cálido: paredes blancas, suelo amarillo y acentos naranja y rosa del decorado.
+- No se ve una LUT con estilo. [SUPOSICION] El ajuste es exposición +0,2 EV, saturación +5 % y temperatura ligeramente cálida.
+- Los gráficos toman la paleta del decorado: rosa **#F7C6D9 / #FF5FA8**, rojo **#F0443A** y blanco.
 
 ## 8. Sonido
-- Sonoridad integrada: **−15,5 LUFS**; LRA: 3,6 LU, muy comprimido.
-- No hay huecos de silencio en todo el contenido.
-- [SUPOSICION] Lleva una música de fondo suave (lo-fi/ambient) a unos −28 LUFS, por debajo de la voz. La señal continua sin silencios lo sugiere, pero no se puede confirmar sin escucharla.
-- [SUPOSICION] Lleva *whoosh* suaves en las transiciones a gráfico y *pop*/clic cuando aparecen tarjetas y checks.
+- Sonoridad integrada medida: **−23,5 LUFS**, con LRA de 3,7 LU (voz muy comprimida). [SUPOSICION] La plataforma normalizó el archivo descargado. Para publicar, el objetivo es **−14 LUFS**.
+- **Hay una cama musical continua** bajo la voz: en los huecos entre palabras el nivel no baja de **−25 / −27 dB**, y el espectrograma muestra tonos sostenidos.
+  - [SUPOSICION] Es lo-fi/pop suave a unos −20 dB por debajo de la voz (música al **≈ 0,10**).
+- **Efectos de sonido:**
+  - Ráfaga de banda ancha (jingle o stinger) en la tarjeta de título (6,3–7,9 s).
+  - Transitorios cortos en 1,9 s y 4,6 s, coincidiendo con el collage y el sticker. [SUPOSICION] Son *pops*.
+- No hay silencios: los cortes en mitad de una palabra no dejan huecos.
 
 ## 9. Cierre
-- Termina con una frase corta a cámara ("De nada."), con la palabra destacada en grande.
-- La tarjeta final de TikTok (42,5–46,8 s) la añade la plataforma y no se replica.
+- Termina con una frase reflexiva a cámara, en plano normal y sin CTA en pantalla.
+- La tarjeta final de TikTok (69,4–73,4 s) la añade la plataforma y no se replica.
 
 ---
 ## Correcciones del usuario (se añaden aquí y tienen prioridad sobre lo anterior)
-> Aprobado por el usuario el 2026-10-06 con el borrador 3 del reel de Fispal, que sirve de referencia para los próximos vídeos (`entregas/fispal-borrador-3.mp4`).
-- **Voz con acento mexicano** (2026-10-06). Si la voz es sintética, se usa una voz del catálogo marcada como mexicana, con la etiqueta `[Mexican accent]` y velocidad 0,9. La voz elegida para Fispal es la femenina de Araceli Mendoza.
-- **Textos legibles, sin prisa** (2026-10-06). Esta corrección sustituye en parte a §1 y §2:
-  - Cada bloque de subtítulo es una frase hablada completa y dura **≥ 2 s**. Se queda en pantalla hasta que empieza el siguiente, sin salir antes.
-  - Las palabras siguen apareciendo sincronizadas con la voz, pero **0,1 s antes** de que se digan y con una animación de entrada de **8 fotogramas** (antes eran 6).
-  - En voces en off, las pausas entre frases se recortan a **0,6 s como máximo**, en lugar de quitar todo lo que supere 0,3 s. Así hay tiempo para leer.
-- **Ritmo más dinámico** (2026-10-06). Esta corrección no cambia la duración de los textos:
-  - Transición entre escenas: la escena saliente se escala de 1 a 1,12 con desenfoque y la entrante de 0,9 a 1, en **6 fotogramas**.
-  - La cámara se mueve dentro de las escenas largas: por ejemplo, se acerca un 10 % cuando la voz dice una palabra clave y vuelve a alejarse en la siguiente acción.
-  - La palabra destacada entra con un spring con rebote (escala 0,7 → 1; damping 9, stiffness 180).
-  - El fondo late con la música: las manchas se escalan un +6 % en cada beat.
-- **Música alegre y con ritmo** (2026-10-06). Tempo de **~124 BPM** en tono mayor (progresión I–V–vi–IV), con bombo en cada tiempo, palmas en 2 y 4, hi-hats a contratiempo, un bajo saltarín y una melodía de marimba. Va al **0,3** de volumen bajo la voz y la mezcla final queda en −15,5 LUFS.
-- **Gráficos 3D que ilustran lo que se dice** (2026-10-06). Se hacen con `@remotion/three` y se renderizan con `--gl=swangle`.
-  - Los objetos son simples y brillantes, con clearcoat y reflejos de RoomEnvironment, y usan solo los colores de la marca (verde, morado, lavanda, blanco y dorado para el dinero).
-  - Cada concepto tiene su objeto, que aparece **justo cuando la voz lo nombra**: entra con un giro y un spring con rebote, sale en 6 fotogramas y flota ligeramente mientras está en pantalla.
-  - Equivalencias usadas en Fispal: contratar = contrato con sello · plan = tarjeta · personalizar = bloques que encajan · CFDI = pila de facturas · RFC = credencial · módulos = cubos · colaboradores = personas · API = nodos conectados · mensual/anual = calendario · ahorro = pilas de monedas · flexibilidad = nudo · control = perilla · marca = esfera verde con anillo.
-  - El 3D ocupa la franja superior (≈ y 90–650) o la franja libre entre el gráfico y los subtítulos. Nunca tapa los subtítulos.
+_(vacío)_
