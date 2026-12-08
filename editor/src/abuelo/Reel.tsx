@@ -105,12 +105,12 @@ type HookWord = { text: string; at: number; sticker?: boolean };
 type HookScreen = { from: number; to: number; top: number; lines: HookWord[][] };
 const w = (text: string, at: number, sticker = false): HookWord => ({ text, at, sticker });
 const HOOK: HookScreen[] = [
-  { from: 0, to: 1.1, top: 250, lines: [[w("Estamos", 0), w("aquí", 0.16)], [w("con", 0.54), w("ndy", 0.74, true)]] },
+  { from: 0, to: 1.5, top: 250, lines: [[w("Estamos", 0), w("aquí", 0.16)], [w("con", 0.54), w("ndy", 0.74, true)]] },
   {
-    from: 1.1,
+    from: 1.5,
     to: 3.96,
     top: 1160,
-    lines: [[w("ya", 1.1), w("viendo", 1.56)], [w("todos", 2.12), w("sus", 2.8)], [w("donativos", 3.06)]],
+    lines: [[w("ya", 1.5), w("viendo", 1.56)], [w("todos", 2.12), w("sus", 2.8)], [w("donativos", 3.06)]],
   },
   {
     from: 3.96,
@@ -325,7 +325,8 @@ const PAGES: Word[][] = (() => {
     if (word.start < SUBS_FROM - 0.05) continue;
     const len = clean(word.text).length + 1;
     // máx. 2 líneas (~46 caracteres a 44 px en 640 px) y 8 palabras
-    if (cur.length && (chars + len > 46 || cur.length >= 8)) {
+    const closesName = /^feliz/i.test(word.text) && cur.length > 0 && /^abuelo$/i.test(cur[cur.length - 1].text);
+    if (cur.length && !closesName && (chars + len > 46 || cur.length >= 8)) {
       pages.push(cur);
       cur = [];
       chars = 0;
@@ -333,7 +334,7 @@ const PAGES: Word[][] = (() => {
     cur.push(word);
     chars += len;
     // fin de frase o pausa: se reinicia el bloque
-    if (/[.?,]$/.test(word.text) && cur.length >= 2) {
+    if (/[.?]$/.test(word.text) || (/,$/.test(word.text) && cur.length >= 2)) {
       pages.push(cur);
       cur = [];
       chars = 0;
@@ -343,7 +344,7 @@ const PAGES: Word[][] = (() => {
   return pages;
 })();
 
-const HIDE_SUBS = [GIANT];
+const HIDE_SUBS = [GIANT, ...LABELS];
 const Subtitles: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   if (HIDE_SUBS.some((r) => t >= r.from && t < r.to)) return null;
