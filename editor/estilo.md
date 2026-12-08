@@ -101,3 +101,8 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
   - Ilustración: 3D de documentos blanco satinado con bordes azules y conexiones cian, más los personajes CFDI (cuerpo de documento, guantes y zapatos azules). Se generan en Magnific (gpt-2-6, PNG transparente) con los prompts del toolkit y la página 8 como referencia.
   - Fotos (Magnific, Nano Banana): adultos latinoamericanos, oficina, luz azul/cian, sin logos ni texto legible, tercio superior despejado; con paneo lateral o dolly.
   - Cambio de escena: barrido de chevrones cian sobre el zoom con desenfoque.
+- **Los subtítulos nunca chocan con gráficos ni caras** (2026-12-08, corregido en `entregas/multipac/multipac-video-3.mp4`).
+  - Caja de subtítulos con el borde inferior en **y = 1350** (Barlow SemiBold 44, interlineado 1,2): ocupa y ≈ 1210–1350.
+  - Todo lo demás termina arriba de **y ≈ 1170**: 3D, etiquetas, botones, la barbilla del que habla en cada plano y las caras de las fotos.
+  - Se verifica antes de renderizar: detección de caras (OpenCV) sobre el clip con la cámara virtual aplicada y sobre cada foto, y cuadros de prueba con una guía en y = 1170.
+  - Si la cara de una foto cae baja, la foto se amplía anclada al borde inferior (`lift`) para subirla. En el cierre, el botón y la URL aparecen cuando ya terminaron los subtítulos.

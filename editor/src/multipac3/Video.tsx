@@ -41,19 +41,19 @@ type Shot = { at: number; s0: number; s1: number; y?: number; ease?: "in" | "out
 const SHOTS: Shot[] = [
   { at: 0, s0: 1.62, s1: 1.76, y: 840 }, // close-up push on the question
   { at: 1.193, s0: 1.3, s1: 1.3 }, // (under P1 / G0)
-  { at: 4.39, s0: 1.26, s1: 1.36, y: 900 }, // medium: "y quieres garantizar"
+  { at: 4.39, s0: 1.26, s1: 1.36, y: 870 }, // medium: "y quieres garantizar"
   { at: 5.939, s0: 1.2, s1: 1.2 }, // (under P2 / G1)
   { at: 12.282, s0: 1.5, s1: 1.62, y: 860 }, // close: "a través de nuestro sandbox"
   { at: 14.544, s0: 1.2, s1: 1.2 }, // (under G2)
-  { at: 17.188, s0: 1.3, s1: 1.4, y: 900 }, // medium: "tus clientes firmarán"
+  { at: 17.188, s0: 1.3, s1: 1.4, y: 850 }, // medium: "tus clientes firmarán"
   { at: 19.76, s0: 1.2, s1: 1.2 }, // (under G3)
   { at: 22.322, s0: 1.02, s1: 1.1 }, // wide with the two-sides card
-  { at: 24.403, s0: 1.28, s1: 1.36, y: 960 }, // medium
+  { at: 24.403, s0: 1.28, s1: 1.36, y: 910 }, // medium
   { at: 25.514, s0: 1.14, s1: 1.04, ease: "out" }, // dolly out
   { at: 26.605, s0: 1.2, s1: 1.2 }, // (under G4)
   { at: 28.462, s0: 1.5, s1: 1.8, y: 840, ease: "in" }, // push in: "no debiera ser negociable"
   { at: 30.881, s0: 1.2, s1: 1.2 }, // (under P3)
-  { at: 34.457, s0: 1.6, s1: 1.05, y: 880, ease: "inout" }, // dolly out on the close
+  { at: 34.457, s0: 1.6, s1: 1.05, y: 840, ease: "inout" }, // dolly out on the close
   { at: 36.437, s0: 1.2, s1: 1.2 }, // (under the end card)
 ];
 
@@ -210,7 +210,7 @@ const Illus3D: React.FC<{ src: string; at: number; x?: number; y: number; size: 
 
 /* ================= photo inserts (Magnific) ================= */
 // Full-screen photo with a pan (left / right) or a dolly (in / out), navy wash at the top for the title.
-const Photo: React.FC<{ src: string; from: number; to: number; move?: "in" | "out" | "left" | "right"; originY?: number }> = ({ src, from, to, move = "in", originY = 50 }) => {
+const Photo: React.FC<{ src: string; from: number; to: number; move?: "in" | "out" | "left" | "right"; originY?: number; lift?: number }> = ({ src, from, to, move = "in", originY = 50, lift }) => {
   const f = useCurrentFrame();
   const p = interpolate(f, [t(from), t(to)], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   let transform = "";
@@ -218,9 +218,11 @@ const Photo: React.FC<{ src: string; from: number; to: number; move?: "in" | "ou
   if (move === "out") transform = `scale(${1.14 - 0.12 * p})`;
   if (move === "left") transform = `scale(1.16) translateX(${36 - 72 * p}px)`;
   if (move === "right") transform = `scale(1.16) translateX(${-36 + 72 * p}px)`;
+  // lift: zoom anchored on the bottom edge, so a face low in the photo rises above the subtitles
+  if (lift) transform = `scale(${lift + 0.05 * p}) translateX(${move === "left" ? 24 - 48 * p : move === "right" ? -24 + 48 * p : 0}px)`;
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: DEEP }}>
-      <Img src={staticFile(src)} style={{ width: 1080, height: 1920, objectFit: "cover", transform, transformOrigin: `50% ${originY}%` }} />
+      <Img src={staticFile(src)} style={{ width: 1080, height: 1920, objectFit: "cover", transform, transformOrigin: lift ? "50% 100%" : `50% ${originY}%` }} />
       <AbsoluteFill style={{ background: `linear-gradient(180deg, ${DEEP}f0 0%, ${DEEP}a0 27%, transparent 46%, transparent 60%, ${DEEP}a0 100%)` }} />
     </AbsoluteFill>
   );
@@ -231,7 +233,7 @@ const P1: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <>
-      <Photo src="multipac3/foto-developer.jpg" from={1.193} to={3.0} move="right" originY={50} />
+      <Photo src="multipac3/foto-developer.jpg" from={1.193} to={3.0} move="right" lift={1.45} />
       <Title at={t(1.3)} top={450} size={56}>¿Tienes un <span style={{ color: CYAN }}>ERP</span> o un sistema de <span style={{ color: CYAN }}>nómina</span>?</Title>
       <div style={{ position: "absolute", left: 0, right: 0, top: 650, display: "flex", justifyContent: "center", gap: 22 }}>
         <span style={{ transform: `scale(${bounce(f, t(1.4))})` }}><Pill bg="#fff" color={WORD}>ERP</Pill></span>
@@ -246,14 +248,14 @@ const G0: React.FC = () => (
   <>
     <StageLogo />
     <Title at={t(2.95)} top={540} size={56}>¿O eres fabricante de <span style={{ color: CYAN }}>software</span>?</Title>
-    <Illus3D src="multipac3/sistemas.png" at={t(3.1)} y={930} size={520} />
+    <Illus3D src="multipac3/sistemas.png" at={t(3.1)} y={900} size={470} />
   </>
 );
 
 // P2 — your customers, always stamping
 const P2: React.FC = () => (
   <>
-    <Photo src="multipac3/foto-tienda.jpg" from={5.939} to={9.8} move="left" originY={50} />
+    <Photo src="multipac3/foto-tienda.jpg" from={5.939} to={9.8} move="left" lift={1.25} />
     <Title at={t(6.1)} top={450} size={56}>Que tus clientes <span style={{ color: CYAN }}>siempre timbren</span></Title>
     <PopIn at={t(9.1)} top={640}><Pill d={IC.shield}>Timbrado confiable</Pill></PopIn>
   </>
@@ -295,7 +297,7 @@ const G1: React.FC = () => {
       <div style={{ position: "absolute", left: 0, right: 0, top: 590, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(11.26))})` }}>
         <Img src={staticFile("multipac2/logo-white.png")} style={{ width: 700 }} />
       </div>
-      <Illus3D src="multipac2/mascota.png" at={t(10.4)} y={990} size={430} />
+      <Illus3D src="multipac2/mascota.png" at={t(10.4)} y={960} size={360} />
     </>
   );
 };
@@ -305,10 +307,10 @@ const G2: React.FC = () => (
   <>
     <StageLogo />
     <Title at={t(14.7)} top={540} size={54}>Un solo <span style={{ color: CYAN }}>API</span> desde nuestro sandbox</Title>
-    <Illus3D src="multipac3/sandbox.png" at={t(14.8)} x={300} y={900} size={380} />
-    <div style={{ position: "absolute", left: 470, top: 870, opacity: soft(useCurrentFrame(), t(15.6), 8) }}><Chevrons size={44} /></div>
-    <Illus3D src="multipac2/gateway.png" at={t(15.92)} x={790} y={900} size={400} phase={1} />
-    <PopIn at={t(16.74)} top={1140}><Pill d={IC.network}>Más de 5 PACs</Pill></PopIn>
+    <Illus3D src="multipac3/sandbox.png" at={t(14.8)} x={300} y={860} size={360} />
+    <div style={{ position: "absolute", left: 470, top: 830, opacity: soft(useCurrentFrame(), t(15.6), 8) }}><Chevrons size={44} /></div>
+    <Illus3D src="multipac2/gateway.png" at={t(15.92)} x={790} y={860} size={380} phase={1} />
+    <PopIn at={t(16.74)} top={1070}><Pill d={IC.network}>Más de 5 PACs</Pill></PopIn>
   </>
 );
 
@@ -319,8 +321,8 @@ const G3: React.FC = () => {
     <>
       <StageLogo />
       <Title at={t(19.9)} top={540} size={54}>El manifiesto <span style={{ color: CYAN }}>con cada PAC</span></Title>
-      <Illus3D src="multipac2/manifiesto.png" at={t(20.18)} y={860} size={400} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1100, display: "flex", justifyContent: "center", gap: 16 }}>
+      <Illus3D src="multipac2/manifiesto.png" at={t(20.18)} y={840} size={360} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1060, display: "flex", justifyContent: "center", gap: 16 }}>
         {[0, 1, 2, 3, 4].map((i) => {
           const at = t(21.0 + i * 0.2);
           return (
@@ -340,7 +342,7 @@ const G4: React.FC = () => (
   <>
     <StageLogo />
     <Title at={t(26.7)} top={540} size={54}>El timbrado <span style={{ color: CYAN }}>deja de ser una preocupación</span></Title>
-    <Illus3D src="multipac3/relajado.png" at={t(26.9)} y={950} size={500} />
+    <Illus3D src="multipac3/relajado.png" at={t(26.9)} y={910} size={440} />
   </>
 );
 
@@ -350,18 +352,18 @@ const G9: React.FC = () => {
   return (
     <>
       <Title at={t(36.5)} top={450} size={46} color="rgba(255,255,255,.85)">Súbete al ecosistema Detecno</Title>
-      <Illus3D src="multipac2/festejo.png" at={t(36.7)} y={730} size={400} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 950, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(37.14))})` }}>
+      <Illus3D src="multipac2/festejo.png" at={t(36.7)} y={700} size={340} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 900, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(37.14))})` }}>
         <Img src={staticFile("multipac2/logo-white.png")} style={{ width: 560 }} />
       </div>
-      <Title at={t(37.8)} top={1060} size={50}>Una API, <span style={{ color: CYAN }}>múltiples rutas</span></Title>
-      <PopIn at={t(38.4)} top={1190}>
+      <Title at={t(37.8)} top={1000} size={50}>Una API, <span style={{ color: CYAN }}>múltiples rutas</span></Title>
+      <PopIn at={t(38.5)} top={1100}>
         <div style={{ display: "flex", alignItems: "center", gap: 18, background: CYAN, borderRadius: 999, padding: "18px 40px", boxShadow: "0 18px 40px rgba(37,250,254,.35)" }}>
           <span style={{ fontFamily: SANS, fontWeight: 700, fontSize: 42, color: DEEP }}>Conéctate al sandbox</span>
           <Chevrons size={34} color={DEEP} />
         </div>
       </PopIn>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1300, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 32, color: "rgba(255,255,255,.8)", opacity: soft(f, t(38.9), 10) }}>multipac.ai</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1210, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 32, color: "rgba(255,255,255,.8)", opacity: soft(f, t(38.9), 10) }}>multipac.ai</div>
     </>
   );
 };
@@ -558,7 +560,7 @@ const PAGES: { words: Word[]; start: number; end: number }[] = (() => {
   return pages.map((p, i) => ({
     words: p,
     start: p[0][1] - 0.12,
-    end: i + 1 < pages.length ? pages[i + 1][0][1] - 0.12 : VOICE_END + 0.6,
+    end: i + 1 < pages.length ? pages[i + 1][0][1] - 0.12 : VOICE_END + 0.25,
   }));
 })();
 
@@ -572,9 +574,9 @@ const Subtitles: React.FC = () => {
   const o = isLast ? interpolate(f, [start, start + 4, t(page.end) - 6, t(page.end)], [0, 1, 1, 0], clamp) : interpolate(f, [start, start + 4], [0, 1], clamp);
   const y = interpolate(f, [start, start + 6], [16, 0], { ...clamp, easing: Easing.out(Easing.cubic) });
   return (
-    // bottom edge at y = 1300 (approved position), Barlow SemiBold as the toolkit asks for video subtitles
-    <div style={{ position: "absolute", left: 80, right: 80, bottom: 1920 - 1300, display: "flex", justifyContent: "center", opacity: o, transform: `translateY(${y}px)` }}>
-      <div style={{ background: "rgba(4,13,61,.92)", borderRadius: 24, padding: "16px 30px 18px", maxWidth: 920, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 48, lineHeight: 1.22, color: "#fff", boxShadow: "0 14px 34px rgba(4,13,61,.3)", border: "1px solid rgba(37,250,254,.18)" }}>
+    // bottom edge at y = 1350: lowered so the box never touches faces or graphics (those stay above y ≈ 1170), Barlow SemiBold as the toolkit asks for video subtitles
+    <div style={{ position: "absolute", left: 80, right: 80, bottom: 1920 - 1350, display: "flex", justifyContent: "center", opacity: o, transform: `translateY(${y}px)` }}>
+      <div style={{ background: "rgba(4,13,61,.92)", borderRadius: 24, padding: "14px 28px 16px", maxWidth: 940, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 44, lineHeight: 1.2, color: "#fff", boxShadow: "0 14px 34px rgba(4,13,61,.3)", border: "1px solid rgba(37,250,254,.18)" }}>
         {page.words.map(([w, at], i) => {
           const key = w.startsWith("*");
           const on = sec >= at - 0.08;
