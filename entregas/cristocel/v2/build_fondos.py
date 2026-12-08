@@ -20,7 +20,10 @@ IL = lambda n: u(f"v2/ilustraciones/{n}.png")
 # Paleta v2
 MED, LEON, ELEC, CIELO, TURQ, AMBAR, CREMA = "#0A1630", "#1C4678", "#2F6BFF", "#A9C8FF", "#2BA39B", "#F4B63F", "#F7F3EC"
 
-CSS = f"""
+FONT = lambda w: (ROOT / "v2" / "fonts" / f"Causten-{w}.otf").as_uri()
+FACES = "".join(f"@font-face{{font-family:Causten;font-weight:{n};src:url('{FONT(w)}')}}" for w, n in [("Thin",100),("Light",300),("Regular",400),("ExtraBold",800)])
+
+CSS = FACES + f"""
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:1920px;height:1080px;overflow:hidden;position:relative;font-family:Montserrat}}
 .abs{{position:absolute}}
@@ -139,8 +142,8 @@ for i, c in enumerate([LEON, ELEC, TURQ, AMBAR, CREMA]):
     sw += f"<div class='abs' style='top:{200+i*90}px;left:{1040+i*60}px;width:520px;height:330px;border-radius:36px;background:linear-gradient(150deg,{c},{c}dd);box-shadow:0 40px 80px -30px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.2)'></div>"
 pages[17] = divider(sw)
 pages[20] = divider(glow(300,1200,600,500,"rgba(47,107,255,.45)")
-                    + "<div class='abs' style='top:130px;left:1120px;font:700 520px/1 Montserrat;letter-spacing:-20px;background:linear-gradient(160deg,#fff 20%,#7FA6FF 70%,#2BA39B);-webkit-background-clip:text;color:transparent'>Aa</div>"
-                    + "<div class='abs' style='top:760px;left:1150px;font:400 44px Poppins;color:rgba(255,255,255,.55)'>Montserrat · Poppins</div>")
+                    + "<div class='abs' style='top:130px;left:1120px;font:800 520px/1 Causten;letter-spacing:-20px;background:linear-gradient(160deg,#fff 20%,#7FA6FF 70%,#2BA39B);-webkit-background-clip:text;color:transparent'>Aa</div>"
+                    + "<div class='abs' style='top:760px;left:1150px;font:400 44px Causten;color:rgba(255,255,255,.55)'>Causten</div>")
 ic4 = [('icono-escudo',170,1240,300),('icono-senal',150,1610,230),('icono-ahorro',560,1300,260),('icono-esim',480,1620,260),('icono-soporte',800,1560,170)]
 pages[23] = divider(glow(300,1200,600,500,"rgba(47,107,255,.45)") + "".join(
     box(t-20, l-20, s+40, s+40, "glass", "border-radius:44px") + img(IL(n), t, l, s, s, "fit") for n,t,l,s in ic4))
@@ -255,12 +258,12 @@ for l, c in zip([112, 444, 776, 1108, 1440], [MED, ELEC, TURQ, AMBAR, CREMA]):
     p19 += box(290, l, 316, 380, "abs", f"border-radius:28px;background:linear-gradient(160deg,{c},{c}e6);box-shadow:0 30px 60px -30px rgba(10,22,48,.35);border:1px solid rgba(10,22,48,.08)")
 pages[19] = page("light", p19)
 
-# ---------- P21 Montserrat ----------
+# ---------- P21 Causten ----------
 pages[21] = page("light", light_frame()
-    + f"<div class='abs' style='top:200px;left:1330px;font:700 400px/1 Montserrat;letter-spacing:-14px;background:linear-gradient(160deg,{LEON},{ELEC});-webkit-background-clip:text;color:transparent'>Aa</div>"
+    + f"<div class='abs' style='top:200px;left:1330px;font:800 400px/1 Causten;letter-spacing:-14px;background:linear-gradient(160deg,{LEON},{ELEC});-webkit-background-clip:text;color:transparent'>Aa</div>"
     + box(590, 760, 1048, 300))
 
-# ---------- P22 Poppins ----------
+# ---------- P22 Causten jerarquías ----------
 p22 = light_frame()
 for t in (612, 704, 796, 880):
     p22 += f"<div class='abs' style='top:{t}px;left:112px;width:1696px;height:1px;background:rgba(10,22,48,.10)'></div>"
