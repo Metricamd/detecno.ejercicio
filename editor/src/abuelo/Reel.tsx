@@ -1,8 +1,9 @@
 // Entrega de donativos a la casa de abuelos "El Abuelo Feliz".
 // Edición según estilo.md (vlog a cámara, referencia ref/referencia.mp4):
 // jump cuts sin silencios (scripts/abuelo_cut.py → public/abuelo/edit.mp4),
-// punch-in alterno 1,0/1,2 en cada corte, gancho cinético, tarjeta de título,
-// palabra clave gigante, b-roll con rótulos y subtítulos palabra a palabra.
+// punch-in alterno 1,0/1,2 en cada corte, gancho cinético, palabra clave gigante,
+// b-roll con rótulos, subtítulos palabra a palabra, stickers de marca
+// (Yolito, corazones, likes) y cierre con el logo de Yolapp.
 import { loadFont } from "@remotion/fonts";
 import { measureText } from "@remotion/layout-utils";
 import React from "react";
@@ -17,10 +18,12 @@ import {
   useCurrentFrame,
 } from "remotion";
 import edit from "./edit.json";
+import { BrandStickers, BURSTS, LogoBug, Outro, STICKERS } from "./Stickers";
 import WORDS from "./words.json";
 
 const FPS = 30;
-export const ABUELO_DURATION = Math.round(edit.duration * FPS);
+const OUTRO = 2; // s de cierre con el logo tras la última palabra
+export const ABUELO_DURATION = Math.round((edit.duration + OUTRO) * FPS);
 const f = (s: number) => Math.round(s * FPS);
 
 const POPPINS = "Poppins";
@@ -30,15 +33,11 @@ loadFont({ family: POPPINS, url: staticFile("fonts/poppins-latin-600-normal.woff
 loadFont({ family: INTER, url: staticFile("fonts/inter-latin-500-normal.woff2"), weight: "500" });
 loadFont({ family: ANTON, url: staticFile("fonts/anton-latin-400-normal.woff2"), weight: "400" });
 
-const PINK = "#F7C6D9";
-const HOT = "#FF5FA8";
-const RED = "#F0443A";
 
 /* ------------------------------------------------------------------ */
 /* Momentos clave (s, tiempo del vídeo ya cortado)                     */
 /* ------------------------------------------------------------------ */
-const HOOK_END = 6.36; // gancho cinético hasta "justamente"
-const CARD = { from: 6.36, to: 8.6 }; // tarjeta de título (hasta el corte)
+const HOOK_END = 8.6; // gancho cinético hasta "El Abuelo Feliz" (sin tarjeta de título: corrección)
 const SUBS_FROM = 9.0; // subtítulos desde "La verdad…"
 const GIANT = { from: 15.72, to: 17.22 }; // "SÍ ESTÁN / LLEGANDO" (1,5 s)
 const BROLL = { from: 22.94, to: 24.74, srcFrom: 0 }; // planos de las bolsas
@@ -51,14 +50,14 @@ const LABELS = [
 /* 1. A-roll con punch-in alterno (§6)                                 */
 /* ------------------------------------------------------------------ */
 // Cortes de silencio + inicios de frase en tramos largos (un plano cada ~2,3 s).
-const EXTRA_SPLITS = [2.8, 5.26, 10.52, 15.72, 17.26, 28.22, 34.46, 43.66, 46.88, 49.36];
+const EXTRA_SPLITS = [2.8, 5.24, 10.52, 15.72, 17.26, 28.26, 33.8, 42.84, 46.04, 48.5];
 const SHOTS = [0, ...edit.cuts, ...EXTRA_SPLITS].sort((a, b) => a - b);
 
 // Punto de interés para el punch-in (fracción del encuadre).
 const focusAt = (t: number) => {
   if (t < 19.37) return { x: 0.55, y: 0.38 }; // ella sola
   if (t < 30.4) return { x: 0.55, y: 0.45 }; // entrega de bolsas
-  if (t < 43.66) return { x: 0.68, y: 0.4 }; // plano a dos, habla ella
+  if (t < 42.84) return { x: 0.68, y: 0.4 }; // plano a dos, habla ella
   return { x: 0.3, y: 0.4 }; // habla Andy
 };
 
@@ -114,13 +113,24 @@ const HOOK: HookScreen[] = [
   },
   {
     from: 3.96,
-    to: HOOK_END,
+    to: 6.36,
     top: 230,
     lines: [
       [w("de", 3.96), w("todo", 4.08), w("lo", 4.22), w("que", 4.38)],
       [w("se", 4.44), w("recolectó", 4.68)],
-      [w("para", 5.26)],
+      [w("para", 5.24)],
       [w("justamente", 5.6)],
+    ],
+  },
+  {
+    from: 6.36,
+    to: HOOK_END,
+    top: 1160,
+    lines: [
+      [w("la", 6.36), w("casa", 6.86)],
+      [w("de", 7.22), w("abuelos", 7.3)],
+      [w("El", 7.78), w("Abuelo", 7.94)],
+      [w("Feliz", 8.24)],
     ],
   },
 ];
@@ -204,62 +214,6 @@ const Collage: React.FC = () => {
           />
         );
       })}
-    </AbsoluteFill>
-  );
-};
-
-/* ------------------------------------------------------------------ */
-/* 3. Tarjeta de título (§3.3)                                         */
-/* ------------------------------------------------------------------ */
-const Star: React.FC<{ x: number; y: number; s: number; r: number }> = ({ x, y, s, r }) => (
-  <svg style={{ position: "absolute", left: x, top: y, width: s, height: s, transform: `rotate(${r}deg)` }} viewBox="0 0 100 100">
-    <path d="M50 4 L61 38 L96 38 L68 59 L78 94 L50 73 L22 94 L32 59 L4 38 L39 38 Z" fill="none" stroke={HOT} strokeWidth={5} strokeLinejoin="round" />
-  </svg>
-);
-const STARS = [
-  [120, 640, 120, -8],
-  [180, 840, 70, 12],
-  [140, 1010, 90, -20],
-  [810, 560, 80, 15],
-  [860, 760, 110, -5],
-  [800, 960, 60, 25],
-  [700, 1090, 75, 8],
-  [250, 1120, 50, -12],
-] as const;
-const TitleCard: React.FC = () => {
-  const frame = useCurrentFrame();
-  const face = ["cara1", "cara3", "cara2"][Math.floor(frame / 15) % 3]; // stop-motion cada 0,5 s
-  return (
-    <AbsoluteFill>
-      <div style={{ position: "absolute", left: 81, top: 170, width: 918, height: 1050, background: PINK, boxShadow: "0 10px 40px rgba(0,0,0,.18)" }}>
-        {STARS.map(([x, y, s, r], i) => (
-          <Star key={i} x={x - 81} y={y - 170} s={s} r={r} />
-        ))}
-        <div style={{ position: "absolute", right: 40, top: 30, fontFamily: POPPINS, fontWeight: 600, fontSize: 28, color: RED }}>El Abuelo Feliz</div>
-        <div
-          style={{
-            position: "absolute",
-            top: 80,
-            width: "100%",
-            textAlign: "center",
-            fontFamily: ANTON,
-            fontSize: 105,
-            lineHeight: 1.0,
-            color: HOT,
-            WebkitTextStroke: "6px #fff",
-            paintOrder: "stroke fill",
-            letterSpacing: "-0.01em",
-          }}
-        >
-          DONATIVOS QUE
-          <br />
-          SÍ LLEGAN
-        </div>
-        <Img
-          src={staticFile(`abuelo/${face}_cut.png`)}
-          style={{ position: "absolute", left: "50%", top: 380, height: 520, transform: "translateX(-50%)", filter: "drop-shadow(0 8px 20px rgba(0,0,0,.25))" }}
-        />
-      </div>
     </AbsoluteFill>
   );
 };
@@ -382,8 +336,9 @@ const Subtitles: React.FC = () => {
 const SFX: { src: string; at: number; volume: number }[] = [
   { src: "sfx/pop.wav", at: 0.74, volume: 0.35 }, // sticker de Andy
   ...THUMBS.map((th) => ({ src: "sfx/pop.wav", at: th.at, volume: 0.25 })),
-  { src: "sfx/whoosh.wav", at: CARD.from - 0.05, volume: 0.3 }, // tarjeta de título
-  { src: "sfx/ding.wav", at: CARD.from + 0.05, volume: 0.3 },
+  ...STICKERS.map((st) => ({ src: "sfx/pop.wav", at: st.at, volume: 0.22 })),
+  ...BURSTS.map((b) => ({ src: "sfx/ding.wav", at: b.at, volume: 0.18 })),
+  { src: "sfx/whoosh.wav", at: edit.duration - 0.1, volume: 0.3 }, // cierre con logo
   { src: "sfx/pop.wav", at: GIANT.from, volume: 0.3 },
   ...LABELS.map((l) => ({ src: "sfx/pop.wav", at: l.from, volume: 0.25 })),
 ];
@@ -392,7 +347,9 @@ export const AbueloReel: React.FC = () => {
   const total = ABUELO_DURATION;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <ARoll />
+      <Sequence durationInFrames={f(edit.duration)}>
+        <ARoll />
+      </Sequence>
       <Sequence from={f(BROLL.from)} durationInFrames={f(BROLL.to - BROLL.from)}>
         <BRoll />
       </Sequence>
@@ -400,9 +357,6 @@ export const AbueloReel: React.FC = () => {
       <Sequence durationInFrames={f(HOOK_END)}>
         <Collage />
         <Hook />
-      </Sequence>
-      <Sequence from={f(CARD.from)} durationInFrames={f(CARD.to - CARD.from)}>
-        <TitleCard />
       </Sequence>
       <Sequence from={f(GIANT.from)} durationInFrames={f(GIANT.to - GIANT.from)}>
         <GiantWord />
@@ -413,6 +367,13 @@ export const AbueloReel: React.FC = () => {
         </Sequence>
       ))}
       <Subtitles />
+      <BrandStickers />
+      <Sequence from={f(HOOK_END)} durationInFrames={f(edit.duration - HOOK_END)}>
+        <LogoBug />
+      </Sequence>
+      <Sequence from={f(edit.duration)}>
+        <Outro />
+      </Sequence>
 
       <Audio
         src={staticFile("abuelo/music.m4a")}

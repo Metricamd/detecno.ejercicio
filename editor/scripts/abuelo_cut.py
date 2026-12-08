@@ -15,7 +15,7 @@ VAD = json.load(open("work/mi/vad_0.65.json"))
 WORDS = json.load(open("work/mi/words.json"))
 DUR = 60.672
 AIR = 0.08
-FALSOS = [(14.56, 15.58), (28.20, 29.90), (35.32, 37.38)]  # "para para para" -> "para"; "son este" -> "son"; "los... mmm" -> "los"
+FALSOS = [(14.56, 15.58), (28.20, 29.90), (35.32, 37.38), (40.827, 41.667)]  # "para para para" -> "para"; "son este" -> "son"; "los... mmm" -> "los"; 1.er "o cosas así" repetido (corrección del usuario)
 
 # 1. tramos a conservar
 cuts = [(a[1] + AIR, b[0] - AIR) for a, b in zip(VAD, VAD[1:]) if b[0] - a[1] > 0.3]

@@ -42,6 +42,10 @@
   ],
   [
    38.93333333333333,
+   40.833333333333336
+  ],
+  [
+   41.666666666666664,
    45.166666666666664
   ],
   [
@@ -72,12 +76,13 @@
   24.967,
   30.4,
   31.667,
-  37.9,
-  39.933,
-  40.867,
-  50.767
+  33.567,
+  37.067,
+  39.1,
+  40.033,
+  49.933
  ],
- "duration": 51.933,
+ "duration": 51.1,
  "words": [
   {
    "text": "estamos",
@@ -537,260 +542,260 @@
   },
   {
    "text": "hay",
-   "start": 33.913,
-   "end": 34.673,
+   "start": 33.567,
+   "end": 33.84,
    "src": 41.18
   },
   {
    "text": "gente",
-   "start": 34.673,
-   "end": 35.093,
+   "start": 33.84,
+   "end": 34.26,
    "src": 41.94
   },
   {
    "text": "enferma",
-   "start": 35.093,
-   "end": 35.533,
+   "start": 34.26,
+   "end": 34.7,
    "src": 42.36
   },
   {
    "text": "de",
-   "start": 35.533,
-   "end": 35.593,
+   "start": 34.7,
+   "end": 34.76,
    "src": 42.8
   },
   {
    "text": "diabetes,",
-   "start": 35.593,
-   "end": 36.073,
+   "start": 34.76,
+   "end": 35.24,
    "src": 42.86
   },
   {
    "text": "pues",
-   "start": 36.793,
-   "end": 36.933,
+   "start": 35.96,
+   "end": 36.1,
    "src": 44.06
   },
   {
    "text": "no",
-   "start": 36.933,
-   "end": 37.073,
+   "start": 36.1,
+   "end": 36.24,
    "src": 44.2
   },
   {
    "text": "queríamos",
-   "start": 37.073,
-   "end": 37.513,
+   "start": 36.24,
+   "end": 36.68,
    "src": 44.34
   },
   {
    "text": "como",
-   "start": 37.513,
-   "end": 38.093,
+   "start": 36.68,
+   "end": 37.26,
    "src": 44.78
   },
   {
    "text": "arriesgarnos",
-   "start": 38.093,
-   "end": 38.893,
+   "start": 37.26,
+   "end": 38.06,
    "src": 45.76
   },
   {
    "text": "en",
-   "start": 38.893,
-   "end": 39.293,
+   "start": 38.06,
+   "end": 38.46,
    "src": 46.56
   },
   {
    "text": "su",
-   "start": 39.293,
-   "end": 40.207,
+   "start": 38.46,
+   "end": 39.373,
    "src": 46.96
   },
   {
    "text": "alimentación.",
-   "start": 40.207,
-   "end": 40.867,
+   "start": 39.373,
+   "end": 40.033,
    "src": 48.14
   },
   {
    "text": "Pero",
-   "start": 41.173,
-   "end": 41.233,
+   "start": 40.34,
+   "end": 40.4,
    "src": 49.54
   },
   {
    "text": "cuéntanos,",
-   "start": 41.233,
-   "end": 41.573,
+   "start": 40.4,
+   "end": 40.74,
    "src": 49.6
   },
   {
    "text": "¿necesitan",
-   "start": 41.693,
-   "end": 42.253,
+   "start": 40.86,
+   "end": 41.42,
    "src": 50.06
   },
   {
    "text": "algo",
-   "start": 42.253,
-   "end": 42.533,
+   "start": 41.42,
+   "end": 41.7,
    "src": 50.62
   },
   {
    "text": "más?",
-   "start": 42.533,
-   "end": 43.073,
+   "start": 41.7,
+   "end": 42.24,
    "src": 50.9
   },
   {
    "text": "Pues",
-   "start": 43.073,
-   "end": 43.773,
+   "start": 42.24,
+   "end": 42.94,
    "src": 51.44
   },
   {
    "text": "agradecemos",
-   "start": 43.773,
-   "end": 45.133,
+   "start": 42.94,
+   "end": 44.3,
    "src": 52.14
   },
   {
    "text": "el",
-   "start": 45.133,
-   "end": 45.653,
+   "start": 44.3,
+   "end": 44.82,
    "src": 53.5
   },
   {
    "text": "apoyo",
-   "start": 45.653,
-   "end": 45.873,
+   "start": 44.82,
+   "end": 45.04,
    "src": 54.02
   },
   {
    "text": "que",
-   "start": 45.873,
-   "end": 45.993,
+   "start": 45.04,
+   "end": 45.16,
    "src": 54.24
   },
   {
    "text": "nos",
-   "start": 45.993,
-   "end": 46.173,
+   "start": 45.16,
+   "end": 45.34,
    "src": 54.36
   },
   {
    "text": "están",
-   "start": 46.173,
-   "end": 46.293,
+   "start": 45.34,
+   "end": 45.46,
    "src": 54.54
   },
   {
    "text": "brindado",
-   "start": 46.293,
-   "end": 46.873,
+   "start": 45.46,
+   "end": 46.04,
    "src": 54.66
   },
   {
    "text": "y",
-   "start": 46.873,
-   "end": 47.493,
+   "start": 46.04,
+   "end": 46.66,
    "src": 55.24
   },
   {
    "text": "a",
-   "start": 47.493,
-   "end": 47.553,
+   "start": 46.66,
+   "end": 46.72,
    "src": 55.86
   },
   {
    "text": "nombre",
-   "start": 47.553,
-   "end": 47.773,
+   "start": 46.72,
+   "end": 46.94,
    "src": 55.92
   },
   {
    "text": "del",
-   "start": 47.773,
-   "end": 47.933,
+   "start": 46.94,
+   "end": 47.1,
    "src": 56.14
   },
   {
    "text": "hogar",
-   "start": 47.933,
-   "end": 48.133,
+   "start": 47.1,
+   "end": 47.3,
    "src": 56.3
   },
   {
    "text": "del",
-   "start": 48.133,
-   "end": 48.253,
+   "start": 47.3,
+   "end": 47.42,
    "src": 56.5
   },
   {
    "text": "Abuelo",
-   "start": 48.253,
-   "end": 48.513,
+   "start": 47.42,
+   "end": 47.68,
    "src": 56.62
   },
   {
    "text": "Feliz.",
-   "start": 48.513,
-   "end": 48.813,
+   "start": 47.68,
+   "end": 47.98,
    "src": 56.88
   },
   {
    "text": "Nos",
-   "start": 49.373,
-   "end": 49.553,
+   "start": 48.54,
+   "end": 48.72,
    "src": 57.74
   },
   {
    "text": "sentimos",
-   "start": 49.553,
-   "end": 49.973,
+   "start": 48.72,
+   "end": 49.14,
    "src": 57.92
   },
   {
    "text": "agradecidos",
-   "start": 49.973,
-   "end": 50.633,
+   "start": 49.14,
+   "end": 49.8,
    "src": 58.34
   },
   {
    "text": "que",
-   "start": 50.633,
-   "end": 50.927,
+   "start": 49.8,
+   "end": 50.093,
    "src": 59.0
   },
   {
    "text": "nos",
-   "start": 50.927,
-   "end": 51.087,
+   "start": 50.093,
+   "end": 50.253,
    "src": 59.66
   },
   {
    "text": "hayan",
-   "start": 51.087,
-   "end": 51.247,
+   "start": 50.253,
+   "end": 50.413,
    "src": 59.82
   },
   {
    "text": "tomado",
-   "start": 51.247,
-   "end": 51.507,
+   "start": 50.413,
+   "end": 50.673,
    "src": 59.98
   },
   {
    "text": "en",
-   "start": 51.507,
-   "end": 51.607,
+   "start": 50.673,
+   "end": 50.773,
    "src": 60.24
   },
   {
    "text": "cuenta.",
-   "start": 51.607,
-   "end": 51.847,
+   "start": 50.773,
+   "end": 51.013,
    "src": 60.34
   }
  ]

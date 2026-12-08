@@ -95,4 +95,16 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×1,875). `[SUPOSICION
 
 ---
 ## Correcciones del usuario (se añaden aquí y tienen prioridad sobre lo anterior)
-_(vacío)_
+> Pedidas por el usuario el 2026-12-08 sobre el borrador 1 del vídeo de El Abuelo Feliz (`entregas/abuelo-feliz-borrador-1.mp4`). El resultado está en `entregas/abuelo-feliz-borrador-2.mp4`.
+- **Sin tarjeta de título con la cara** (2026-12-08). Esta corrección sustituye a §3.3: no se usa la tarjeta rosa con el recorte de la cara en stop-motion. Ese tramo lo cubre el gancho cinético (§3.1), que sigue hasta terminar la frase de presentación.
+- **Quitar frases repetidas** (2026-12-08). Además de silencios y muletillas, se corta toda coletilla que se repite en la misma frase o en la siguiente (por ejemplo, un "o cosas así" dicho dos veces): se deja solo la segunda.
+- **Stickers de marca "de ayuda"** (2026-12-08):
+  - **Yolito**, la mascota de Yolapp (`public/abuelo/yolito.png`), sale 2–3 veces por vídeo con 2,5–3,5 s en pantalla: en la presentación y en los momentos de "entregar" o "ayudar".
+  - **Likes**: burbuja circular con el degradado azul→morado del logo y un pulgar blanco, de 190 px. Se usan cuando se habla de un logro o de agradecimiento.
+  - **Corazones**: con el degradado rosa→rojo del logo y contorno blanco de 7 px, de 170 px. Van sueltos o en una ráfaga de 6–9 corazones que suben en 1,8 s, en las frases emotivas ("a las manos de quien lo necesita", "agradecidos").
+  - Animación: pop con spring de rebote (damping 9, stiffness 180), flotación de ±8 px y giro de ±4°, y salida de 5 fotogramas. Cada sticker suena con un pop y cada ráfaga con un ding suave.
+  - Nunca tapan caras ni la franja de subtítulos (y 1168–1260).
+- **Logo de Yolapp** (2026-12-08):
+  - Logo a color (`public/abuelo/yolapp_logo.png`) en una pastilla blanca arriba a la izquierda, de 190 px de ancho, desde que termina el gancho hasta el final.
+  - **Cierre de 2 s**: degradado rosa #FF0A6C → morado #7A16E0 → azul #1A7FE8, logo en blanco de 760 px y Yolito debajo, con un whoosh.
+  - Colores de la marca para los gráficos: azul #1A7FE8, morado #7A16E0, rosa #FF0A6C y rojo #FF4A3A. Sustituyen a la paleta rosa de §7 en los vídeos de Yolapp.
