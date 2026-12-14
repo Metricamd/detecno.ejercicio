@@ -49,7 +49,7 @@ p{margin:0}
 .cover>.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
 .cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,14,6,.55) 0%,rgba(25,14,6,0) 30%,rgba(25,14,6,0) 45%,rgba(25,14,6,.92) 78%)}
 .cover>*:not(.bgimg){position:relative;z-index:1}
-.cover .top{display:flex;justify-content:space-between;align-items:center}
+.cover .top{display:flex;justify-content:flex-end;align-items:center}
 .cover .bot{margin-top:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
 .cover h1{font-size:clamp(38px,6.4vw,58px)}
 .cover h1 span{color:var(--or)}
@@ -208,7 +208,6 @@ h2{font-size:clamp(30px,4.6vw,44px)}
 <section class="pg cover in">
   <img class="bgimg" src="img/foto-hero.jpg" alt="Cuadrilla de técnicos electricistas en una subestación al atardecer; uno revisa su teléfono">
   <div class="top">
-    <span class="logo"><b>F</b><svg viewBox="0 0 20 30"><path d="M13 1 2 17h7l-3 12 12-17h-7z" fill="#FFB81C"/></svg><i>M</i></span>
     <img class="cim" src="img/logo-cimatic-blanco.png" alt="Cimatic · Automatizar es crecer">
   </div>
   <div class="bot">
@@ -336,7 +335,6 @@ h2{font-size:clamp(30px,4.6vw,44px)}
     <div class="ph"><img src="img/scr-login.png" alt="Pantalla de inicio de sesión de FSM, un producto de Cimatic"></div>
   </div>
   <div class="in foot" style="padding-block:22px">
-    <span class="logo"><b>F</b><svg viewBox="0 0 20 30"><path d="M13 1 2 17h7l-3 12 12-17h-7z" fill="#FFB81C"/></svg><i>M</i></span>
     <span>Field Services Mobile · Pantallas reales de la app con datos de ejemplo</span>
     <span class="brands"><img class="cim" src="img/logo-cimatic-blanco.png" alt="Cimatic"><img class="inf" src="img/logo-infor.png" alt="Infor"></span>
   </div>
