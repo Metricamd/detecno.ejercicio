@@ -223,8 +223,8 @@ h2{font-size:clamp(30px,4.6vw,44px)}
     <div>
       <p class="k">Qué es FSM</p>
       <h2>La oficina se queda en la oficina. El control viaja con tu equipo.</h2>
-      <p class="big">FSM conecta a la gente que trabaja en la calle con tu ERP. Cada orden, foto, firma, material y hora trabajada se registra en el momento y en el lugar donde ocurre, y llega a tu sistema sin recapturar nada.</p>
-      <p class="big">Está pensada para empresas con personal en campo: mantenimiento, infraestructura eléctrica, instalaciones, servicio técnico y equipos de ventas que visitan clientes.</p>
+      <p class="big">FSM conecta a la gente que trabaja en la calle con tu ERP. Cada orden, foto, firma, material y hora trabajada se registra en el momento y en el lugar donde ocurre, y llega a tu sistema sin recapturar nada. El resultado: más productividad, trazabilidad de cada servicio y respuestas más rápidas a tus clientes.</p>
+      <p class="big">Está pensada para empresas con personal en campo: mantenimiento, infraestructura eléctrica, instalaciones, servicio técnico y equipos de ventas que visitan clientes. Funciona en equipos Android de gama media, los que ya usa tu personal.</p>
     </div>
     <div class="pains">
       <div class="pain"><span class="ic"><svg viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.6a10 10 0 0 1 14 0M8.5 16.4a5 5 0 0 1 7 0M12 20h.01M3 3l18 18"/></svg></span><div><h3>¿Sin señal en la obra?</h3><p>Se trabaja igual. La información se sincroniza al volver a la oficina.</p></div></div>
@@ -257,7 +257,7 @@ h2{font-size:clamp(30px,4.6vw,44px)}
   <div class="showcase">
     <figure><figcaption>Citas del día</figcaption><div class="ph"><img src="img/scr-citas.png" alt="Lista de citas con fecha, cliente, hora y tipo"></div></figure>
     <figure><figcaption>Orden de servicio</figcaption><div class="ph"><img src="img/scr-sro-lineas.png" alt="Orden de servicio con avance de obra, líneas y operaciones"></div></figure>
-    <figure><figcaption>Materiales</figcaption><div class="ph"><img src="img/scr-materiales.png" alt="Materiales asignados con cantidades planeadas, usadas y disponibles"></div></figure>
+    <figure><figcaption>Incidencias</figcaption><div class="ph"><img src="img/scr-incidencias.png" alt="Lista de incidencias con fecha, estado y cliente"></div></figure>
   </div>
 </section>
 
@@ -302,7 +302,7 @@ h2{font-size:clamp(30px,4.6vw,44px)}
     <div>
       <p class="k">Integración</p>
       <h2 style="font-size:clamp(28px,4vw,38px)">Conectada a tu ERP, sin doble captura.</h2>
-      <p class="big">FSM se comunica con Infor SyteLine a través de una base de datos intermedia que evita conflictos de sincronización. El acceso usa los mismos usuarios, contraseñas y roles de Infor.</p>
+      <p class="big">FSM se comunica con Infor SyteLine a través de una base de datos intermedia que evita conflictos de sincronización. El acceso se valida con Infor, con los mismos usuarios, contraseñas y roles, y toda la comunicación viaja cifrada.</p>
       <div class="partner"><img src="img/logo-infor.png" alt="Infor">Desarrollada por Cimatic, partner de Infor</div>
     </div>
     <div class="flow">
@@ -328,7 +328,7 @@ h2{font-size:clamp(30px,4.6vw,44px)}
       <p>Agenda una demostración con el equipo de Cimatic y descubre cómo FSM se adapta a los procesos de tu empresa.</p>
       <a class="cta" href="https://www.cimatic.com.mx">Agenda tu demo · cimatic.com.mx</a>
     </div>
-    <div class="ph"><img src="img/scr-sro-tiempo.png" alt="Orden con cronómetro de tiempo, cliente y materiales"></div>
+    <div class="ph"><img src="img/scr-login.png" alt="Pantalla de inicio de sesión de FSM, un producto de Cimatic"></div>
   </div>
   <div class="in foot" style="padding-block:22px">
     <span class="logo"><b>F</b><svg viewBox="0 0 20 30"><path d="M13 1 2 17h7l-3 12 12-17h-7z" fill="#FFB81C"/></svg><i>M</i></span>
@@ -364,13 +364,13 @@ h2{font-size:clamp(30px,4.6vw,44px)}
     ['time','Cronómetro de mano de obra','Inicia y detén el tiempo de trabajo; se convierte en horas registradas en tu ERP.'],
     ['map','Mapas','Ubica órdenes y unidades en Google Maps y consulta la infraestructura en GIS.'],
     ['data','Clientes, socios y equipos','Datos de contacto, ubicación y fechas de mantenimiento, con llamada y correo a un toque.'],
-    ['sync','Sincronización segura','Trabaja sin conexión y resuelve cualquier conflicto desde un solo módulo.']
+    ['sync','Sincronización inteligente','Sincroniza solo lo que cambió para ahorrar datos y muestra cualquier conflicto en un solo módulo.']
   ];
   document.getElementById('feats').innerHTML = feats.map(([k,t,d,hot]) =>
     `<div class="f${hot?' hot':''}">${svg(k)}<h3>${t}</h3><p>${d}</p></div>`).join('');
 
   const steps = [
-    ['Sincroniza','En la oficina, la app descarga las órdenes, citas y materiales asignados.'],
+    ['Sincroniza','Con conexión, en la oficina, inicias sesión y la app descarga las órdenes, citas y materiales asignados.'],
     ['Inicia jornada','Al llegar a campo se registra la hora y la ubicación de entrada.'],
     ['Trabaja sin señal','Fotos, firmas, materiales, tiempos e inspecciones se guardan en el teléfono.'],
     ['Todo se actualiza','Al reconectarse, la información llega a SyteLine y los documentos a IDM.']
@@ -379,7 +379,7 @@ h2{font-size:clamp(30px,4.6vw,44px)}
     `<div class="st"><span class="dot">${i+1}</span><h3>${t}</h3><p>${d}</p></div>`).join('');
 
   const roles = [
-    ['sup','Supervisores','Crean citas, aprueban avances de obra y solicitudes de material, y ven en tiempo real dónde está su gente.'],
+    ['sup','Supervisores','Crean citas, dan seguimiento al avance de sus cuadrillas, consultan dónde está su gente y reciben en su Inbox los avisos de asignaciones y aprobaciones.'],
     ['crew','Capataces y cuadrillas','Ejecutan órdenes, reportan avance, capturan evidencia y registran materiales y tiempos.'],
     ['sale','Vendedores en ruta','Registran su llegada con cliente, hora exacta y ubicación GPS en segundo plano.']
   ];
