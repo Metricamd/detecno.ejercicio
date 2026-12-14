@@ -11,13 +11,13 @@
 <style>
 :root{
   color-scheme:light;
-  --or:#F26A1B;      /* naranja FSM */
+  --or:#FF5000;      /* naranja Cimatic */
   --am:#FFB81C;      /* ámbar FSM */
-  --ink:#1D1B18;     /* carbón */
+  --ink:#141414;     /* negro Cimatic */
   --mut:#5E5850;
   --bg:#FFFFFF;
-  --sand:#FFF3E6;
-  --line:#EFE6DC;
+  --sand:#FFF1EA;
+  --line:#F1E5DE;
 }
 *{box-sizing:border-box;min-width:0}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -32,7 +32,11 @@ p{margin:0}
 .logo{display:inline-flex;align-items:center;gap:2px;font-weight:800;font-size:30px;letter-spacing:-.04em;line-height:1}
 .logo b{color:var(--am)}.logo i{font-style:normal;color:var(--or)}
 .logo svg{width:20px;height:30px;margin:0 1px}
-.by{font-size:13px;font-weight:600;opacity:.85}
+.cim{height:44px;width:auto}
+.partner{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:14px;font-weight:600;color:var(--mut)}
+.partner img{height:36px;width:auto;border-radius:4px}
+.end .cim{height:40px;margin-bottom:26px}
+.brands{display:flex;align-items:center;gap:16px}.brands .cim{height:30px}.brands .inf{height:28px;width:auto}
 
 /* phone mockup */
 .ph{background:#121212;border-radius:34px;padding:7px;box-shadow:0 30px 60px -20px rgba(40,20,0,.45),0 0 0 1px rgba(255,255,255,.08) inset;width:200px;flex:none}
@@ -46,7 +50,7 @@ p{margin:0}
 .cover .top{display:flex;justify-content:space-between;align-items:center}
 .cover .bot{margin-top:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
 .cover h1{font-size:clamp(38px,6.4vw,58px)}
-.cover h1 span{color:var(--am)}
+.cover h1 span{color:var(--or)}
 .cover .lead{font-size:18px;margin-top:18px;max-width:31em;color:#F3E9DF}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .chip{border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:600;backdrop-filter:blur(6px);background:rgba(255,255,255,.08)}
@@ -142,7 +146,7 @@ h2{font-size:clamp(30px,4.6vw,44px)}
 .stack3{display:grid;gap:8px}
 
 /* ---------- 6. cierre ---------- */
-.end{background:linear-gradient(150deg,var(--or) 0%,#E2520D 100%);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+.end{background:linear-gradient(150deg,var(--or) 0%,#E84800 100%);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
 .end h2{font-size:clamp(32px,5vw,48px)}
 .end p{margin-top:14px;font-size:17px;color:#FFEADB;max-width:30em}
 .cta{display:inline-block;margin-top:26px;background:#fff;color:var(--or);font-weight:800;padding:14px 24px;border-radius:99px;text-decoration:none;font-size:16px}
@@ -186,7 +190,10 @@ h2{font-size:clamp(30px,4.6vw,44px)}
   .showcase .ph{width:170px;margin-bottom:0}
   .showcase .ph:nth-child(2){margin-bottom:0}
   .feat-head{margin-bottom:22px}
-  .f{padding:16px}.f p{font-size:13px}
+  .f{padding:12px 14px}.f p{font-size:12.5px;margin-top:4px}.f h3{font-size:15px}
+  .f .ic{width:34px;height:34px;border-radius:10px;margin-bottom:8px}
+  .feats{gap:10px}
+  .showcase{padding-top:20px}.showcase .ph{width:150px}.showcase figure{gap:8px}
   .roles .photo img,.evid .photo img{min-height:0;height:100%}
 }
 </style>
@@ -198,7 +205,7 @@ h2{font-size:clamp(30px,4.6vw,44px)}
   <img class="bgimg" src="img/foto-hero.jpg" alt="Cuadrilla de técnicos electricistas en una subestación al atardecer; uno revisa su teléfono">
   <div class="top">
     <span class="logo"><b>F</b><svg viewBox="0 0 20 30"><path d="M13 1 2 17h7l-3 12 12-17h-7z" fill="#FFB81C"/></svg><i>M</i></span>
-    <span class="by">Una solución de CIMATIC</span>
+    <img class="cim" src="img/logo-cimatic-blanco.png" alt="Cimatic · Automatizar es crecer">
   </div>
   <div class="bot">
     <div>
@@ -296,6 +303,7 @@ h2{font-size:clamp(30px,4.6vw,44px)}
       <p class="k">Integración</p>
       <h2 style="font-size:clamp(28px,4vw,38px)">Conectada a tu ERP, sin doble captura.</h2>
       <p class="big">FSM se comunica con Infor SyteLine a través de una base de datos intermedia que evita conflictos de sincronización. El acceso usa los mismos usuarios, contraseñas y roles de Infor.</p>
+      <div class="partner"><img src="img/logo-infor.png" alt="Infor">Desarrollada por Cimatic, partner de Infor</div>
     </div>
     <div class="flow">
       <div class="node n1">App FSM<small>Android · adaptable a iOS</small></div>
@@ -315,16 +323,17 @@ h2{font-size:clamp(30px,4.6vw,44px)}
 <section class="pg">
   <div class="in end">
     <div>
+      <img class="cim" src="img/logo-cimatic-mono.png" alt="Cimatic · Automatizar es crecer">
       <h2>Lleva tu operación de campo al siguiente nivel.</h2>
-      <p>Agenda una demostración con el equipo de CIMATIC y descubre cómo FSM se adapta a los procesos de tu empresa.</p>
+      <p>Agenda una demostración con el equipo de Cimatic y descubre cómo FSM se adapta a los procesos de tu empresa.</p>
       <a class="cta" href="https://www.cimatic.com.mx">Agenda tu demo · cimatic.com.mx</a>
     </div>
     <div class="ph"><img src="img/scr-sro-tiempo.png" alt="Orden con cronómetro de tiempo, cliente y materiales"></div>
   </div>
   <div class="in foot" style="padding-block:22px">
     <span class="logo"><b>F</b><svg viewBox="0 0 20 30"><path d="M13 1 2 17h7l-3 12 12-17h-7z" fill="#FFB81C"/></svg><i>M</i></span>
-    <span>Field Services Mobile · Una solución de CIMATIC, partner de Infor</span>
-    <span>Pantallas reales de la app con datos de ejemplo</span>
+    <span>Field Services Mobile · Pantallas reales de la app con datos de ejemplo</span>
+    <span class="brands"><img class="cim" src="img/logo-cimatic-blanco.png" alt="Cimatic"><img class="inf" src="img/logo-infor.png" alt="Infor"></span>
   </div>
 </section>
 
