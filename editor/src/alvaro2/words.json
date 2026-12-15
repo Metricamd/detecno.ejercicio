@@ -1,0 +1,938 @@
+[
+{
+"text": "Yo",
+"start": 0.08,
+"end": 0.74,
+"speaker": "H"
+},
+{
+"text": "tenía",
+"start": 0.74,
+"end": 1.06,
+"speaker": "H"
+},
+{
+"text": "como",
+"start": 1.06,
+"end": 1.24,
+"speaker": "H"
+},
+{
+"text": "10",
+"start": 1.24,
+"end": 1.48,
+"speaker": "H"
+},
+{
+"text": "años,",
+"start": 1.48,
+"end": 1.92,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 2.08,
+"end": 2.7,
+"speaker": "H"
+},
+{
+"text": "única",
+"start": 2.84,
+"end": 3.06,
+"speaker": "H"
+},
+{
+"text": "calle",
+"start": 3.06,
+"end": 3.42,
+"speaker": "H"
+},
+{
+"text": "de",
+"start": 3.42,
+"end": 3.6,
+"speaker": "H"
+},
+{
+"text": "Mérida",
+"start": 3.6,
+"end": 3.82,
+"speaker": "H"
+},
+{
+"text": "que",
+"start": 3.82,
+"end": 4.04,
+"speaker": "H"
+},
+{
+"text": "existía",
+"start": 4.04,
+"end": 5.04,
+"speaker": "H"
+},
+{
+"text": "era",
+"start": 5.04,
+"end": 5.28,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 5.28,
+"end": 5.54,
+"speaker": "H"
+},
+{
+"text": "67",
+"start": 5.54,
+"end": 6.28,
+"speaker": "H"
+},
+{
+"text": "entre",
+"start": 6.28,
+"end": 6.9,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 6.9,
+"end": 7.12,
+"speaker": "H"
+},
+{
+"text": "54",
+"start": 7.12,
+"end": 7.8,
+"speaker": "H"
+},
+{
+"text": "y",
+"start": 7.8,
+"end": 8.58,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 8.58,
+"end": 8.7,
+"speaker": "H"
+},
+{
+"text": "56.",
+"start": 8.807,
+"end": 9.307,
+"speaker": "H"
+},
+{
+"text": "Ahí",
+"start": 9.4,
+"end": 10.06,
+"speaker": "M"
+},
+{
+"text": "en",
+"start": 10.06,
+"end": 10.24,
+"speaker": "M"
+},
+{
+"text": "el",
+"start": 10.24,
+"end": 10.26,
+"speaker": "M"
+},
+{
+"text": "centro.",
+"start": 10.26,
+"end": 10.46,
+"speaker": "M"
+},
+{
+"text": "Panchito",
+"start": 10.634,
+"end": 11.034,
+"speaker": "M"
+},
+{
+"text": "se",
+"start": 11.034,
+"end": 11.194,
+"speaker": "M"
+},
+{
+"text": "llama",
+"start": 11.194,
+"end": 11.274,
+"speaker": "M"
+},
+{
+"text": "usted,",
+"start": 11.274,
+"end": 11.474,
+"speaker": "M"
+},
+{
+"text": "¿verdad?",
+"start": 11.554,
+"end": 11.834,
+"speaker": "M"
+},
+{
+"text": "soy",
+"start": 11.94,
+"end": 12.22,
+"speaker": "H"
+},
+{
+"text": "Álvaro",
+"start": 12.22,
+"end": 12.84,
+"speaker": "H"
+},
+{
+"text": "Entre",
+"start": 12.92,
+"end": 13.36,
+"speaker": "H"
+},
+{
+"text": "el",
+"start": 13.36,
+"end": 13.48,
+"speaker": "H"
+},
+{
+"text": "mercado",
+"start": 13.48,
+"end": 13.78,
+"speaker": "H"
+},
+{
+"text": "y",
+"start": 13.78,
+"end": 13.9,
+"speaker": "H"
+},
+{
+"text": "el",
+"start": 14.12,
+"end": 14.347,
+"speaker": "H"
+},
+{
+"text": "agua",
+"start": 14.347,
+"end": 14.574,
+"speaker": "H"
+},
+{
+"text": "potable,",
+"start": 14.574,
+"end": 14.8,
+"speaker": "H"
+},
+{
+"text": "había",
+"start": 14.94,
+"end": 15.6,
+"speaker": "H"
+},
+{
+"text": "una",
+"start": 15.66,
+"end": 16.14,
+"speaker": "H"
+},
+{
+"text": "ruina.",
+"start": 16.14,
+"end": 16.74,
+"speaker": "H"
+},
+{
+"text": "yo",
+"start": 16.88,
+"end": 17.14,
+"speaker": "H"
+},
+{
+"text": "pensaba",
+"start": 17.14,
+"end": 17.6,
+"speaker": "H"
+},
+{
+"text": "que",
+"start": 17.6,
+"end": 17.82,
+"speaker": "H"
+},
+{
+"text": "era",
+"start": 17.82,
+"end": 18.24,
+"speaker": "H"
+},
+{
+"text": "el",
+"start": 18.24,
+"end": 18.28,
+"speaker": "H"
+},
+{
+"text": "rey",
+"start": 18.28,
+"end": 18.72,
+"speaker": "H"
+},
+{
+"text": "Tutul Xiu,",
+"start": 18.72,
+"end": 19.32,
+"speaker": "H"
+},
+{
+"text": "entonces",
+"start": 19.367,
+"end": 20.02,
+"speaker": "H"
+},
+{
+"text": "yo",
+"start": 20.02,
+"end": 20.58,
+"speaker": "H"
+},
+{
+"text": "pensé",
+"start": 20.58,
+"end": 21.16,
+"speaker": "H"
+},
+{
+"text": "que",
+"start": 21.16,
+"end": 21.64,
+"speaker": "H"
+},
+{
+"text": "eso",
+"start": 21.64,
+"end": 22.2,
+"speaker": "H"
+},
+{
+"text": "era",
+"start": 22.2,
+"end": 22.567,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 22.747,
+"end": 23.607,
+"speaker": "H"
+},
+{
+"text": "ruina",
+"start": 23.607,
+"end": 24.007,
+"speaker": "H"
+},
+{
+"text": "del",
+"start": 24.007,
+"end": 24.187,
+"speaker": "H"
+},
+{
+"text": "rey,",
+"start": 24.187,
+"end": 24.487,
+"speaker": "H"
+},
+{
+"text": "pero",
+"start": 24.487,
+"end": 24.947,
+"speaker": "H"
+},
+{
+"text": "eso",
+"start": 24.947,
+"end": 25.3,
+"speaker": "H"
+},
+{
+"text": "no",
+"start": 25.553,
+"end": 25.693,
+"speaker": "H"
+},
+{
+"text": "ha",
+"start": 25.693,
+"end": 25.993,
+"speaker": "H"
+},
+{
+"text": "dado",
+"start": 25.993,
+"end": 26.573,
+"speaker": "H"
+},
+{
+"text": "importancia,",
+"start": 26.573,
+"end": 27.393,
+"speaker": "H"
+},
+{
+"text": "o",
+"start": 27.593,
+"end": 28.053,
+"speaker": "H"
+},
+{
+"text": "no",
+"start": 28.053,
+"end": 28.393,
+"speaker": "H"
+},
+{
+"text": "lo",
+"start": 28.393,
+"end": 28.513,
+"speaker": "H"
+},
+{
+"text": "entienden,",
+"start": 28.513,
+"end": 29.193,
+"speaker": "H"
+},
+{
+"text": "o",
+"start": 29.213,
+"end": 29.333,
+"speaker": "H"
+},
+{
+"text": "no",
+"start": 29.333,
+"end": 29.433,
+"speaker": "H"
+},
+{
+"text": "les",
+"start": 29.433,
+"end": 29.613,
+"speaker": "H"
+},
+{
+"text": "gusta,",
+"start": 29.613,
+"end": 30.013,
+"speaker": "H"
+},
+{
+"text": "no",
+"start": 30.153,
+"end": 30.567,
+"speaker": "H"
+},
+{
+"text": "sé.",
+"start": 30.607,
+"end": 31.047,
+"speaker": "H"
+},
+{
+"text": "pues",
+"start": 31.166,
+"end": 31.646,
+"speaker": "H"
+},
+{
+"text": "no",
+"start": 31.646,
+"end": 32.086,
+"speaker": "H"
+},
+{
+"text": "tengo",
+"start": 32.086,
+"end": 32.446,
+"speaker": "H"
+},
+{
+"text": "dinero,",
+"start": 32.446,
+"end": 32.786,
+"speaker": "H"
+},
+{
+"text": "porque",
+"start": 32.946,
+"end": 33.066,
+"speaker": "H"
+},
+{
+"text": "a",
+"start": 33.066,
+"end": 33.266,
+"speaker": "H"
+},
+{
+"text": "veces",
+"start": 33.266,
+"end": 33.426,
+"speaker": "H"
+},
+{
+"text": "mis",
+"start": 33.426,
+"end": 33.786,
+"speaker": "H"
+},
+{
+"text": "hijos",
+"start": 33.786,
+"end": 34.146,
+"speaker": "H"
+},
+{
+"text": "me",
+"start": 34.146,
+"end": 34.286,
+"speaker": "H"
+},
+{
+"text": "regalan",
+"start": 34.286,
+"end": 34.686,
+"speaker": "H"
+},
+{
+"text": "25,",
+"start": 34.686,
+"end": 35.133,
+"speaker": "H"
+},
+{
+"text": "50",
+"start": 35.886,
+"end": 36.246,
+"speaker": "H"
+},
+{
+"text": "pesos.",
+"start": 36.246,
+"end": 36.646,
+"speaker": "H"
+},
+{
+"text": "y",
+"start": 36.767,
+"end": 37.247,
+"speaker": "H"
+},
+{
+"text": "desde",
+"start": 37.247,
+"end": 37.407,
+"speaker": "H"
+},
+{
+"text": "ese",
+"start": 37.407,
+"end": 37.627,
+"speaker": "H"
+},
+{
+"text": "momento",
+"start": 37.627,
+"end": 37.867,
+"speaker": "H"
+},
+{
+"text": "yo",
+"start": 37.867,
+"end": 38.287,
+"speaker": "H"
+},
+{
+"text": "carezco",
+"start": 38.827,
+"end": 39.267,
+"speaker": "H"
+},
+{
+"text": "hasta",
+"start": 39.267,
+"end": 39.467,
+"speaker": "H"
+},
+{
+"text": "de",
+"start": 39.467,
+"end": 39.647,
+"speaker": "H"
+},
+{
+"text": "un",
+"start": 39.647,
+"end": 39.747,
+"speaker": "H"
+},
+{
+"text": "refresco,",
+"start": 39.747,
+"end": 40.187,
+"speaker": "H"
+},
+{
+"text": "porque",
+"start": 40.187,
+"end": 40.347,
+"speaker": "H"
+},
+{
+"text": "no",
+"start": 40.347,
+"end": 40.547,
+"speaker": "H"
+},
+{
+"text": "tengo",
+"start": 40.547,
+"end": 40.747,
+"speaker": "H"
+},
+{
+"text": "dinero.",
+"start": 40.747,
+"end": 41.007,
+"speaker": "H"
+},
+{
+"text": "Una",
+"start": 41.134,
+"end": 41.354,
+"speaker": "M"
+},
+{
+"text": "cebada,",
+"start": 41.354,
+"end": 41.934,
+"speaker": "M"
+},
+{
+"text": "cristal,",
+"start": 41.954,
+"end": 42.534,
+"speaker": "M"
+},
+{
+"text": "¿qué",
+"start": 42.534,
+"end": 42.674,
+"speaker": "M"
+},
+{
+"text": "le",
+"start": 42.674,
+"end": 42.714,
+"speaker": "M"
+},
+{
+"text": "gusta?",
+"start": 42.714,
+"end": 42.914,
+"speaker": "M"
+},
+{
+"text": "Una",
+"start": 43.06,
+"end": 43.26,
+"speaker": "H"
+},
+{
+"text": "coca.",
+"start": 43.26,
+"end": 43.66,
+"speaker": "H"
+},
+{
+"text": "¿Una",
+"start": 43.74,
+"end": 43.9,
+"speaker": "M"
+},
+{
+"text": "coca?",
+"start": 43.9,
+"end": 44.26,
+"speaker": "M"
+},
+{
+"text": "Ay,",
+"start": 44.34,
+"end": 44.76,
+"speaker": "H"
+},
+{
+"text": "como",
+"start": 44.76,
+"end": 45.02,
+"speaker": "H"
+},
+{
+"text": "siempre,",
+"start": 45.02,
+"end": 45.48,
+"speaker": "H"
+},
+{
+"text": "siempre.",
+"start": 45.56,
+"end": 45.76,
+"speaker": "H"
+},
+{
+"text": "pues",
+"start": 46.046,
+"end": 46.566,
+"speaker": "M"
+},
+{
+"text": "entonces",
+"start": 46.566,
+"end": 46.746,
+"speaker": "M"
+},
+{
+"text": "quedo",
+"start": 47.286,
+"end": 47.686,
+"speaker": "M"
+},
+{
+"text": "yo",
+"start": 47.686,
+"end": 47.886,
+"speaker": "M"
+},
+{
+"text": "a",
+"start": 47.886,
+"end": 47.986,
+"speaker": "M"
+},
+{
+"text": "deberle",
+"start": 47.986,
+"end": 48.326,
+"speaker": "M"
+},
+{
+"text": "sus",
+"start": 48.326,
+"end": 48.506,
+"speaker": "M"
+},
+{
+"text": "frijolitos",
+"start": 48.506,
+"end": 49.366,
+"speaker": "M"
+},
+{
+"text": "y",
+"start": 49.366,
+"end": 49.646,
+"speaker": "M"
+},
+{
+"text": "sus",
+"start": 49.646,
+"end": 49.886,
+"speaker": "M"
+},
+{
+"text": "tortillas",
+"start": 49.886,
+"end": 50.446,
+"speaker": "M"
+},
+{
+"text": "y",
+"start": 50.446,
+"end": 50.586,
+"speaker": "M"
+},
+{
+"text": "todo",
+"start": 50.586,
+"end": 50.706,
+"speaker": "M"
+},
+{
+"text": "y",
+"start": 50.706,
+"end": 50.786,
+"speaker": "M"
+},
+{
+"text": "va",
+"start": 50.786,
+"end": 50.886,
+"speaker": "M"
+},
+{
+"text": "a",
+"start": 50.886,
+"end": 50.926,
+"speaker": "M"
+},
+{
+"text": "ver",
+"start": 50.926,
+"end": 51.046,
+"speaker": "M"
+},
+{
+"text": "que",
+"start": 51.046,
+"end": 51.166,
+"speaker": "M"
+},
+{
+"text": "sí",
+"start": 51.227,
+"end": 51.647,
+"speaker": "M"
+},
+{
+"text": "se",
+"start": 51.647,
+"end": 51.787,
+"speaker": "M"
+},
+{
+"text": "las",
+"start": 51.787,
+"end": 51.927,
+"speaker": "M"
+},
+{
+"text": "voy",
+"start": 51.927,
+"end": 52.027,
+"speaker": "M"
+},
+{
+"text": "a",
+"start": 52.027,
+"end": 52.127,
+"speaker": "M"
+},
+{
+"text": "traer",
+"start": 52.127,
+"end": 52.487,
+"speaker": "M"
+},
+{
+"text": "para",
+"start": 52.487,
+"end": 52.627,
+"speaker": "M"
+},
+{
+"text": "que",
+"start": 52.627,
+"end": 52.807,
+"speaker": "M"
+},
+{
+"text": "vea",
+"start": 52.807,
+"end": 52.987,
+"speaker": "M"
+},
+{
+"text": "que",
+"start": 52.987,
+"end": 53.167,
+"speaker": "M"
+},
+{
+"text": "sí",
+"start": 53.167,
+"end": 53.907,
+"speaker": "M"
+},
+{
+"text": "queremos",
+"start": 53.907,
+"end": 54.447,
+"speaker": "M"
+},
+{
+"text": "ayudar",
+"start": 54.447,
+"end": 54.887,
+"speaker": "M"
+},
+{
+"text": "y",
+"start": 54.887,
+"end": 55.227,
+"speaker": "M"
+},
+{
+"text": "queremos",
+"start": 55.227,
+"end": 55.387,
+"speaker": "M"
+},
+{
+"text": "estar",
+"start": 55.387,
+"end": 55.747,
+"speaker": "M"
+},
+{
+"text": "acá.",
+"start": 55.747,
+"end": 56.347,
+"speaker": "M"
+},
+{
+"text": "Me",
+"start": 56.447,
+"end": 56.507,
+"speaker": "H"
+},
+{
+"text": "gustaría",
+"start": 56.507,
+"end": 56.767,
+"speaker": "H"
+},
+{
+"text": "ese",
+"start": 56.767,
+"end": 57.107,
+"speaker": "H"
+},
+{
+"text": "plan.",
+"start": 57.107,
+"end": 57.327,
+"speaker": "H"
+}
+]

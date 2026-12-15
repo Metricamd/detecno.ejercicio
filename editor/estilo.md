@@ -108,3 +108,12 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×1,875). `[SUPOSICION
   - Logo a color (`public/abuelo/yolapp_logo.png`) en una pastilla blanca arriba a la izquierda, de 190 px de ancho, desde que termina el gancho hasta el final.
   - **Cierre de 2 s**: degradado rosa #FF0A6C → morado #7A16E0 → azul #1A7FE8, logo en blanco de 760 px y Yolito debajo, con un whoosh.
   - Colores de la marca para los gráficos: azul #1A7FE8, morado #7A16E0, rosa #FF0A6C y rojo #FF4A3A. Sustituyen a la paleta rosa de §7 en los vídeos de Yolapp.
+
+### Reels de entrevistas para redes (estilo TikTok), pedidos por el usuario el 2026-12-15
+> Para estos reels, el usuario pide un estilo distinto al vlog de la referencia: emojis, close-ups a la cara, subtítulos grandes, mucho dinamismo y el logo de Yolapp (`src/alvaro/`, `src/alvaro2/`).
+- **Que se entienda todo lo que dice el entrevistado.** La voz se realza (paso alto a 80 Hz, reducción de ruido, compresor, dynaudnorm) y la música va al 0,06 mientras se habla.
+- **Subtítulos TikTok.** Poppins 800 de 92 px en MAYÚSCULAS, blancos con contorno negro de 12 px y la palabra que se está diciendo en amarillo #FFD21F con pop. Páginas de 1–3 palabras, a y ≈ 1330.
+- **Emojis** de 160–190 px que aparecen con su palabra, con pop y sonido, en la franja superior (y ≈ 330) y siempre a los lados de las caras.
+- **Close-ups a la cara de quien habla** con seguimiento automático (YuNet). En cada corte hay un golpe de zoom, y otro en las palabras clave.
+- **Entrevistador o entrevistadora sin cuerpo** (corrección del 2026-12-15). Solo se le ve la cara. Como el material de móvil es vertical y de baja resolución, su cara va en una **burbuja circular** de 580 px (cara = 50 % del círculo, aro con el degradado de Yolapp) sobre el entrevistado escuchando. [Pendiente de aprobar por el usuario]
+- Gancho arriba en los 2–3 primeros segundos, rótulos-pastilla que suman información (📍 calle, pregunta al público), logo de Yolapp fijo, barra de progreso y cierre de 2,6 s con logo, Yolito y «Gracias, …».

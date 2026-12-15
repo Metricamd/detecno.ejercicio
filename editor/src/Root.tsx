@@ -24,6 +24,7 @@ import { TIMBRAME5_DURATION, Timbrame5Video } from "./timbrame5/Video";
 import { MyComposition } from "./Composition";
 import { ABUELO_DURATION, AbueloReel } from "./abuelo/Reel";
 import { ALVARO_DURATION, AlvaroReel } from "./alvaro/Reel";
+import { ALVARO2_DURATION, Alvaro2Reel } from "./alvaro2/Reel";
 import { CUENTA_DURATION, CuentaReel } from "./cuenta/Reel";
 import { FispalReel, REEL_DURATION } from "./fispal/Reel";
 import { BUSCAR_DURATION, BuscarReel } from "./buscar/Reel";
@@ -189,6 +190,7 @@ export const RemotionRoot: React.FC = () => {
       />
       <Composition id="AbueloReel" component={AbueloReel} durationInFrames={ABUELO_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="AlvaroReel" component={AlvaroReel} durationInFrames={ALVARO_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="Alvaro2Reel" component={Alvaro2Reel} durationInFrames={ALVARO2_DURATION} fps={30} width={1080} height={1920} />
     </>
   );
 };
