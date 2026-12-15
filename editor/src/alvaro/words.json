@@ -1,0 +1,716 @@
+[
+{
+"text": "Tengo",
+"start": 0.04,
+"end": 0.14,
+"speaker": "A"
+},
+{
+"text": "96.",
+"start": 0.14,
+"end": 0.64,
+"speaker": "A"
+},
+{
+"text": "En",
+"start": 0.78,
+"end": 1.2,
+"speaker": "A"
+},
+{
+"text": "febrero",
+"start": 1.2,
+"end": 1.68,
+"speaker": "A"
+},
+{
+"text": "cumplo",
+"start": 1.68,
+"end": 2.02,
+"speaker": "A"
+},
+{
+"text": "mis",
+"start": 2.02,
+"end": 2.16,
+"speaker": "A"
+},
+{
+"text": "96",
+"start": 2.16,
+"end": 2.62,
+"speaker": "A"
+},
+{
+"text": "años.",
+"start": 2.62,
+"end": 3.02,
+"speaker": "A"
+},
+{
+"text": "el",
+"start": 3.1,
+"end": 3.34,
+"speaker": "E"
+},
+{
+"text": "edificio",
+"start": 3.34,
+"end": 3.84,
+"speaker": "E"
+},
+{
+"text": "de",
+"start": 3.84,
+"end": 3.9,
+"speaker": "E"
+},
+{
+"text": "la",
+"start": 3.9,
+"end": 3.98,
+"speaker": "E"
+},
+{
+"text": "JAPAY,",
+"start": 3.98,
+"end": 4.38,
+"speaker": "E"
+},
+{
+"text": "del",
+"start": 4.48,
+"end": 4.82,
+"speaker": "E"
+},
+{
+"text": "agua",
+"start": 4.82,
+"end": 4.96,
+"speaker": "E"
+},
+{
+"text": "potable,",
+"start": 4.96,
+"end": 5.46,
+"speaker": "E"
+},
+{
+"text": "ahí",
+"start": 5.54,
+"end": 6.18,
+"speaker": "E"
+},
+{
+"text": "está",
+"start": 6.18,
+"end": 6.8,
+"speaker": "E"
+},
+{
+"text": "esa",
+"start": 6.8,
+"end": 7.26,
+"speaker": "E"
+},
+{
+"text": "ruina,",
+"start": 7.26,
+"end": 7.66,
+"speaker": "E"
+},
+{
+"text": "¿ahí",
+"start": 7.72,
+"end": 8.48,
+"speaker": "E"
+},
+{
+"text": "sigue?",
+"start": 8.48,
+"end": 8.76,
+"speaker": "E"
+},
+{
+"text": "No,",
+"start": 8.96,
+"end": 9.48,
+"speaker": "A"
+},
+{
+"text": "no,",
+"start": 9.48,
+"end": 9.76,
+"speaker": "A"
+},
+{
+"text": "no,",
+"start": 9.8,
+"end": 10.04,
+"speaker": "A"
+},
+{
+"text": "perdón,",
+"start": 10.1,
+"end": 10.56,
+"speaker": "A"
+},
+{
+"text": "no",
+"start": 10.58,
+"end": 10.76,
+"speaker": "A"
+},
+{
+"text": "está,",
+"start": 10.76,
+"end": 11.28,
+"speaker": "A"
+},
+{
+"text": "no",
+"start": 11.393,
+"end": 11.633,
+"speaker": "A"
+},
+{
+"text": "está,",
+"start": 11.633,
+"end": 11.893,
+"speaker": "A"
+},
+{
+"text": "No",
+"start": 12.047,
+"end": 12.607,
+"speaker": "A"
+},
+{
+"text": "sé",
+"start": 12.607,
+"end": 13.167,
+"speaker": "A"
+},
+{
+"text": "pero",
+"start": 13.847,
+"end": 14.033,
+"speaker": "A"
+},
+{
+"text": "ahí",
+"start": 14.033,
+"end": 14.293,
+"speaker": "A"
+},
+{
+"text": "donde",
+"start": 14.293,
+"end": 14.493,
+"speaker": "A"
+},
+{
+"text": "está",
+"start": 14.493,
+"end": 14.793,
+"speaker": "A"
+},
+{
+"text": "el",
+"start": 14.793,
+"end": 15.393,
+"speaker": "A"
+},
+{
+"text": "depósito",
+"start": 15.393,
+"end": 16.693,
+"speaker": "A"
+},
+{
+"text": "ahí",
+"start": 16.693,
+"end": 17.353,
+"speaker": "A"
+},
+{
+"text": "está",
+"start": 17.353,
+"end": 17.913,
+"speaker": "A"
+},
+{
+"text": "Dice",
+"start": 18.054,
+"end": 18.614,
+"speaker": "C"
+},
+{
+"text": "que",
+"start": 18.614,
+"end": 18.834,
+"speaker": "C"
+},
+{
+"text": "es",
+"start": 18.834,
+"end": 18.854,
+"speaker": "C"
+},
+{
+"text": "el",
+"start": 18.854,
+"end": 19.034,
+"speaker": "C"
+},
+{
+"text": "del",
+"start": 19.034,
+"end": 19.194,
+"speaker": "C"
+},
+{
+"text": "rey",
+"start": 19.194,
+"end": 19.534,
+"speaker": "C"
+},
+{
+"text": "Tutul Xiu",
+"start": 19.534,
+"end": 20.054,
+"speaker": "C"
+},
+{
+"text": "¿Cómo",
+"start": 20.054,
+"end": 20.294,
+"speaker": "C"
+},
+{
+"text": "dijo?",
+"start": 20.294,
+"end": 20.474,
+"speaker": "C"
+},
+{
+"text": "No,",
+"start": 20.593,
+"end": 21.153,
+"speaker": "A"
+},
+{
+"text": "pero",
+"start": 21.253,
+"end": 21.373,
+"speaker": "A"
+},
+{
+"text": "el",
+"start": 21.373,
+"end": 21.553,
+"speaker": "A"
+},
+{
+"text": "Tutul Xiu",
+"start": 21.553,
+"end": 21.833,
+"speaker": "A"
+},
+{
+"text": "salió",
+"start": 21.833,
+"end": 22.193,
+"speaker": "A"
+},
+{
+"text": "del",
+"start": 22.613,
+"end": 22.893,
+"speaker": "A"
+},
+{
+"text": "tanque",
+"start": 22.893,
+"end": 24.193,
+"speaker": "A"
+},
+{
+"text": "de",
+"start": 24.193,
+"end": 24.273,
+"speaker": "A"
+},
+{
+"text": "los",
+"start": 24.273,
+"end": 24.353,
+"speaker": "A"
+},
+{
+"text": "carniceros",
+"start": 24.353,
+"end": 25.373,
+"speaker": "A"
+},
+{
+"text": "voy",
+"start": 25.486,
+"end": 26.046,
+"speaker": "E"
+},
+{
+"text": "a",
+"start": 26.046,
+"end": 26.606,
+"speaker": "E"
+},
+{
+"text": "investigar",
+"start": 26.606,
+"end": 27.206,
+"speaker": "E"
+},
+{
+"text": "voy",
+"start": 27.206,
+"end": 27.406,
+"speaker": "E"
+},
+{
+"text": "a",
+"start": 27.406,
+"end": 27.506,
+"speaker": "E"
+},
+{
+"text": "investigar",
+"start": 27.506,
+"end": 27.786,
+"speaker": "E"
+},
+{
+"text": "qué",
+"start": 27.786,
+"end": 27.886,
+"speaker": "E"
+},
+{
+"text": "pasó",
+"start": 27.886,
+"end": 28.106,
+"speaker": "E"
+},
+{
+"text": "porque",
+"start": 28.106,
+"end": 28.426,
+"speaker": "E"
+},
+{
+"text": "dentro",
+"start": 28.426,
+"end": 28.786,
+"speaker": "E"
+},
+{
+"text": "del",
+"start": 28.786,
+"end": 29.066,
+"speaker": "E"
+},
+{
+"text": "edificio",
+"start": 29.066,
+"end": 29.486,
+"speaker": "E"
+},
+{
+"text": "del",
+"start": 29.486,
+"end": 29.566,
+"speaker": "E"
+},
+{
+"text": "agua",
+"start": 29.566,
+"end": 29.706,
+"speaker": "E"
+},
+{
+"text": "potable",
+"start": 29.706,
+"end": 30.046,
+"speaker": "E"
+},
+{
+"text": "sí",
+"start": 30.046,
+"end": 30.206,
+"speaker": "E"
+},
+{
+"text": "había",
+"start": 30.206,
+"end": 30.386,
+"speaker": "E"
+},
+{
+"text": "un",
+"start": 30.386,
+"end": 30.786,
+"speaker": "E"
+},
+{
+"text": "vestigio.",
+"start": 30.786,
+"end": 32.286,
+"speaker": "E"
+},
+{
+"text": "sí.",
+"start": 32.386,
+"end": 32.846,
+"speaker": "A"
+},
+{
+"text": "Yo",
+"start": 33.006,
+"end": 33.286,
+"speaker": "A"
+},
+{
+"text": "lo",
+"start": 33.286,
+"end": 33.426,
+"speaker": "A"
+},
+{
+"text": "vi,",
+"start": 33.426,
+"end": 33.586,
+"speaker": "A"
+},
+{
+"text": "yo",
+"start": 33.686,
+"end": 33.846,
+"speaker": "A"
+},
+{
+"text": "estaba",
+"start": 33.846,
+"end": 34.106,
+"speaker": "A"
+},
+{
+"text": "ahí",
+"start": 34.106,
+"end": 34.606,
+"speaker": "A"
+},
+{
+"text": "Dice",
+"start": 34.68,
+"end": 34.9,
+"speaker": "C"
+},
+{
+"text": "que",
+"start": 34.9,
+"end": 35.0,
+"speaker": "C"
+},
+{
+"text": "tenía",
+"start": 35.0,
+"end": 35.18,
+"speaker": "C"
+},
+{
+"text": "10",
+"start": 35.18,
+"end": 35.38,
+"speaker": "C"
+},
+{
+"text": "años",
+"start": 35.38,
+"end": 35.72,
+"speaker": "C"
+},
+{
+"text": "cuando",
+"start": 35.72,
+"end": 36.74,
+"speaker": "C"
+},
+{
+"text": "lo",
+"start": 36.74,
+"end": 37.16,
+"speaker": "C"
+},
+{
+"text": "vio.",
+"start": 37.16,
+"end": 37.433,
+"speaker": "C"
+},
+{
+"text": "sé",
+"start": 37.493,
+"end": 38.313,
+"speaker": "E"
+},
+{
+"text": "que",
+"start": 38.313,
+"end": 38.793,
+"speaker": "E"
+},
+{
+"text": "hay",
+"start": 38.793,
+"end": 38.953,
+"speaker": "E"
+},
+{
+"text": "un",
+"start": 38.953,
+"end": 39.093,
+"speaker": "E"
+},
+{
+"text": "pedazo",
+"start": 39.093,
+"end": 40.193,
+"speaker": "E"
+},
+{
+"text": "de",
+"start": 40.193,
+"end": 40.393,
+"speaker": "E"
+},
+{
+"text": "la",
+"start": 40.393,
+"end": 40.553,
+"speaker": "E"
+},
+{
+"text": "ruina",
+"start": 40.553,
+"end": 40.833,
+"speaker": "E"
+},
+{
+"text": "que",
+"start": 40.833,
+"end": 41.013,
+"speaker": "E"
+},
+{
+"text": "queda",
+"start": 41.013,
+"end": 41.193,
+"speaker": "E"
+},
+{
+"text": "ahí,",
+"start": 41.193,
+"end": 41.473,
+"speaker": "E"
+},
+{
+"text": "pero",
+"start": 41.613,
+"end": 42.393,
+"speaker": "E"
+},
+{
+"text": "me",
+"start": 42.393,
+"end": 42.713,
+"speaker": "E"
+},
+{
+"text": "voy",
+"start": 42.713,
+"end": 42.853,
+"speaker": "E"
+},
+{
+"text": "a",
+"start": 42.853,
+"end": 42.893,
+"speaker": "E"
+},
+{
+"text": "tomar",
+"start": 42.893,
+"end": 43.093,
+"speaker": "E"
+},
+{
+"text": "la",
+"start": 43.093,
+"end": 43.273,
+"speaker": "E"
+},
+{
+"text": "tarea",
+"start": 43.273,
+"end": 43.653,
+"speaker": "E"
+},
+{
+"text": "de",
+"start": 43.653,
+"end": 43.793,
+"speaker": "E"
+},
+{
+"text": "investigarlo.",
+"start": 43.793,
+"end": 44.393,
+"speaker": "E"
+},
+{
+"text": "que",
+"start": 44.534,
+"end": 45.054,
+"speaker": "E"
+},
+{
+"text": "usted",
+"start": 45.054,
+"end": 45.214,
+"speaker": "E"
+},
+{
+"text": "siga",
+"start": 45.214,
+"end": 45.494,
+"speaker": "E"
+},
+{
+"text": "viviendo",
+"start": 45.494,
+"end": 45.814,
+"speaker": "E"
+},
+{
+"text": "su",
+"start": 45.814,
+"end": 45.914,
+"speaker": "E"
+},
+{
+"text": "vida.",
+"start": 45.914,
+"end": 46.114,
+"speaker": "E"
+}
+]
