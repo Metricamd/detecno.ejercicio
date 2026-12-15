@@ -30,7 +30,7 @@ SEGMENTS = [
     (129.74, 136.96, "M"),  # "Bueno, entonces al siguiente le traigo sus frijoles con manteca y sus tortillas, ¿no?"
     (182.46, 183.36, "H"),  # "¿Eres reportera?"
     (183.55, 185.55, "M"),  # "Sí, no soy reportera,"
-    (188.28, 191.82, "M"),  # "una asociación, una aplicación donde ayudo a gente."
+    (189.62, 191.82, "M"),  # "una aplicación donde ayudo a gente." (sin "una asociación": corrección del usuario)
     (0.00, 6.68, "M"),  # "Somos una empresa que se dedica a darle ayuda a las personas que lo necesitan."
     (14.18, 16.14, "M"),  # "pero para ayudar, muy pocos, ¿verdad?"
     (16.16, 16.94, "H"),  # "Muy pocos, muy poquitos."

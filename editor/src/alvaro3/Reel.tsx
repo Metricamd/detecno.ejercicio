@@ -65,7 +65,7 @@ const Footage: React.FC = () => (
 );
 
 // Palabras clave que dan un golpe de zoom (s del reel)
-const BUMPS = [3.73, 7.72, 12.42, 14.53, 22.43, 34.35, 39.6, 44.87];
+const BUMPS = [3.73, 7.72, 12.42, 14.53, 22.43, 33.18, 38.43, 43.7];
 
 const BUBBLE = { cx: 540, cy: 490, d: 580 };
 
@@ -233,8 +233,8 @@ const EMOJIS: { e: string; at: number; x: number; y: number; size: number; rot: 
   { e: "🙏", at: 22.43, x: 870, y: 330, size: 180, rot: 6 },
   { e: "🌮", at: 28.91, x: 40, y: 330, size: 180, rot: -8 },
   { e: "🎤", at: 29.99, x: 870, y: 330, size: 170, rot: 8 },
-  { e: "📱", at: 34.35, x: 40, y: 330, size: 180, rot: -8 },
-  { e: "🤝", at: 39.6, x: 870, y: 330, size: 180, rot: 6 },
+  { e: "📱", at: 33.18, x: 40, y: 330, size: 180, rot: -8 },
+  { e: "🤝", at: 38.43, x: 870, y: 330, size: 180, rot: 6 },
 ];
 // En planos abiertos Álvaro está arriba a la derecha: los emojis van a la izquierda.
 const EMOJI_LIFE = 1.4;
@@ -381,8 +381,8 @@ const Pill: React.FC<{ text: string; bg?: string; color?: string; top?: number; 
 // Rótulos que se suman a lo que se dice (s del reel)
 const PILLS: { text: string; from: number; to: number; bg: string; color?: string; top?: number }[] = [
   { text: "Su secreto 🤫: desde 1964 🚭🍷", from: 5.2, to: 12.95, bg: "#fff" },
-  { text: "Una app para ayudar 📱💛", from: 33.9, to: 36.15, bg: `linear-gradient(90deg, ${Y_PINK}, ${Y_PURPLE})`, color: "#fff", top: 860 },
-  { text: "Sé de los pocos que ayudan 💛", from: 42.9, to: edit.duration, bg: YELLOW, top: 860 },
+  { text: "Una app para ayudar 📱💛", from: 32.73, to: 34.98, bg: `linear-gradient(90deg, ${Y_PINK}, ${Y_PURPLE})`, color: "#fff", top: 860 },
+  { text: "Sé de los pocos que ayudan 💛", from: 41.73, to: edit.duration, bg: YELLOW, top: 860 },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -461,7 +461,7 @@ export const Alvaro3Reel: React.FC = () => {
       ))}
       <Captions />
       <Emojis />
-      <Sequence from={f(44.8)} durationInFrames={f(2.6)}>
+      <Sequence from={f(43.63)} durationInFrames={f(2.6)}>
         <HeartsUp />
       </Sequence>
       <Sequence durationInFrames={voiceEnd}>

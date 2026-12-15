@@ -481,200 +481,188 @@
 },
 {
 "text": "una",
-"start": 32.886,
-"end": 33.067,
-"speaker": "M"
-},
-{
-"text": "asociación,",
-"start": 33.147,
-"end": 33.947,
-"speaker": "M"
-},
-{
-"text": "una",
-"start": 33.947,
-"end": 34.347,
+"start": 32.833,
+"end": 33.18,
 "speaker": "M"
 },
 {
 "text": "aplicación",
-"start": 34.347,
-"end": 34.867,
+"start": 33.18,
+"end": 33.7,
 "speaker": "M"
 },
 {
 "text": "donde",
-"start": 34.867,
-"end": 35.327,
+"start": 33.7,
+"end": 34.16,
 "speaker": "M"
 },
 {
 "text": "ayudo",
-"start": 35.327,
-"end": 35.727,
+"start": 34.16,
+"end": 34.56,
 "speaker": "M"
 },
 {
 "text": "a",
-"start": 35.727,
-"end": 35.887,
+"start": 34.56,
+"end": 34.72,
 "speaker": "M"
 },
 {
 "text": "gente.",
-"start": 35.887,
-"end": 36.147,
+"start": 34.72,
+"end": 34.98,
 "speaker": "M"
 },
 {
 "text": "Somos",
-"start": 36.2,
-"end": 36.54,
+"start": 35.033,
+"end": 35.373,
 "speaker": "M"
 },
 {
 "text": "una",
-"start": 36.54,
-"end": 36.8,
+"start": 35.373,
+"end": 35.633,
 "speaker": "M"
 },
 {
 "text": "empresa",
-"start": 36.8,
-"end": 37.68,
+"start": 35.633,
+"end": 36.513,
 "speaker": "M"
 },
 {
 "text": "que",
-"start": 37.68,
-"end": 38.22,
+"start": 36.513,
+"end": 37.053,
 "speaker": "M"
 },
 {
 "text": "se",
-"start": 38.22,
-"end": 38.38,
+"start": 37.053,
+"end": 37.213,
 "speaker": "M"
 },
 {
 "text": "dedica",
-"start": 38.38,
-"end": 38.92,
+"start": 37.213,
+"end": 37.753,
 "speaker": "M"
 },
 {
 "text": "a",
-"start": 38.92,
-"end": 39.18,
+"start": 37.753,
+"end": 38.013,
 "speaker": "M"
 },
 {
 "text": "darle",
-"start": 39.18,
-"end": 39.6,
+"start": 38.013,
+"end": 38.433,
 "speaker": "M"
 },
 {
 "text": "ayuda",
-"start": 39.6,
-"end": 40.16,
+"start": 38.433,
+"end": 38.993,
 "speaker": "M"
 },
 {
 "text": "a",
-"start": 40.16,
-"end": 40.68,
+"start": 38.993,
+"end": 39.513,
 "speaker": "M"
 },
 {
 "text": "las",
-"start": 40.68,
-"end": 41.22,
+"start": 39.513,
+"end": 40.053,
 "speaker": "M"
 },
 {
 "text": "personas",
-"start": 41.22,
-"end": 41.62,
+"start": 40.053,
+"end": 40.453,
 "speaker": "M"
 },
 {
 "text": "que",
-"start": 41.62,
-"end": 41.94,
+"start": 40.453,
+"end": 40.773,
 "speaker": "M"
 },
 {
 "text": "lo",
-"start": 42.12,
-"end": 42.2,
+"start": 40.953,
+"end": 41.033,
 "speaker": "M"
 },
 {
 "text": "necesitan",
-"start": 42.2,
-"end": 42.84,
+"start": 41.033,
+"end": 41.673,
 "speaker": "M"
 },
 {
 "text": "pero",
-"start": 42.92,
-"end": 43.28,
+"start": 41.753,
+"end": 42.113,
 "speaker": "M"
 },
 {
 "text": "para",
-"start": 43.28,
-"end": 43.5,
+"start": 42.113,
+"end": 42.333,
 "speaker": "M"
 },
 {
 "text": "ayudar",
-"start": 43.5,
-"end": 43.84,
+"start": 42.333,
+"end": 42.673,
 "speaker": "M"
 },
 {
 "text": "muy",
-"start": 43.84,
-"end": 44.14,
+"start": 42.673,
+"end": 42.973,
 "speaker": "M"
 },
 {
 "text": "pocos,",
-"start": 44.14,
-"end": 44.54,
+"start": 42.973,
+"end": 43.373,
 "speaker": "M"
 },
 {
 "text": "¿verdad?",
-"start": 44.54,
-"end": 44.82,
+"start": 43.373,
+"end": 43.653,
 "speaker": "M"
 },
 {
 "text": "Muy",
-"start": 44.866,
-"end": 44.946,
+"start": 43.7,
+"end": 43.78,
 "speaker": "H"
 },
 {
 "text": "pocos,",
-"start": 44.946,
-"end": 44.946,
+"start": 43.78,
+"end": 43.78,
 "speaker": "H"
 },
 {
 "text": "muy",
-"start": 45.086,
-"end": 45.206,
+"start": 43.92,
+"end": 44.04,
 "speaker": "H"
 },
 {
 "text": "poquitos.",
-"start": 45.206,
-"end": 45.566,
+"start": 44.04,
+"end": 44.4,
 "speaker": "H"
 }
 ]
