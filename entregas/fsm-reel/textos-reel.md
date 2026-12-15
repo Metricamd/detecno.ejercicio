@@ -1,7 +1,7 @@
 # Reel de lanzamiento · FSM (1080×1920, 34 s, 30 fps, con voz)
 
-Archivo: `FSM-reel-lanzamiento.mp4` (con voz en off). Puedes agregar música en tendencia desde Instagram a volumen bajo, debajo de la voz.
-Pista de voz sola: `FSM-reel-voz.wav`.
+Archivo: `FSM-reel-lanzamiento.mp4` (con voz y música). La música es original, compuesta para este reel: se baja sola cuando habla la voz y marca los cortes con golpes en la revelación de la app, en "¿En qué te apoya?" y en el cierre.
+Pista de voz sola: `FSM-reel-voz.wav` · Música sola: `FSM-reel-musica.mp3`.
 
 ## Guion de voz (voz grabada por el equipo)
 | Tiempo | Pantalla | Voz |
