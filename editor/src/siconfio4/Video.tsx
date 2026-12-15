@@ -1,15 +1,16 @@
-// SíConf.io #4 — "¿Tienes un ERP o eres integrador de sistemas?" (connect to
-// the SíConf.io API, technical docs at doc.siconf.io, see when someone is marked
-// no localizado / presunto / definitivo / desvirtuado). Same approved system and
-// SíConf.io identity as #3 (src/siconfio3): logo blue #3372B1 + black on light
-// stages, "Sí" circle reveals, Montserrat, subtitles at y = 1350 with faces and
-// graphics above y ≈ 1170. New Magnific assets in public/siconfio4 (docs,
-// integración, two photos) next to the #3 library in public/siconfio3.
+// SíConf.io #4 (v2) — "¿Tienes un ERP o eres integrador de sistemas?". Changes
+// asked after the first cut: Gabriel stays on screen and the 3D icons, tags and
+// statuses appear around him while he talks; only three full-screen moments
+// (integrators photo, client photo, end card) with soft cross-fades instead of
+// the circle wipe + blur; a bigger, always-on SíConf.io logo; WhatsApp CTA; best
+// quality (clip re-cut from the source and upscaled to 1080×1920 with lanczos,
+// camera zoom kept at ≤ 1.32×, high-quality render). Subtitles at y = 1350 with
+// faces and graphics above y ≈ 1170, SíConf.io identity as in #3.
 import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Audio, continueRender, delayRender, Easing, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame } from "remotion";
 import { loadFont } from "@remotion/fonts";
 
-export const SICONFIO4_DURATION = 1110; // 37 s at 30 fps (33 s of voice + end card)
+export const SICONFIO4_DURATION = 1140; // 38 s at 30 fps (33 s of voice + end card)
 const VOICE_END = 32.96;
 
 // SíConf.io palette (sampled from the official logo) + functional status colours
@@ -34,18 +35,27 @@ const soft = (f: number, at: number, dur = 12) => interpolate(f, [at, at + dur],
 /* ================= virtual camera ================= */
 const FACE = { x: 456, y: 877 };
 type Shot = { at: number; s0: number; s1: number; y?: number; ease?: "in" | "out" | "inout" };
+// Two framings alternate on the silence cuts (closer / a bit wider, both ≤ 1.32×
+// so the upscaled clip stays sharp), with a slow push inside each shot. The face
+// sits low enough to leave the band above the head free for the graphics.
 const SHOTS: Shot[] = [
-  { at: 0, s0: 1.6, s1: 1.72, y: 830 }, // close-up push on the question
-  { at: 1.857, s0: 1.3, s1: 1.3 }, // (under P1)
-  { at: 3.567, s0: 1.26, s1: 1.36, y: 830 }, // medium: "quieres garantizar"
-  { at: 6.687, s0: 1.2, s1: 1.2 }, // (under G1)
-  { at: 8.471, s0: 1.5, s1: 1.08, y: 840, ease: "inout" }, // dolly out: "conectarte a nuestra API"
-  { at: 11.3, s0: 1.2, s1: 1.2 }, // (under G2)
-  { at: 15.459, s0: 1.5, s1: 1.6, y: 840 }, // close: "documentación técnica"
-  { at: 17.4, s0: 1.2, s1: 1.2 }, // (under G3 / P2)
-  { at: 22.183, s0: 1.28, s1: 1.36, y: 860 }, // medium: "podrás ver"
-  { at: 24.125, s0: 1.2, s1: 1.2 }, // (under G4)
-  { at: 29.103, s0: 1.4, s1: 1.68, y: 800, ease: "in" }, // push in: "certeza a tus clientes"
+  { at: 0.0, s0: 1.26, s1: 1.32, y: 940 }, // closer
+  { at: 1.857, s0: 1.2, s1: 1.2 }, // (under B1)
+  { at: 3.567, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 6.687, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 8.471, s0: 1.12, s1: 1.2, y: 935 }, // a bit wider
+  { at: 13.26, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 14.521, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 15.459, s0: 1.24, s1: 1.3, y: 940 }, // closer
+  { at: 18.849, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 19.947, s0: 1.2, s1: 1.2 }, // (under B2)
+  { at: 22.183, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 23.297, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 24.125, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 25.906, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 26.953, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 27.446, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 29.103, s0: 1.2, s1: 1.32, y: 940 }, // closer
   { at: 31.499, s0: 1.2, s1: 1.2 }, // (under the end card)
 ];
 
@@ -71,7 +81,7 @@ const ARoll: React.FC = () => {
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
       <AbsoluteFill style={{ transformOrigin: "0 0", transform: `translate(${tx}px, ${ty}px) scale(${s})` }}>
-        <OffthreadVideo src={staticFile("siconfio4/video.mp4")} style={{ width: 1080, height: 1920 }} />
+        <OffthreadVideo src={staticFile("siconfio4/video-hq.mp4")} style={{ width: 1080, height: 1920 }} />
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 58%, rgba(10,20,40,.28) 100%)" }} />
     </AbsoluteFill>
@@ -150,12 +160,6 @@ const StageBg: React.FC = () => {
   );
 };
 
-const StageLogo: React.FC = () => (
-  <div style={{ position: "absolute", top: 440, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-    <Img src={staticFile("siconfio3/logo.png")} style={{ height: 66 }} />
-  </div>
-);
-
 const Title: React.FC<{ at: number; top: number; children: React.ReactNode; size?: number; color?: string; shadow?: boolean }> = ({ at, top, children, size = 56, color = INK, shadow }) => {
   const f = useCurrentFrame();
   const k = soft(f, at, 10);
@@ -197,14 +201,14 @@ const Photo: React.FC<{ src: string; from: number; to: number; move?: "in" | "ou
   );
 };
 
-// P1 — or a systems integrator
+// B1 — or a systems integrator
 const P1: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <>
       <Photo src="siconfio4/foto-integradores.jpg" from={1.857} to={3.7} move="right" />
-      <Title at={t(1.95)} top={450} size={56} color="#fff" shadow>¿Eres <B c={SKY}>integrador</B> de sistemas?</Title>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 640, display: "flex", justifyContent: "center", gap: 22 }}>
+      <Title at={t(1.95)} top={450} size={58} color="#fff" shadow>¿Eres <B c={SKY}>integrador</B> de sistemas?</Title>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 650, display: "flex", justifyContent: "center", gap: 22 }}>
         <span style={{ transform: `scale(${bounce(f, t(1.95))})` }}><Pill bg="#fff" color={INK}>ERP</Pill></span>
         <span style={{ transform: `scale(${bounce(f, t(2.52))})` }}><Pill>Integrador</Pill></span>
       </div>
@@ -212,55 +216,103 @@ const P1: React.FC = () => {
   );
 };
 
-// P2 — your client, with no ties to anyone on the black list
+// B2 — your client, with no ties to anyone on the black list
 const P2: React.FC = () => (
   <>
     <Photo src="siconfio4/foto-certeza.jpg" from={19.947} to={22.3} move="left" />
-    <Title at={t(20.0)} top={450} size={54} color="#fff" shadow>Tu cliente, <B c={SKY}>sin relación con nadie</B> en la lista</Title>
-    <PopIn at={t(21.82)} top={1070}><Pill bg={OK} d={IC.check}>Sin coincidencias</Pill></PopIn>
+    <Title at={t(20.0)} top={450} size={56} color="#fff" shadow>Tu cliente, <B c={SKY}>sin relación con nadie</B> en la lista</Title>
+    <PopIn at={t(21.82)} top={1070}><Pill bg={OK} d={IC.check} size={38}>Sin coincidencias</Pill></PopIn>
   </>
 );
 
-/* ================= diagram inserts (light stage) ================= */
-// G1 — suppliers or customers on the SAT black list
-const G1: React.FC = () => {
+// WhatsApp glyph (speech bubble + handset) for the CTA.
+const WhatsApp: React.FC<{ size: number }> = ({ size }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" style={{ flexShrink: 0 }}>
+    <path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="#fff" />
+    <path d="M8.6 7.6c.2-.4.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.5 1.9 2.5 2.4.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.7 1.6-.5.4-1.3.7-2.1.5-1.8-.4-4.6-2.4-5.6-4.5-.6-1.2-.6-2.4-.1-3.1z" fill="#25D366" />
+  </svg>
+);
+
+// End card — big logo, no tax risks, write to us on WhatsApp
+const G9: React.FC = () => {
   const f = useCurrentFrame();
+  const pulse = 1 + 0.03 * Math.max(0, Math.sin(((f - t(32.6)) / 30) * Math.PI * 1.6));
   return (
     <>
-      <StageLogo />
-      <Title at={t(6.75)} top={550} size={54}>Ni proveedores ni clientes en la <B c={BAD}>lista negra</B></Title>
-      <Illus3D src="siconfio3/lista.png" at={t(6.9)} y={900} size={380} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1090, display: "flex", justifyContent: "center", gap: 22 }}>
-        <span style={{ transform: `scale(${bounce(f, t(7.0))})` }}><Pill bg="#fff" color={INK} d={IC.team}>Proveedores</Pill></span>
-        <span style={{ transform: `scale(${bounce(f, t(7.3))})` }}><Pill bg="#fff" color={INK} d={IC.user}>Clientes</Pill></span>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 430, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(31.6))})` }}>
+        <Img src={staticFile("siconfio3/logo.png")} style={{ width: 900 }} />
       </div>
+      <Title at={t(31.9)} top={700} size={58}>Sin <B>riesgos fiscales</B></Title>
+      <Illus3D src="siconfio3/escudo.png" at={t(32.0)} y={920} size={260} />
+      <PopIn at={t(32.6)} top={1070}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#25D366", borderRadius: 999, padding: "20px 44px 20px 28px", boxShadow: "0 20px 44px rgba(37,211,102,.4)", transform: `scale(${f > t(33.2) ? pulse : 1})` }}>
+          <WhatsApp size={58} />
+          <span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 44, color: "#fff", letterSpacing: "-0.01em" }}>Escríbenos por WhatsApp</span>
+        </div>
+      </PopIn>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1210, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 32, color: BLUE, opacity: soft(f, t(33.4), 10) }}>Documentación: doc.siconf.io</div>
     </>
   );
 };
 
-// G2 — technical documentation at doc.siconf.io
-const G2: React.FC = () => (
-  <>
-    <StageLogo />
-    <Title at={t(11.4)} top={550} size={56}>Documentación <B>técnica</B> de la API</Title>
-    <Illus3D src="siconfio4/docs.png" at={t(11.5)} y={880} size={400} />
-    <PopIn at={t(12.76)} top={1080}><Pill d={IC.arrow}>doc.siconf.io</Pill></PopIn>
-  </>
-);
+// photos carry their own background, the end card sits on the light stage
+const PHOTOS = new Set<React.FC>([P1, P2]);
 
-// G3 — one API from your ERP
-const G3: React.FC = () => (
-  <>
-    <StageLogo />
-    <Title at={t(17.5)} top={550} size={56}>Tu ERP, conectado <B>por API</B></Title>
-    <Illus3D src="siconfio4/integracion.png" at={t(17.6)} y={890} size={440} />
-  </>
-);
+// Only three full-screen moments; everything else happens around Gabriel.
+const INSERTS: { from: number; to: number; C: React.FC }[] = [
+  { from: 1.857, to: 3.567, C: P1 },
+  { from: 19.947, to: 22.183, C: P2 },
+  { from: 31.499, to: 38.0, C: G9 },
+];
 
-// G4 — every status he names
-const G4: React.FC = () => {
+const TR = 9; // frames of the cross-fade
+
+// Soft cross-fade with a gentle settle (no blur, no wipe).
+const Insert: React.FC<{ from: number; to: number; C: React.FC }> = ({ from, to, C }) => {
   const f = useCurrentFrame();
-  const rows: [string, string, string, number][] = [
+  const a = t(from);
+  const b = t(to);
+  if (f < a - TR / 2 || f >= b + TR / 2) return null;
+  const pin = interpolate(f, [a - TR / 2, a + TR / 2], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+  const pout = interpolate(f, [b - TR / 2, b + TR / 2], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+  return (
+    <AbsoluteFill style={{ opacity: pin * (1 - pout), transform: `scale(${1.03 - 0.03 * pin})` }}>
+      {PHOTOS.has(C) ? null : <StageBg />}
+      <C />
+    </AbsoluteFill>
+  );
+};
+
+// A 3D icon beside Gabriel's head while he talks: springs in, fades out.
+const Side3D: React.FC<{ src: string; from: number; to: number; x?: number; y?: number; size?: number }> = ({ src, from, to, x = 860, y = 700, size = 340 }) => {
+  const f = useCurrentFrame();
+  if (f < t(from) || f >= t(to)) return null;
+  const k = bounce(f, t(from));
+  const o = interpolate(f, [t(to) - 6, t(to)], [1, 0], clamp);
+  const bob = Math.sin((f - t(from)) / 16) * 8;
+  return (
+    <div style={{ position: "absolute", left: x - size / 2, top: y - size / 2 + bob, width: size, height: size, opacity: o, transform: `scale(${0.6 + 0.4 * k})` }}>
+      <div style={{ position: "absolute", inset: 22, borderRadius: "50%", background: "rgba(255,255,255,.9)", boxShadow: "0 22px 50px rgba(10,20,40,.22)", border: `4px solid ${BLUE}` }} />
+      <Img src={staticFile(src)} style={{ position: "absolute", inset: 30, width: size - 60, height: size - 60 }} />
+    </div>
+  );
+};
+
+// Tag that floats beside Gabriel (left side, above the shoulder).
+const SideTag: React.FC<{ at: number; to: number; y: number; children: React.ReactNode; x?: number }> = ({ at, to, y, children, x = 60 }) => {
+  const f = useCurrentFrame();
+  if (f < t(at) || f >= t(to)) return null;
+  const k = bounce(f, t(at));
+  const o = interpolate(f, [t(to) - 6, t(to)], [1, 0], clamp);
+  return <div style={{ position: "absolute", left: x, top: y, opacity: o * Math.min(1, k * 1.5), transform: `translateX(${(1 - k) * -60}px)` }}>{children}</div>;
+};
+
+/* ================= graphics around Gabriel ================= */
+const Overlays: React.FC = () => {
+  const f = useCurrentFrame();
+  const show = (a: number, b: number) => f >= t(a) && f < t(b);
+  const out = (b: number) => interpolate(f, [t(b) - 6, t(b)], [1, 0], clamp);
+  const statuses: [string, string, string, number][] = [
     ["No localizado", GREY, IC.search, 25.04],
     ["Presunto", WARN, IC.alert, 26.36],
     ["Definitivo", BAD, IC.x, 27.7],
@@ -268,165 +320,62 @@ const G4: React.FC = () => {
   ];
   return (
     <>
-      <StageLogo />
-      <Title at={t(24.2)} top={540} size={50}>Ve el <B>estatus</B> de cada RFC</Title>
-      {rows.map(([label, c, d, at], i) => {
-        const k = bounce(f, t(at));
-        const live = f >= t(rows[i + 1]?.[3] ?? 99) ? 0.45 : 1;
-        return f < t(at) ? null : (
-          <div key={label} style={{ position: "absolute", left: 210, right: 210, top: 650 + i * 128, display: "flex", alignItems: "center", gap: 18, background: "#fff", borderRadius: 999, padding: "14px 26px 14px 14px", border: `3px solid ${c}`, boxShadow: "0 16px 36px rgba(10,20,40,.14)", transform: `translateX(${(1 - k) * -70}px)`, opacity: Math.min(1, k * 1.4) * live }}>
-            <div style={{ width: 64, height: 64, borderRadius: 32, background: c, display: "flex", alignItems: "center", justifyContent: "center" }}><Icon d={d} size={36} color="#fff" sw={2.8} /></div>
-            <span style={{ flex: 1, fontFamily: FONT, fontWeight: 800, fontSize: 40, color: INK }}>{label}</span>
-          </div>
-        );
-      })}
+      {/* "¿Tienes un ERP?" */}
+      {show(0, 1.95) && <div style={{ opacity: out(1.95) }}><Chip at={t(0.6)} d={IC.id} text="¿Tienes un ERP?" y={440} dark /></div>}
+      <Side3D src="siconfio4/integracion.png" from={1.0} to={1.95} />
+
+      {/* garantiza… ni proveedores ni clientes en la lista negra */}
+      {show(3.6, 7.5) && <div style={{ opacity: out(7.5) }}><Chip at={t(4.08)} d={IC.shield} text="Garantiza a tu cliente" y={440} /></div>}
+      {show(7.5, 8.6) && <div style={{ opacity: out(8.6) }}><Chip at={t(7.52)} d={IC.alert} text="Lista negra del SAT" accent={BAD} y={440} /></div>}
+      <Side3D src="siconfio3/lista.png" from={5.9} to={8.6} />
+      <SideTag at={6.22} to={8.6} y={600}><Pill bg="#fff" color={INK} d={IC.team} size={36}>Proveedores</Pill></SideTag>
+      <SideTag at={6.94} to={8.6} y={700}><Pill bg="#fff" color={INK} d={IC.user} size={36}>Clientes</Pill></SideTag>
+
+      {/* conéctate a nuestra API · documentación en doc.siconf.io */}
+      {show(8.5, 11.45) && <div style={{ opacity: out(11.45) }}><Chip at={t(9.96)} d={IC.arrow} text="Conéctate a nuestra API" y={440} /></div>}
+      <Side3D src="siconfio4/integracion.png" from={9.96} to={11.45} />
+      {show(11.45, 18.5) && <div style={{ opacity: out(18.5) }}><Chip at={t(11.5)} d={IC.doc} text="Documentación técnica" y={440} dark /></div>}
+      <Side3D src="siconfio4/docs.png" from={11.5} to={18.5} />
+      <SideTag at={12.76} to={18.5} y={640}><Pill d={IC.arrow} size={38}>doc.siconf.io</Pill></SideTag>
+
+      {/* a través de una API */}
+      {show(18.5, 20.0) && <div style={{ opacity: out(20.0) }}><Chip at={t(18.55)} d={IC.arrow} text="A través de una API" y={440} /></div>}
+      <Side3D src="siconfio4/integracion.png" from={18.62} to={20.0} />
+
+      {/* podrás ver su estatus: no localizado · presunto · definitivo · desvirtuado */}
+      {show(22.2, 25.0) && <div style={{ opacity: out(25.0) }}><Chip at={t(23.36)} d={IC.search} text="Podrás ver su estatus" y={440} /></div>}
+      {show(24.95, 29.2) && (
+        <div style={{ position: "absolute", left: 60, right: 60, top: 430, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, opacity: out(29.2) }}>
+          {statuses.map(([label, c, d, at]) => {
+            const k = bounce(f, t(at));
+            const on = f >= t(at);
+            return (
+              <div key={label} style={{ display: "flex", alignItems: "center", gap: 14, background: "#fff", borderRadius: 999, padding: "10px 20px 10px 10px", border: `3px solid ${on ? c : MIST}`, boxShadow: "0 14px 30px rgba(10,20,40,.18)", opacity: on ? 1 : 0.0, transform: `scale(${on ? 0.7 + 0.3 * k : 0.7})` }}>
+                <div style={{ width: 54, height: 54, borderRadius: 27, background: c, display: "flex", alignItems: "center", justifyContent: "center" }}><Icon d={d} size={32} color="#fff" sw={2.8} /></div>
+                <span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 32, color: INK, whiteSpace: "nowrap" }}>{label}</span>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {/* certeza para tus clientes */}
+      {show(29.1, 31.6) && <div style={{ opacity: out(31.6) }}><Chip at={t(29.96)} d={IC.check} text="Certeza para tus clientes" accent={OK} y={440} /></div>}
+      <Side3D src="siconfio3/escudo.png" from={30.0} to={31.6} />
     </>
   );
 };
 
-// End card — certainty without tax risks, connect your ERP
-const G9: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <Title at={t(31.6)} top={450} size={52}>Sin <B>riesgos fiscales</B></Title>
-      <Illus3D src="siconfio3/escudo.png" at={t(31.6)} y={690} size={300} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 870, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(32.2))})` }}>
-        <Img src={staticFile("siconfio3/logo.png")} style={{ width: 720 }} />
-      </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1075, textAlign: "center", fontFamily: FONT, fontWeight: 600, fontSize: 30, color: GREY, opacity: soft(f, t(32.6), 10) }}>Ecosistema Detecno</div>
-      <PopIn at={t(33.35)} top={1150}>
-        <div style={{ display: "flex", alignItems: "center", gap: 16, background: BLUE, borderRadius: 999, padding: "18px 40px", boxShadow: "0 18px 40px rgba(51,114,177,.4)" }}>
-          <span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 40, color: "#fff" }}>Conecta tu ERP</span>
-        </div>
-      </PopIn>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1250, textAlign: "center", fontFamily: FONT, fontWeight: 700, fontSize: 34, color: BLUE, opacity: soft(f, t(33.7), 10) }}>doc.siconf.io</div>
-    </>
-  );
-};
-
-// photos carry their own background, diagrams sit on the light stage
-const PHOTOS = new Set<React.FC>([P1, P2]);
-
-const INSERTS: { from: number; to: number; C: React.FC }[] = [
-  { from: 1.857, to: 3.567, C: P1 },
-  { from: 6.687, to: 8.471, C: G1 },
-  { from: 11.3, to: 15.459, C: G2 },
-  { from: 17.4, to: 19.947, C: G3 },
-  { from: 19.947, to: 22.183, C: P2 },
-  { from: 24.125, to: 29.103, C: G4 },
-  { from: 31.499, to: 37.0, C: G9 },
-];
-
-const TR = 7; // frames of the zoom + blur transition
-
-// Back-to-back inserts cross-fade instead of zooming out to the A-roll.
-const Insert: React.FC<{ from: number; to: number; C: React.FC }> = ({ from, to, C }) => {
-  const f = useCurrentFrame();
-  const a = t(from);
-  const b = t(to);
-  const prevJoined = INSERTS.some((i) => Math.abs(i.to - from) < 0.01);
-  const nextJoined = INSERTS.some((i) => Math.abs(i.from - to) < 0.01);
-  if (f < a - (prevJoined ? 6 : 0) || f >= b + (nextJoined ? 0 : TR)) return null;
-  const bg = PHOTOS.has(C) ? null : <StageBg />;
-  const pin = prevJoined ? interpolate(f, [a - 6, a], [0, 1], clamp) : interpolate(f, [a, a + TR], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
-  const pout = nextJoined ? 0 : interpolate(f, [b, b + TR], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
-  const scale = pout > 0 ? 1 + 0.12 * pout : prevJoined ? 1.04 - 0.04 * pin : 1;
-  const blur = pout > 0 ? 14 * pout : prevJoined ? 6 * (1 - pin) : 0;
-  const opacity = pout > 0 ? 1 - pout : prevJoined ? pin : 1;
-  // entry from the A-roll: circle reveal from the centre, like the "Sí" mark
-  const r = prevJoined ? 150 : interpolate(f, [a - 1, a + TR + 2], [0, 150], { ...clamp, easing: Easing.inOut(Easing.cubic) });
-  return (
-    <AbsoluteFill style={{ opacity, transform: `scale(${scale})`, filter: blur > 0.3 ? `blur(${blur}px)` : undefined, clipPath: r < 150 ? `circle(${r}% at 50% 48%)` : undefined }}>
-      {bg}
-      <C />
-    </AbsoluteFill>
-  );
-};
-
-// Blue ring riding the edge of the circle reveal.
-const CircleWipes: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      {INSERTS.filter((i) => !INSERTS.some((j) => Math.abs(j.to - i.from) < 0.01)).map(({ from }) => {
-        const a = t(from);
-        if (f < a - 1 || f > a + TR + 4) return null;
-        const p = interpolate(f, [a - 1, a + TR + 2], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
-        const d = 2 * p * 1.5 * (Math.hypot(1080, 1920) / Math.SQRT2); // same radius as clip-path circle(150%)
-        return <div key={from} style={{ position: "absolute", left: 540 - d / 2, top: 0.48 * 1920 - d / 2, width: d, height: d, borderRadius: "50%", border: `${26 * (1 - p) + 8}px solid ${BLUE}`, opacity: 1 - p * 0.6 }} />;
-      })}
-    </>
-  );
-};
-
-// Punch-zoom + blur on the A-roll while an insert goes out.
-const ARollWithWhips: React.FC = () => {
-  const f = useCurrentFrame();
-  let k = 0;
-  for (const { from, to } of INSERTS) {
-    const a = t(from);
-    const b = t(to);
-    k = Math.max(k, interpolate(f, [a - 2, a + TR], [0, 0.6], clamp) * interpolate(f, [a + TR, a + TR + 1], [1, 0], clamp));
-    k = Math.max(k, interpolate(f, [b, b + TR], [1, 0], clamp) * (f >= b ? 1 : 0));
-  }
-  return (
-    <AbsoluteFill style={{ transform: `scale(${1 + 0.1 * k})`, filter: k > 0.05 ? `blur(${10 * k}px)` : undefined }}>
-      <ARoll />
-    </AbsoluteFill>
-  );
-};
-
-/* ================= overlays on the A-roll ================= */
-const Overlays: React.FC = () => {
-  const f = useCurrentFrame();
-  const show = (a: number, b: number) => f >= t(a) && f < t(b);
-  const out = (b: number) => interpolate(f, [t(b) - 4, t(b)], [1, 0], clamp);
-  return (
-    <>
-      {show(0, 1.93) && (
-        <div style={{ opacity: out(1.93) }}>
-          <Chip at={t(1.26)} d={IC.id} text="¿Tienes un ERP?" y={470} dark />
-        </div>
-      )}
-      {show(3.5, 6.76) && (
-        <div style={{ opacity: out(6.76) }}>
-          <Chip at={t(4.08)} d={IC.shield} text="Garantiza a tu cliente" y={470} />
-        </div>
-      )}
-      {show(8.4, 11.37) && (
-        <div style={{ opacity: out(11.37) }}>
-          <Chip at={t(9.96)} d={IC.arrow} text="Conéctate a nuestra API" y={470} />
-        </div>
-      )}
-      {show(15.4, 17.47) && (
-        <div style={{ opacity: out(17.47) }}>
-          <Chip at={t(16.12)} d={IC.doc} text="Documentación técnica" y={470} dark />
-        </div>
-      )}
-      {show(22.1, 24.2) && (
-        <div style={{ opacity: out(24.2) }}>
-          <Chip at={t(23.36)} d={IC.search} text="Podrás ver su estatus" y={470} />
-        </div>
-      )}
-      {show(29.05, 31.57) && (
-        <div style={{ opacity: out(31.57) }}>
-          <Chip at={t(29.96)} d={IC.check} text="Certeza para tus clientes" accent={OK} y={470} />
-        </div>
-      )}
-    </>
-  );
-};
-
-/* ================= brand bug on the A-roll ================= */
+/* ================= brand bug (always on, bigger) ================= */
+// y 290–400: below the Reels top UI and inside the 4:5 crop.
 const LogoBug: React.FC = () => {
   const f = useCurrentFrame();
-  const inInsert = INSERTS.some(({ from, to }) => f >= t(from) - 2 && f < t(to) + TR);
-  const o = interpolate(f, [6, 18], [0, 1], clamp) * (inInsert ? 0 : 1);
+  const end = INSERTS[INSERTS.length - 1].from;
+  const o = interpolate(f, [4, 14], [0, 1], clamp) * interpolate(f, [t(end) - 5, t(end) + 4], [1, 0], clamp);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: 300, display: "flex", justifyContent: "center", opacity: o }}>
-      <div style={{ background: "rgba(255,255,255,.96)", borderRadius: 999, padding: "10px 26px", boxShadow: "0 10px 26px rgba(10,20,40,.2)" }}>
-        <Img src={staticFile("siconfio3/logo.png")} style={{ height: 50, display: "block" }} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 290, display: "flex", justifyContent: "center", opacity: o }}>
+      <div style={{ background: "rgba(255,255,255,.97)", borderRadius: 999, padding: "14px 36px", boxShadow: "0 12px 30px rgba(10,20,40,.25)", border: `3px solid ${BLUE}` }}>
+        <Img src={staticFile("siconfio3/logo.png")} style={{ height: 84, display: "block" }} />
       </div>
     </div>
   );
@@ -502,15 +451,15 @@ const Subtitles: React.FC = () => {
 };
 
 /* ================= sound ================= */
-const WHOOSHES = INSERTS.filter((i) => !INSERTS.some((j) => Math.abs(j.to - i.from) < 0.01)).map((i) => i.from);
-const POPS = [1.26, 1.95, 2.52, 4.08, 7.0, 7.3, 9.96, 12.76, 16.12, 21.82, 23.36, 25.04, 26.36, 27.7, 28.5, 29.96, 32.2, 33.35];
+const WHOOSHES = INSERTS.map((i) => i.from);
+const POPS = [0.6, 1.95, 2.52, 4.08, 5.9, 6.22, 6.94, 7.52, 9.96, 11.5, 12.76, 18.55, 21.82, 23.36, 25.04, 26.36, 27.7, 28.5, 29.96, 31.6, 32.6];
 
 const Sound: React.FC = () => (
   <>
     <Audio src={staticFile("music/siconfio4.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, SICONFIO4_DURATION - 30, SICONFIO4_DURATION], [0, 0.2, 0.2, 0.38, 0.38, 0], clamp)} />
     {WHOOSHES.map((s) => (
       <Sequence key={`w${s}`} from={Math.max(0, t(s) - 4)} durationInFrames={30}>
-        <Audio src={staticFile("sfx/whoosh.wav")} volume={0.22} />
+        <Audio src={staticFile("sfx/whoosh.wav")} volume={0.16} />
       </Sequence>
     ))}
     {POPS.map((s) => (
@@ -540,13 +489,12 @@ export const Siconfio4Video: React.FC<{ showSafeZone?: boolean }> = ({ showSafeZ
   }, [handle]);
   return (
     <AbsoluteFill style={{ background: INK }}>
-      <ARollWithWhips />
+      <ARoll />
       <Overlays />
-      <LogoBug />
       {INSERTS.map((i) => (
         <Insert key={i.from} {...i} />
       ))}
-      <CircleWipes />
+      <LogoBug />
       <Subtitles />
       <Sound />
       {showSafeZone && <SafeZone />}

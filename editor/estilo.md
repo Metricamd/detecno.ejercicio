@@ -113,3 +113,9 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
   - Escenarios claros (blanco/hielo) con círculos azules que repiten el "Sí". Cambio de escena: un círculo que se abre desde el centro con un aro azul.
   - Logo oficial en `public/siconfio3/logo.png` (más `logo-white.png` y `mark.png`).
   - 3D de Magnific (gpt-2-6, PNG transparente): plástico brillante blanco y azul #3372B1, bordes redondeados, rojo solo para alertas. Fotos con Nano Banana: oficinas claras con acentos azules.
+- **Gabriel a cuadro, pocas transiciones, marca visible y mejor calidad** (2026-12-15, corrección de `entregas/siconfio/siconfio-video-4.mp4` → `siconfio-video-4-v2.mp4`).
+  - El que habla se queda en pantalla casi todo el video. Los íconos 3D, etiquetas y estatus aparecen **alrededor de él mientras habla** (arriba de la cabeza y a los lados), no en pantallas completas.
+  - **Máximo 3 momentos a pantalla completa** (b-roll de fotos y el cierre). Se entra y sale con un **fundido suave** de ~9 cuadros; nada de barridos, círculos ni zoom con desenfoque.
+  - **Logo grande y siempre visible** arriba (píldora blanca con borde de marca, logo de ~84 px de alto) y grande en el cierre.
+  - CTA de cierre: **"Escríbenos por WhatsApp"** en botón verde WhatsApp con su ícono.
+  - Calidad: el clip se vuelve a cortar desde el original escalado a 1080×1920 (lanczos + enfoque ligero, CRF 12), la cámara no pasa de ~1.32× y se renderiza con `--crf 12 --x264-preset slow --audio-bitrate 320k`.
