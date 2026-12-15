@@ -123,3 +123,4 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
   - **Fispal:** marimba-pop, 116 BPM, sol mayor (`scripts/make_music_marimba.py`), volumen 0,16 bajo la voz.
   - **multiPAC.ai:** house de 124 BPM (`scripts/make_music_upbeat.py`), el de siempre.
   - **SíConf.io:** deep-house, 112 BPM, la menor (`scripts/make_music_dark.py` → `music/siconfio-deephouse.wav`), volumen 0,16 bajo la voz.
+  - **Exppedify:** funk-pop, 104 BPM (`scripts/make_music_funk.py` → `music/exppedify-funk.wav`), volumen 0,18 bajo la voz.

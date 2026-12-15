@@ -1,3 +1,6 @@
+// v2: bigger always-on logo that pops when he names Exppedify, WhatsApp CTA, its
+// own music (funk-pop, 104 BPM) and the pixelation fix (clip re-cut from the
+// source and upscaled to 1080×1920 with lanczos, camera zoom ≤ 1.32×, HQ render).
 // Exppedify #5 — "¿Pides que te manden los documentos por correo?" Talking-head
 // edit for Meta Ads, same look and system as Exppedify #4 (Brand Toolkit, Canva
 // DAHZV1-I8dU): indigo base, turquoise for emphasis, lavender and cyan accents,
@@ -45,17 +48,17 @@ const FACE = { x: 520, y: 870 };
 type Shot = { at: number; s0: number; s1: number; y?: number; ease?: "in" | "out" | "inout" };
 // A new entry is a hard cut (on the silence cuts). s0 → s1 is the dolly inside the shot.
 const SHOTS: Shot[] = [
-  { at: 0, s0: 1.6, s1: 1.74, y: 840 }, // close-up, push in on the hook
-  { at: 2.197, s0: 1.12, s1: 1.2, y: 880 }, // medium-wide
-  { at: 3.831, s0: 1.3, s1: 1.3, y: 880 }, // (under the insert)
-  { at: 9.682, s0: 1.48, s1: 1.76, y: 840, ease: "in" }, // close-up push in: "sumamente complicada"
-  { at: 12.554, s0: 1.2, s1: 1.2 },
-  { at: 18.879, s0: 1.55, s1: 1.0, y: 860, ease: "inout" }, // dolly out: "un lugar único"
-  { at: 21.489, s0: 1.2, s1: 1.2 },
-  { at: 26.071, s0: 1.0, s1: 1.1 }, // wide, slow dolly in with the tiles
-  { at: 30.53, s0: 1.5, s1: 1.64, y: 840 }, // close-up: "lo va a hacer por ti"
-  { at: 32.487, s0: 1.2, s1: 1.2 },
-  { at: 42.631, s0: 1.4, s1: 1.72, y: 840, ease: "in" }, // push in on the closing question
+  { at: 0, s0: 1.216, s1: 1.266, y: 840 }, // close-up, push in on the hook
+  { at: 2.197, s0: 1.043, s1: 1.072, y: 880 }, // medium-wide
+  { at: 3.831, s0: 1.108, s1: 1.108, y: 880 }, // (under the insert)
+  { at: 9.682, s0: 1.173, s1: 1.274, y: 840, ease: "in" }, // close-up push in: "sumamente complicada"
+  { at: 12.554, s0: 1.072, s1: 1.072 },
+  { at: 18.879, s0: 1.198, s1: 1.0, y: 860, ease: "inout" }, // dolly out: "un lugar único"
+  { at: 21.489, s0: 1.072, s1: 1.072 },
+  { at: 26.071, s0: 1.0, s1: 1.036 }, // wide, slow dolly in with the tiles
+  { at: 30.53, s0: 1.18, s1: 1.23, y: 840 }, // close-up: "lo va a hacer por ti"
+  { at: 32.487, s0: 1.072, s1: 1.072 },
+  { at: 42.631, s0: 1.144, s1: 1.259, y: 840, ease: "in" }, // push in on the closing question
 ];
 
 const camAt = (sec: number) => {
@@ -81,7 +84,7 @@ const ARoll: React.FC = () => {
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
       <AbsoluteFill style={{ transformOrigin: "0 0", transform: `translate(${tx}px, ${ty}px) scale(${s})` }}>
-        <OffthreadVideo src={staticFile("exppedify5/video.mp4")} style={{ width: 1080, height: 1920 }} />
+        <OffthreadVideo src={staticFile("exppedify5/video-hq.mp4")} style={{ width: 1080, height: 1920 }} />
       </AbsoluteFill>
       {/* soft vignette so the cards and subtitles read on the white wall */}
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(20,14,104,.28) 100%)" }} />
@@ -188,7 +191,7 @@ const DocCard: React.FC<{ w?: number; h?: number; rot?: number; accent?: string 
 /* ================= stage for the full-screen inserts ================= */
 const StageBg: React.FC = () => {
   const f = useCurrentFrame();
-  const beat = 1 + 0.05 * Math.max(0, Math.cos(((f / 30) * 124) / 60 * Math.PI * 2)) ** 8; // pulses on the 124 BPM bed
+  const beat = 1 + 0.05 * Math.max(0, Math.cos(((f / 30) * 104) / 60 * Math.PI * 2)) ** 8; // pulses on the 104 BPM bed
   return (
     <AbsoluteFill style={{ background: `linear-gradient(165deg, #1C1580 0%, ${NAVY} 50%, #0B0845 100%)` }}>
       <div style={{ position: "absolute", right: -260, top: 260, width: 760, height: 760, borderRadius: "50%", background: `radial-gradient(circle, ${LAVENDER}77 0%, ${BLUE}33 45%, transparent 70%)`, filter: "blur(40px)", transform: `scale(${beat})` }} />
@@ -204,11 +207,8 @@ const StageBg: React.FC = () => {
   );
 };
 
-const StageLogo: React.FC = () => (
-  <div style={{ position: "absolute", top: 440, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-    <Img src={staticFile("exppedify/logo-white.png")} style={{ height: 50 }} />
-  </div>
-);
+// The big logo bug stays on over the inserts too, so the stages need no logo of their own.
+const StageLogo: React.FC = () => null;
 
 const Title: React.FC<{ at: number; top: number; children: React.ReactNode; size?: number; color?: string }> = ({ at, top, children, size = 54, color = "#fff" }) => {
   const f = useCurrentFrame();
@@ -447,22 +447,30 @@ const G6: React.FC = () => {
   );
 };
 
+// WhatsApp glyph (speech bubble + handset) for the CTA.
+const WhatsApp: React.FC<{ size: number }> = ({ size }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" style={{ flexShrink: 0 }}>
+    <path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="#fff" />
+    <path d="M8.6 7.6c.2-.4.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.5 1.9 2.5 2.4.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.7 1.6-.5.4-1.3.7-2.1.5-1.8-.4-4.6-2.4-5.6-4.5-.6-1.2-.6-2.4-.1-3.1z" fill="#25D366" />
+  </svg>
+);
+
 // G9 — end card
 const G9: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <>
       <div style={{ position: "absolute", left: 0, right: 0, top: 540, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(44.95))})` }}>
-        <Img src={staticFile("exppedify/logo-white.png")} style={{ width: 700 }} />
+        <Img src={staticFile("exppedify/logo-white.png")} style={{ width: 760 }} />
       </div>
-      <Title at={t(45.3)} top={740} size={60}>Digitaliza <span style={{ color: TURQ }}>tu operación</span></Title>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 880, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(45.9))})` }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 16, background: TURQ, borderRadius: 999, padding: "22px 44px", boxShadow: "0 18px 40px rgba(61,234,183,.35)" }}>
-          <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 44, color: NAVY }}>Crea tu cuenta gratis</span>
-          <Icon d={IC.arrow} size={44} color={NAVY} sw={2.6} />
+      <Title at={t(45.3)} top={770} size={60}>Digitaliza <span style={{ color: TURQ }}>tu operación</span></Title>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 900, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(45.9))})` }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#25D366", borderRadius: 999, padding: "20px 44px 20px 28px", boxShadow: "0 20px 44px rgba(37,211,102,.35)", transform: `scale(${f > t(46.5) ? 1 + 0.03 * Math.max(0, Math.sin(((f - t(45.9)) / 30) * Math.PI * 1.6)) : 1})` }}>
+          <WhatsApp size={58} />
+          <span style={{ fontFamily: FONT, fontWeight: 800, fontSize: 44, color: "#fff" }}>Escríbenos por WhatsApp</span>
         </div>
       </div>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1020, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 42, color: "#fff", opacity: soft(f, t(46.3), 10) }}>exppedify.com</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1035, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 42, color: "#fff", opacity: soft(f, t(46.3), 10) }}>exppedify.com</div>
       <div style={{ position: "absolute", left: 0, right: 0, top: 1110, textAlign: "center", fontFamily: SANS, fontWeight: 500, fontSize: 30, color: "rgba(255,255,255,.7)", opacity: soft(f, t(46.7), 10) }}>Ecosistema Detecno</div>
     </>
   );
@@ -599,12 +607,14 @@ const Overlays: React.FC = () => {
 // y 300–370: below the Reels top UI (14 %) and inside the 4:5 crop.
 const LogoBug: React.FC = () => {
   const f = useCurrentFrame();
-  const inInsert = INSERTS.some(({ from, to }) => f >= t(from) - 2 && f < t(to) + TR);
-  const o = interpolate(f, [6, 18], [0, 1], clamp) * (inInsert ? 0 : 1);
+  const end = INSERTS[INSERTS.length - 1].from;
+  const o = interpolate(f, [4, 14], [0, 1], clamp) * interpolate(f, [t(end) - 5, t(end) + 4], [1, 0], clamp);
+  // pops when he says "Exppedify" / "exppedify.com"
+  const pop = [16.22, 30.9].reduce((m, at) => Math.max(m, f >= t(at) ? Math.max(0, 1 - (f - t(at)) / 24) : 0), 0);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: 300, display: "flex", justifyContent: "center", opacity: o }}>
-      <div style={{ background: "rgba(255,255,255,.95)", borderRadius: 999, padding: "12px 28px", boxShadow: "0 10px 26px rgba(10,8,60,.2)" }}>
-        <Img src={staticFile("exppedify/logo.png")} style={{ height: 44, display: "block" }} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 290, display: "flex", justifyContent: "center", opacity: o, transform: `scale(${1 + 0.18 * Math.sin(pop * Math.PI)})`, transformOrigin: "50% 0" }}>
+      <div style={{ background: "rgba(255,255,255,.97)", borderRadius: 999, padding: "14px 38px", boxShadow: "0 12px 30px rgba(10,8,60,.28)", border: `3px solid ${TURQ}` }}>
+        <Img src={staticFile("exppedify/logo.png")} style={{ height: 76, display: "block" }} />
       </div>
     </div>
   );
@@ -695,7 +705,7 @@ const POPS = [0.78, 3.3, 5.6, 7.75, 9.1, 10.3, 11.9, 13.54, 18.1, 20.5, 23.5, 27
 
 const Sound: React.FC = () => (
   <>
-    <Audio src={staticFile("music/exppedify5.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, EXPPEDIFY5_DURATION - 30, EXPPEDIFY5_DURATION], [0, 0.2, 0.2, 0.38, 0.38, 0], clamp)} />
+    <Audio src={staticFile("music/exppedify-funk.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, EXPPEDIFY5_DURATION - 30, EXPPEDIFY5_DURATION], [0, 0.18, 0.18, 0.34, 0.34, 0], clamp)} />
     {WHOOSHES.map((s) => (
       <Sequence key={`w${s}`} from={Math.max(0, t(s) - 4)} durationInFrames={30}>
         <Audio src={staticFile("sfx/whoosh.wav")} volume={0.22} />
@@ -729,10 +739,10 @@ export const Exppedify5Video: React.FC<{ showSafeZone?: boolean }> = ({ showSafe
     <AbsoluteFill style={{ background: NAVY }}>
       <ARollWithWhips />
       <Overlays />
-      <LogoBug />
       {INSERTS.map((i) => (
         <Insert key={i.from} {...i} />
       ))}
+      <LogoBug />
       <Subtitles />
       <Sound />
       {showSafeZone && <SafeZone />}
