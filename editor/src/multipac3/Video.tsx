@@ -1,16 +1,17 @@
-// multiPAC.ai #3 — "¿Tienes un ERP, un sistema de nómina o eres fabricante de
-// software?" (sandbox, one API to more than five PACs, the SAT manifest with each
-// PAC, "si uno no factura no cobra"). Same approved Meta Ads system and the same
-// multiPAC.ai Brand Toolkit look as #2 (src/multipac2): navy / transition-blue
-// stages with a cyan halo, Open Sans ExtraBold titles, Barlow subtitles at
-// y = 1300, cyan pills, chevron wipes on scene changes, photos with pans. New
-// Magnific assets for this one in public/multipac3 (sistemas, sandbox, relajado
-// and three photos), next to the #2 library in public/multipac2.
+// multiPAC.ai #3 (v2) — "¿Tienes un ERP, un sistema de nómina o eres fabricante
+// de software?". Corrections after the first cut: Gabriel stays on screen and the
+// 3D icons, tags and cards appear around him while he talks; only three
+// full-screen moments (shop photo, payment photo, end card) with soft
+// cross-fades; bigger always-on multiPAC.ai logo (it pops when he names it);
+// WhatsApp CTA; quality fix for the pixelation (clip re-cut from the source and
+// upscaled to 1080×1920 with lanczos, camera ≤ 1.32×, high-quality render).
+// multiPAC.ai Brand Toolkit look as before; subtitles at y = 1350 with faces and
+// graphics above y ≈ 1170.
 import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Audio, continueRender, delayRender, Easing, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame } from "remotion";
 import { loadFont } from "@remotion/fonts";
 
-export const MULTIPAC3_DURATION = 1250; // 41.7 s at 30 fps (38.2 s of voice + end card)
+export const MULTIPAC3_DURATION = 1260; // 42 s at 30 fps (38.2 s of voice + end card)
 const VOICE_END = 38.2;
 
 // Brand Toolkit palette
@@ -38,22 +39,28 @@ const soft = (f: number, at: number, dur = 12) => interpolate(f, [at, at + dur],
 /* ================= virtual camera ================= */
 const FACE = { x: 525, y: 880 };
 type Shot = { at: number; s0: number; s1: number; y?: number; ease?: "in" | "out" | "inout" };
+// Two framings alternate on the silence cuts (both ≤ 1.32× so the upscaled clip
+// stays sharp); the face sits low to leave room for the graphics above the head.
 const SHOTS: Shot[] = [
-  { at: 0, s0: 1.62, s1: 1.76, y: 840 }, // close-up push on the question
-  { at: 1.193, s0: 1.3, s1: 1.3 }, // (under P1 / G0)
-  { at: 4.39, s0: 1.26, s1: 1.36, y: 870 }, // medium: "y quieres garantizar"
-  { at: 5.939, s0: 1.2, s1: 1.2 }, // (under P2 / G1)
-  { at: 12.282, s0: 1.5, s1: 1.62, y: 860 }, // close: "a través de nuestro sandbox"
-  { at: 14.544, s0: 1.2, s1: 1.2 }, // (under G2)
-  { at: 17.188, s0: 1.3, s1: 1.4, y: 850 }, // medium: "tus clientes firmarán"
-  { at: 19.76, s0: 1.2, s1: 1.2 }, // (under G3)
-  { at: 22.322, s0: 1.02, s1: 1.1 }, // wide with the two-sides card
-  { at: 24.403, s0: 1.28, s1: 1.36, y: 910 }, // medium
-  { at: 25.514, s0: 1.14, s1: 1.04, ease: "out" }, // dolly out
-  { at: 26.605, s0: 1.2, s1: 1.2 }, // (under G4)
-  { at: 28.462, s0: 1.5, s1: 1.8, y: 840, ease: "in" }, // push in: "no debiera ser negociable"
-  { at: 30.881, s0: 1.2, s1: 1.2 }, // (under P3)
-  { at: 34.457, s0: 1.6, s1: 1.05, y: 840, ease: "inout" }, // dolly out on the close
+  { at: 0, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 1.193, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 2.375, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 2.86, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 4.39, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 5.939, s0: 1.2, s1: 1.2 }, // (under B1)
+  { at: 9.594, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 12.282, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 14.544, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 16.149, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 17.188, s0: 1.24, s1: 1.28, y: 890 }, // closer
+  { at: 19.76, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 22.322, s0: 1.24, s1: 1.28, y: 850 }, // closer
+  { at: 24.403, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 25.514, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 26.605, s0: 1.12, s1: 1.16, y: 935 }, // a bit wider
+  { at: 28.462, s0: 1.24, s1: 1.28, y: 940 }, // closer
+  { at: 30.881, s0: 1.2, s1: 1.2 }, // (under B2)
+  { at: 34.457, s0: 1.24, s1: 1.28, y: 940 }, // closer
   { at: 36.437, s0: 1.2, s1: 1.2 }, // (under the end card)
 ];
 
@@ -79,7 +86,7 @@ const ARoll: React.FC = () => {
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
       <AbsoluteFill style={{ transformOrigin: "0 0", transform: `translate(${tx}px, ${ty}px) scale(${s})` }}>
-        <OffthreadVideo src={staticFile("multipac3/video.mp4")} style={{ width: 1080, height: 1920 }} />
+        <OffthreadVideo src={staticFile("multipac3/video-hq.mp4")} style={{ width: 1080, height: 1920 }} />
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(4,13,61,.3) 100%)" }} />
     </AbsoluteFill>
@@ -182,12 +189,6 @@ const StageBg: React.FC = () => {
   );
 };
 
-const StageLogo: React.FC = () => (
-  <div style={{ position: "absolute", top: 440, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-    <Img src={staticFile("multipac2/logo-white.png")} style={{ height: 58 }} />
-  </div>
-);
-
 const Title: React.FC<{ at: number; top: number; children: React.ReactNode; size?: number; color?: string }> = ({ at, top, children, size = 56, color = "#fff" }) => {
   const f = useCurrentFrame();
   const k = soft(f, at, 10);
@@ -228,40 +229,16 @@ const Photo: React.FC<{ src: string; from: number; to: number; move?: "in" | "ou
   );
 };
 
-// P1 — do you have an ERP or a payroll system?
-const P1: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <Photo src="multipac3/foto-developer.jpg" from={1.193} to={3.0} move="right" lift={1.45} />
-      <Title at={t(1.3)} top={450} size={56}>¿Tienes un <span style={{ color: CYAN }}>ERP</span> o un sistema de <span style={{ color: CYAN }}>nómina</span>?</Title>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 650, display: "flex", justifyContent: "center", gap: 22 }}>
-        <span style={{ transform: `scale(${bounce(f, t(1.4))})` }}><Pill bg="#fff" color={WORD}>ERP</Pill></span>
-        <span style={{ transform: `scale(${bounce(f, t(2.0))})` }}><Pill bg="#fff" color={WORD}>Nómina</Pill></span>
-      </div>
-    </>
-  );
-};
-
-// G0 — or a software maker
-const G0: React.FC = () => (
-  <>
-    <StageLogo />
-    <Title at={t(2.95)} top={540} size={56}>¿O eres fabricante de <span style={{ color: CYAN }}>software</span>?</Title>
-    <Illus3D src="multipac3/sistemas.png" at={t(3.1)} y={900} size={470} />
-  </>
-);
-
-// P2 — your customers, always stamping
+// B1 — your customers, always stamping
 const P2: React.FC = () => (
   <>
     <Photo src="multipac3/foto-tienda.jpg" from={5.939} to={9.8} move="left" lift={1.25} />
-    <Title at={t(6.1)} top={450} size={56}>Que tus clientes <span style={{ color: CYAN }}>siempre timbren</span></Title>
-    <PopIn at={t(9.1)} top={640}><Pill d={IC.shield}>Timbrado confiable</Pill></PopIn>
+    <Title at={t(6.1)} top={450} size={60}>Que tus clientes <span style={{ color: CYAN }}>siempre timbren</span></Title>
+    <PopIn at={t(9.1)} top={1070}><Pill d={IC.shield} size={40}>Timbrado confiable</Pill></PopIn>
   </>
 );
 
-// P3 — no invoice, no payment, no money
+// B2 — no invoice, no payment, no money
 const P3: React.FC = () => {
   const f = useCurrentFrame();
   const rows: [string, string, number][] = [
@@ -272,14 +249,14 @@ const P3: React.FC = () => {
   return (
     <>
       <Photo src="multipac3/foto-cobro.jpg" from={30.881} to={34.6} move="in" originY={55} />
-      <Title at={t(31.0)} top={450} size={56}>Sin factura <span style={{ color: CYAN }}>no hay cobro</span></Title>
+      <Title at={t(31.0)} top={450} size={60}>Sin factura <span style={{ color: CYAN }}>no hay cobro</span></Title>
       {rows.map(([label, d, at], i) => {
         const k = bounce(f, t(at));
         return f < t(at) ? null : (
-          <div key={label} style={{ position: "absolute", left: 200, right: 200, top: 640 + i * 140, display: "flex", alignItems: "center", gap: 20, background: "rgba(255,255,255,.96)", borderRadius: 28, padding: "18px 28px", border: `2px solid ${MIST}`, boxShadow: "0 20px 46px rgba(4,13,61,.45)", transform: `translateX(${(1 - k) * -80}px)`, opacity: Math.min(1, k * 1.4) }}>
-            <div style={{ width: 66, height: 66, borderRadius: 20, background: DEEP, display: "flex", alignItems: "center", justifyContent: "center" }}><Icon d={d} size={40} color={CYAN} sw={2.4} /></div>
-            <span style={{ flex: 1, fontFamily: TITLE, fontWeight: 800, fontSize: 40, color: WORD }}>{label}</span>
-            {i < 2 && <Chevrons size={30} color={BLUE} />}
+          <div key={label} style={{ position: "absolute", left: 190, right: 190, top: 640 + i * 140, display: "flex", alignItems: "center", gap: 20, background: "rgba(255,255,255,.96)", borderRadius: 28, padding: "18px 28px", border: `2px solid ${MIST}`, boxShadow: "0 20px 46px rgba(4,13,61,.45)", transform: `translateX(${(1 - k) * -80}px)`, opacity: Math.min(1, k * 1.4) }}>
+            <div style={{ width: 70, height: 70, borderRadius: 20, background: DEEP, display: "flex", alignItems: "center", justifyContent: "center" }}><Icon d={d} size={42} color={CYAN} sw={2.4} /></div>
+            <span style={{ flex: 1, fontFamily: TITLE, fontWeight: 800, fontSize: 44, color: WORD }}>{label}</span>
+            {i < 2 && <Chevrons size={32} color={BLUE} />}
           </div>
         );
       })}
@@ -287,199 +264,130 @@ const P3: React.FC = () => {
   );
 };
 
-/* ================= diagram inserts ================= */
-// G1 — "te invito a conocer multiPAC.ai"
-const G1: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <Title at={t(9.7)} top={470} size={46} color="rgba(255,255,255,.85)">Te invito a conocer…</Title>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 590, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(11.26))})` }}>
-        <Img src={staticFile("multipac2/logo-white.png")} style={{ width: 700 }} />
-      </div>
-      <Illus3D src="multipac2/mascota.png" at={t(10.4)} y={960} size={360} />
-    </>
-  );
-};
-
-// G2 — sandbox + one API to more than five PACs
-const G2: React.FC = () => (
-  <>
-    <StageLogo />
-    <Title at={t(14.7)} top={540} size={54}>Un solo <span style={{ color: CYAN }}>API</span> desde nuestro sandbox</Title>
-    <Illus3D src="multipac3/sandbox.png" at={t(14.8)} x={300} y={860} size={360} />
-    <div style={{ position: "absolute", left: 470, top: 830, opacity: soft(useCurrentFrame(), t(15.6), 8) }}><Chevrons size={44} /></div>
-    <Illus3D src="multipac2/gateway.png" at={t(15.92)} x={790} y={860} size={380} phase={1} />
-    <PopIn at={t(16.74)} top={1070}><Pill d={IC.network}>Más de 5 PACs</Pill></PopIn>
-  </>
+// WhatsApp glyph (speech bubble + handset) for the CTA.
+const WhatsApp: React.FC<{ size: number }> = ({ size }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" style={{ flexShrink: 0 }}>
+    <path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="#fff" />
+    <path d="M8.6 7.6c.2-.4.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.5 1.9 2.5 2.4.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.7 1.6-.5.4-1.3.7-2.1.5-1.8-.4-4.6-2.4-5.6-4.5-.6-1.2-.6-2.4-.1-3.1z" fill="#25D366" />
+  </svg>
 );
 
-// G3 — the SAT manifest, signed with each PAC
-const G3: React.FC = () => {
-  const f = useCurrentFrame();
-  return (
-    <>
-      <StageLogo />
-      <Title at={t(19.9)} top={540} size={54}>El manifiesto <span style={{ color: CYAN }}>con cada PAC</span></Title>
-      <Illus3D src="multipac2/manifiesto.png" at={t(20.18)} y={840} size={360} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1060, display: "flex", justifyContent: "center", gap: 16 }}>
-        {[0, 1, 2, 3, 4].map((i) => {
-          const at = t(21.0 + i * 0.2);
-          return (
-            <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, background: "#fff", borderRadius: 999, padding: "10px 18px", border: `2px solid ${MIST}`, transform: `scale(${bounce(f, at)})` }}>
-              <div style={{ width: 30, height: 30, borderRadius: 15, background: CYAN, display: "flex", alignItems: "center", justifyContent: "center" }}><Icon d={IC.check} size={20} color={DEEP} sw={3.2} /></div>
-              <span style={{ fontFamily: SANS, fontWeight: 700, fontSize: 30, color: WORD }}>PAC</span>
-            </div>
-          );
-        })}
-      </div>
-    </>
-  );
-};
-
-// G4 — stamping stops being a worry
-const G4: React.FC = () => (
-  <>
-    <StageLogo />
-    <Title at={t(26.7)} top={540} size={54}>El timbrado <span style={{ color: CYAN }}>deja de ser una preocupación</span></Title>
-    <Illus3D src="multipac3/relajado.png" at={t(26.9)} y={910} size={440} />
-  </>
-);
-
-// End card — join the Detecno ecosystem, connect to the sandbox
+// End card — big logo, the toolkit's line, write to us on WhatsApp
 const G9: React.FC = () => {
   const f = useCurrentFrame();
+  const pulse = 1 + 0.03 * Math.max(0, Math.sin(((f - t(37.6)) / 30) * Math.PI * 1.6));
   return (
     <>
-      <Title at={t(36.5)} top={450} size={46} color="rgba(255,255,255,.85)">Súbete al ecosistema Detecno</Title>
-      <Illus3D src="multipac2/festejo.png" at={t(36.7)} y={700} size={340} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 900, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(37.14))})` }}>
-        <Img src={staticFile("multipac2/logo-white.png")} style={{ width: 560 }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 440, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(36.6))})` }}>
+        <Img src={staticFile("multipac2/logo-white.png")} style={{ width: 880 }} />
       </div>
-      <Title at={t(37.8)} top={1000} size={50}>Una API, <span style={{ color: CYAN }}>múltiples rutas</span></Title>
-      <PopIn at={t(38.5)} top={1100}>
-        <div style={{ display: "flex", alignItems: "center", gap: 18, background: CYAN, borderRadius: 999, padding: "18px 40px", boxShadow: "0 18px 40px rgba(37,250,254,.35)" }}>
-          <span style={{ fontFamily: SANS, fontWeight: 700, fontSize: 42, color: DEEP }}>Conéctate al sandbox</span>
-          <Chevrons size={34} color={DEEP} />
+      <Title at={t(36.9)} top={660} size={56}>Una API, <span style={{ color: CYAN }}>múltiples rutas</span></Title>
+      <Illus3D src="multipac2/festejo.png" at={t(37.0)} y={900} size={280} />
+      <PopIn at={t(37.6)} top={1070}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#25D366", borderRadius: 999, padding: "20px 44px 20px 28px", boxShadow: "0 20px 44px rgba(37,211,102,.35)", transform: `scale(${f > t(38.2) ? pulse : 1})` }}>
+          <WhatsApp size={58} />
+          <span style={{ fontFamily: TITLE, fontWeight: 800, fontSize: 44, color: "#fff", letterSpacing: "-0.01em" }}>Escríbenos por WhatsApp</span>
         </div>
       </PopIn>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1210, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 32, color: "rgba(255,255,255,.8)", opacity: soft(f, t(38.9), 10) }}>multipac.ai</div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1210, textAlign: "center", fontFamily: SANS, fontWeight: 700, fontSize: 36, color: "rgba(255,255,255,.85)", opacity: soft(f, t(38.6), 10) }}>multipac.ai · Ecosistema Detecno</div>
     </>
   );
 };
 
-// photos carry their own background, diagrams sit on the navy stage
-const PHOTOS = new Set<React.FC>([P1, P2, P3]);
+// photos carry their own background, the end card sits on the navy stage
+const PHOTOS = new Set<React.FC>([P2, P3]);
 
+// Only three full-screen moments; everything else happens around Gabriel.
 const INSERTS: { from: number; to: number; C: React.FC }[] = [
-  { from: 1.193, to: 2.86, C: P1 },
-  { from: 2.86, to: 4.39, C: G0 },
   { from: 5.939, to: 9.594, C: P2 },
-  { from: 9.594, to: 12.282, C: G1 },
-  { from: 14.544, to: 17.188, C: G2 },
-  { from: 19.76, to: 22.322, C: G3 },
-  { from: 26.605, to: 28.462, C: G4 },
   { from: 30.881, to: 34.457, C: P3 },
   { from: 36.437, to: 42.0, C: G9 },
 ];
 
-const TR = 7; // frames of the blur-zoom transition
+const TR = 9; // frames of the cross-fade
 
-// Back-to-back inserts cross-fade instead of zooming out to the A-roll.
+// Soft cross-fade with a gentle settle (no blur, no wipe).
 const Insert: React.FC<{ from: number; to: number; C: React.FC }> = ({ from, to, C }) => {
   const f = useCurrentFrame();
   const a = t(from);
   const b = t(to);
-  const prevJoined = INSERTS.some((i) => Math.abs(i.to - from) < 0.01);
-  const nextJoined = INSERTS.some((i) => Math.abs(i.from - to) < 0.01);
-  if (f < a - (prevJoined ? 6 : 0) || f >= b + (nextJoined ? 0 : TR)) return null;
-  const bg = PHOTOS.has(C) ? null : <StageBg />;
-  const pin = prevJoined ? interpolate(f, [a - 6, a], [0, 1], clamp) : interpolate(f, [a, a + TR], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
-  const pout = nextJoined ? 0 : interpolate(f, [b, b + TR], [0, 1], { ...clamp, easing: Easing.in(Easing.cubic) });
-  const scale = pout > 0 ? 1 + 0.12 * pout : prevJoined ? 1.04 - 0.04 * pin : 0.9 + 0.1 * pin;
-  const blur = pout > 0 ? 14 * pout : prevJoined ? 6 * (1 - pin) : 14 * (1 - pin);
-  const opacity = pout > 0 ? 1 - pout : pin;
+  if (f < a - TR / 2 || f >= b + TR / 2) return null;
+  const pin = interpolate(f, [a - TR / 2, a + TR / 2], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+  const pout = interpolate(f, [b - TR / 2, b + TR / 2], [0, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
   return (
-    <AbsoluteFill style={{ opacity, transform: `scale(${scale})`, filter: blur > 0.3 ? `blur(${blur}px)` : undefined }}>
-      {bg}
+    <AbsoluteFill style={{ opacity: pin * (1 - pout), transform: `scale(${1.03 - 0.03 * pin})` }}>
+      {PHOTOS.has(C) ? null : <StageBg />}
       <C />
     </AbsoluteFill>
   );
 };
 
-// Scene change: a cyan chevron sweeps across as each insert comes in (toolkit arrows).
-const ChevronWipes: React.FC = () => {
+// A 3D icon beside Gabriel's head while he talks: springs in, fades out.
+const Side3D: React.FC<{ src: string; from: number; to: number; x?: number; y?: number; size?: number }> = ({ src, from, to, x = 860, y = 700, size = 340 }) => {
   const f = useCurrentFrame();
+  if (f < t(from) || f >= t(to)) return null;
+  const k = bounce(f, t(from));
+  const o = interpolate(f, [t(to) - 6, t(to)], [1, 0], clamp);
+  const bob = Math.sin((f - t(from)) / 16) * 8;
   return (
-    <>
-      {INSERTS.map(({ from }) => {
-        const a = t(from);
-        if (f < a - 4 || f > a + 10) return null;
-        const p = interpolate(f, [a - 4, a + 10], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
-        return (
-          <div key={from} style={{ position: "absolute", top: 0, bottom: 0, left: -700 + p * 2500, width: 600, display: "flex", alignItems: "center", opacity: Math.sin(p * Math.PI) }}>
-            <svg width={600} height={1920} viewBox="0 0 600 1920">
-              <path d="M0 0 L300 0 L600 960 L300 1920 L0 1920 L300 960 Z" fill={CYAN} opacity={0.22} />
-              <path d="M160 0 L300 0 L600 960 L300 1920 L160 1920 L460 960 Z" fill={TURQ} opacity={0.55} />
-            </svg>
-          </div>
-        );
-      })}
-    </>
+    <div style={{ position: "absolute", left: x - size / 2, top: y - size / 2 + bob, width: size, height: size, opacity: o, transform: `scale(${0.6 + 0.4 * k})` }}>
+      <div style={{ position: "absolute", inset: 22, borderRadius: "50%", background: `radial-gradient(circle at 50% 40%, #fff 0%, ${ICE} 100%)`, boxShadow: "0 22px 50px rgba(4,13,61,.3)", border: `4px solid ${CYAN}` }} />
+      <Img src={staticFile(src)} style={{ position: "absolute", inset: 30, width: size - 60, height: size - 60 }} />
+    </div>
   );
 };
 
-// Punch-zoom + blur on the A-roll while an insert comes in or goes out.
-const ARollWithWhips: React.FC = () => {
+// Tag that floats beside Gabriel (left side, above the shoulder).
+const SideTag: React.FC<{ at: number; to: number; y: number; children: React.ReactNode; x?: number }> = ({ at, to, y, children, x = 60 }) => {
   const f = useCurrentFrame();
-  let k = 0;
-  for (const { from, to } of INSERTS) {
-    const a = t(from);
-    const b = t(to);
-    k = Math.max(k, interpolate(f, [a - 2, a + TR], [0, 1], clamp) * interpolate(f, [a + TR, a + TR + 1], [1, 0], clamp));
-    k = Math.max(k, interpolate(f, [b, b + TR], [1, 0], clamp) * (f >= b ? 1 : 0));
-  }
-  return (
-    <AbsoluteFill style={{ transform: `scale(${1 + 0.1 * k})`, filter: k > 0.05 ? `blur(${10 * k}px)` : undefined }}>
-      <ARoll />
-    </AbsoluteFill>
-  );
+  if (f < t(at) || f >= t(to)) return null;
+  const k = bounce(f, t(at));
+  const o = interpolate(f, [t(to) - 6, t(to)], [1, 0], clamp);
+  return <div style={{ position: "absolute", left: x, top: y, opacity: o * Math.min(1, k * 1.5), transform: `translateX(${(1 - k) * -60}px)` }}>{children}</div>;
 };
 
-/* ================= overlays on the A-roll ================= */
+/* ================= graphics around Gabriel ================= */
 const Overlays: React.FC = () => {
   const f = useCurrentFrame();
   const show = (a: number, b: number) => f >= t(a) && f < t(b);
-  const out = (b: number) => interpolate(f, [t(b) - 4, t(b)], [1, 0], clamp);
+  const out = (b: number) => interpolate(f, [t(b) - 6, t(b)], [1, 0], clamp);
   return (
     <>
-      {show(0, 1.27) && (
-        <div style={{ opacity: out(1.27) }}>
-          <Chip at={t(0.5)} d={IC.help} text="¿Tienes un ERP?" accent={CYAN} y={470} dark />
-        </div>
-      )}
-      {show(4.35, 6.0) && (
-        <div style={{ opacity: out(6.0) }}>
-          <Chip at={t(4.98)} d={IC.shield} text="Garantiza el timbrado" accent={CYAN} y={470} />
-        </div>
-      )}
-      {show(12.25, 14.62) && (
-        <div style={{ opacity: out(14.62) }}>
-          <Chip at={t(14.0)} d={IC.plug} text="Sandbox" accent={CYAN} y={470} dark />
-        </div>
-      )}
-      {show(17.15, 19.83) && (
-        <div style={{ opacity: out(19.83) }}>
-          <Chip at={t(18.0)} d={IC.doc} text="Tus clientes firman" accent={WORD} y={470} />
-          <Chip at={t(19.56)} d={IC.scale} text="Como lo exige el SAT" accent={CYAN} y={580} />
-        </div>
-      )}
-      {show(22.3, 26.68) && (
+      {/* ¿tienes un ERP, un sistema de nómina o eres fabricante de software? */}
+      {show(0, 2.9) && <div style={{ opacity: out(2.9) }}><Chip at={t(0.5)} d={IC.help} text="¿Tienes un ERP?" accent={CYAN} y={440} dark /></div>}
+      <SideTag at={0.66} to={4.45} y={600}><Pill bg="#fff" color={WORD} size={36}>ERP</Pill></SideTag>
+      <SideTag at={2.0} to={4.45} y={690}><Pill bg="#fff" color={WORD} size={36}>Nómina</Pill></SideTag>
+      <SideTag at={3.96} to={4.45} y={780}><Pill size={36}>Software</Pill></SideTag>
+      {show(2.9, 4.45) && <div style={{ opacity: out(4.45) }}><Chip at={t(2.9)} d={IC.doc} text="¿O fabricas software?" accent={CYAN} y={440} dark /></div>}
+      <Side3D src="multipac3/sistemas.png" from={1.2} to={4.45} />
+
+      {/* y quieres garantizar… */}
+      {show(4.45, 6.0) && <div style={{ opacity: out(6.0) }}><Chip at={t(4.98)} d={IC.shield} text="Garantiza el timbrado" accent={CYAN} y={440} /></div>}
+
+      {/* te invito a conocer multiPAC.ai */}
+      {show(9.55, 12.35) && <div style={{ opacity: out(12.35) }}><Chip at={t(9.86)} d={IC.arrow} text="Te invito a conocer…" accent={CYAN} y={440} dark /></div>}
+      <Side3D src="multipac2/mascota.png" from={10.4} to={12.35} />
+
+      {/* a través de nuestro sandbox, un API, más de 5 PACs */}
+      {show(12.35, 15.9) && <div style={{ opacity: out(15.9) }}><Chip at={t(14.0)} d={IC.plug} text="Nuestro sandbox" accent={CYAN} y={440} dark /></div>}
+      <Side3D src="multipac3/sandbox.png" from={13.76} to={15.9} />
+      {show(15.9, 17.25) && <div style={{ opacity: out(17.25) }}><Chip at={t(15.92)} d={IC.network} text="Un solo API" accent={CYAN} y={440} /></div>}
+      <Side3D src="multipac2/gateway.png" from={15.92} to={17.25} />
+      <SideTag at={16.74} to={17.25} y={620}><Pill d={IC.network} size={38}>Más de 5 PACs</Pill></SideTag>
+
+      {/* tus clientes firmarán el manifiesto con cada PAC, como lo exige el SAT */}
+      {show(17.25, 20.1) && <div style={{ opacity: out(20.1) }}><Chip at={t(18.0)} d={IC.doc} text="Tus clientes firman" y={440} /></div>}
+      <SideTag at={19.06} to={22.4} y={620}><Pill size={34} d={IC.scale}>Como lo exige el SAT</Pill></SideTag>
+      {show(20.1, 22.4) && <div style={{ opacity: out(22.4) }}><Chip at={t(20.18)} d={IC.doc} text="Manifiesto con cada PAC" accent={CYAN} y={440} dark /></div>}
+      <Side3D src="multipac2/manifiesto.png" from={20.18} to={22.4} />
+
+      {/* por un lado cumples, por otro el timbrado no es una preocupación */}
+      {show(22.4, 26.68) && (
         <div style={{ opacity: out(26.68) }}>
-          <Card at={t(22.5)} top={440} width={820}>
+          <Card at={t(22.5)} top={430} width={820}>
             {([["Por un lado", "Cumples las reglas del SAT", 23.82], ["Por otro", "Timbras sin preocuparte", 26.0]] as [string, string, number][]).map(([k, l, at], i) => (
-              <div key={l} style={{ display: "flex", alignItems: "center", gap: 18, marginTop: i ? 18 : 0, opacity: f >= t(at) ? 1 : 0.3 }}>
-                <div style={{ width: 52, height: 52, borderRadius: 26, background: f >= t(at) ? CYAN : ICE, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${f >= t(at) ? bounce(f, t(at)) : 1})` }}>
+              <div key={l} style={{ display: "flex", alignItems: "center", gap: 18, marginTop: i ? 16 : 0, opacity: f >= t(at) ? 1 : 0.3 }}>
+                <div style={{ width: 50, height: 50, borderRadius: 25, background: f >= t(at) ? CYAN : ICE, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${f >= t(at) ? bounce(f, t(at)) : 1})` }}>
                   {f >= t(at) && <Icon d={IC.check} size={30} color={DEEP} sw={3} />}
                 </div>
                 <div style={{ display: "flex", flexDirection: "column" }}>
@@ -491,31 +399,33 @@ const Overlays: React.FC = () => {
           </Card>
         </div>
       )}
-      {show(28.4, 30.95) && (
-        <div style={{ opacity: out(30.95) }}>
-          <Chip at={t(28.62)} d={IC.doc} text="Timbrar facturas" accent={WORD} y={470} />
-          <Chip at={t(30.2)} d={IC.alert} text="No debería ser negociable" accent={CYAN} y={580} dark />
-        </div>
-      )}
-      {show(34.4, 36.5) && (
-        <div style={{ opacity: out(36.5) }}>
-          <Chip at={t(35.28)} d={IC.network} text="Ecosistema Detecno" accent={CYAN} y={470} dark />
-        </div>
-      )}
+
+      {/* …no sea una preocupación */}
+      {show(26.68, 28.55) && <div style={{ opacity: out(28.55) }}><Chip at={t(26.94)} d={IC.check} text="Cero preocupaciones" accent={CYAN} y={440} /></div>}
+      <Side3D src="multipac3/relajado.png" from={26.94} to={28.55} />
+
+      {/* timbrar facturas no debiera ser negociable */}
+      {show(28.55, 30.2) && <div style={{ opacity: out(30.2) }}><Chip at={t(28.62)} d={IC.doc} text="Timbrar facturas…" y={440} /></div>}
+      {show(30.2, 30.95) && <div style={{ opacity: out(30.95) }}><Chip at={t(30.2)} d={IC.alert} text="No debería ser negociable" accent={CYAN} y={440} dark /></div>}
+
+      {/* súbete al ecosistema Detecno */}
+      {show(34.5, 36.5) && <div style={{ opacity: out(36.5) }}><Chip at={t(35.28)} d={IC.network} text="Ecosistema Detecno" accent={CYAN} y={440} dark /></div>}
+      <Side3D src="multipac2/festejo.png" from={35.28} to={36.5} />
     </>
   );
 };
 
-/* ================= brand bug on the A-roll ================= */
-// y 300–370: below the Reels top UI (14 %) and inside the 4:5 crop.
+/* ================= brand bug (always on, bigger; pops when he names the brand) ================= */
+// y 290–400: below the Reels top UI and inside the 4:5 crop.
 const LogoBug: React.FC = () => {
   const f = useCurrentFrame();
-  const inInsert = INSERTS.some(({ from, to }) => f >= t(from) - 2 && f < t(to) + TR);
-  const o = interpolate(f, [6, 18], [0, 1], clamp) * (inInsert ? 0 : 1);
+  const end = INSERTS[INSERTS.length - 1].from;
+  const o = interpolate(f, [4, 14], [0, 1], clamp) * interpolate(f, [t(end) - 5, t(end) + 4], [1, 0], clamp);
+  const pop = [11.26, 37.14].reduce((m, at) => Math.max(m, f >= t(at) ? Math.max(0, 1 - (f - t(at)) / 24) : 0), 0);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: 300, display: "flex", justifyContent: "center", opacity: o }}>
-      <div style={{ background: "rgba(255,255,255,.95)", borderRadius: 999, padding: "12px 30px", boxShadow: "0 10px 26px rgba(4,13,61,.2)", border: `2px solid ${MIST}` }}>
-        <Img src={staticFile("multipac2/logo-blue.png")} style={{ height: 46, display: "block" }} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 290, display: "flex", justifyContent: "center", opacity: o, transform: `scale(${1 + 0.18 * Math.sin(pop * Math.PI)})`, transformOrigin: "50% 0" }}>
+      <div style={{ background: "rgba(255,255,255,.97)", borderRadius: 999, padding: "14px 38px", boxShadow: "0 12px 30px rgba(4,13,61,.28)", border: `3px solid ${CYAN}` }}>
+        <Img src={staticFile("multipac2/logo-blue.png")} style={{ height: 80, display: "block" }} />
       </div>
     </div>
   );
@@ -594,15 +504,15 @@ const Subtitles: React.FC = () => {
 };
 
 /* ================= sound ================= */
-const WHOOSHES = INSERTS.filter((i) => !INSERTS.some((j) => Math.abs(j.to - i.from) < 0.01)).map((i) => i.from);
-const POPS = [0.5, 1.4, 2.0, 4.98, 9.1, 11.26, 14.0, 16.74, 18.0, 19.56, 21.0, 23.82, 26.0, 28.62, 30.2, 31.46, 32.34, 34.1, 35.28, 37.14, 38.4];
+const WHOOSHES = INSERTS.map((i) => i.from);
+const POPS = [0.5, 0.66, 2.0, 2.9, 3.96, 4.98, 9.1, 9.86, 10.4, 11.26, 14.0, 15.92, 16.74, 18.0, 19.06, 20.18, 22.5, 23.82, 26.0, 26.94, 28.62, 30.2, 31.46, 32.34, 34.1, 35.28, 36.6, 37.6];
 
 const Sound: React.FC = () => (
   <>
     <Audio src={staticFile("music/multipac3.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, MULTIPAC3_DURATION - 30, MULTIPAC3_DURATION], [0, 0.2, 0.2, 0.38, 0.38, 0], clamp)} />
     {WHOOSHES.map((s) => (
       <Sequence key={`w${s}`} from={Math.max(0, t(s) - 4)} durationInFrames={30}>
-        <Audio src={staticFile("sfx/whoosh.wav")} volume={0.22} />
+        <Audio src={staticFile("sfx/whoosh.wav")} volume={0.16} />
       </Sequence>
     ))}
     {POPS.map((s) => (
@@ -631,13 +541,12 @@ export const Multipac3Video: React.FC<{ showSafeZone?: boolean }> = ({ showSafeZ
   }, [handle]);
   return (
     <AbsoluteFill style={{ background: DEEP }}>
-      <ARollWithWhips />
+      <ARoll />
       <Overlays />
-      <LogoBug />
       {INSERTS.map((i) => (
         <Insert key={i.from} {...i} />
       ))}
-      <ChevronWipes />
+      <LogoBug />
       <Subtitles />
       <Sound />
       {showSafeZone && <SafeZone />}
