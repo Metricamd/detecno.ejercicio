@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Reel FSM</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0D}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0B0B0D;font-family:Manrope,sans-serif;color:#fff}
+#v *{position:absolute}
+.sc{inset:0;opacity:0}
+.grid{inset:-90px;background-image:linear-gradient(rgba(255,120,40,.14) 2px,transparent 2px),linear-gradient(90deg,rgba(255,120,40,.14) 2px,transparent 2px);background-size:90px 90px;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 25%,transparent 75%)}
+.t{font-weight:800;letter-spacing:-.045em;line-height:.98;left:70px;right:70px}
+.or{color:#FF5000;position:static!important}
+.bg{left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.shade{inset:0;background:linear-gradient(180deg,rgba(8,8,10,.55) 0%,rgba(8,8,10,0) 22%,rgba(8,8,10,0) 45%,rgba(8,8,10,.85) 62%,rgba(8,8,10,.95) 100%)}
+.holo{display:flex;align-items:center;gap:18px;padding:24px 34px;border-radius:28px;font-weight:800;font-size:44px;color:#fff;white-space:nowrap;
+ background:linear-gradient(135deg,rgba(255,120,40,.35),rgba(255,80,0,.1)),repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 2px,transparent 2px 6px);
+ border:2px solid rgba(255,170,110,.95);box-shadow:0 0 50px rgba(255,90,0,.65),inset 0 0 36px rgba(255,130,50,.3)}
+.holo *{position:static!important}
+.ck{width:52px;height:52px;border-radius:50%;background:#FF5000;display:flex;align-items:center;justify-content:center;flex:none}
+.hphone{filter:drop-shadow(0 0 60px rgba(255,90,0,.85))}
+.scr{left:0;top:0;width:100%;height:100%;border-radius:60px;border:4px solid rgba(255,180,120,.95);overflow:hidden;background:#000}
+.scr img{left:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.scan{inset:0;background:linear-gradient(160deg,rgba(255,120,40,.25),transparent 40%,rgba(255,80,0,.2)),repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 2px,transparent 2px 7px)}
+.beam{background:radial-gradient(ellipse at center bottom,rgba(255,110,30,.7),rgba(255,80,0,0) 70%);clip-path:polygon(38% 100%,62% 100%,100% 0,0 0);transform-origin:50% 100%}
+.ring{border-radius:50%;border:4px solid rgba(255,120,40,.9);box-shadow:0 0 40px rgba(255,90,0,.8)}
+.kick{left:70px;top:250px;font-size:34px;font-weight:800;letter-spacing:.14em;color:#FFB81C;text-transform:uppercase}
+#flash{inset:0;background:#FF7A30;opacity:0;mix-blend-mode:screen}
+.bar{left:70px;width:0;height:8px;background:#FF5000;border-radius:4px;box-shadow:0 0 20px #FF5000}
+</style></head><body>
+<div id="v">
+<div class="grid" id="grid"></div>
+
+<!-- S1 hook -->
+<div class="sc" id="s1">
+ <div class="t" id="s1a" style="top:640px;font-size:122px">Tu equipo está en campo.</div>
+ <div class="t" id="s1b" style="top:1000px;font-size:122px;color:#FF5000">¿Sabes qué está pasando?</div>
+</div>
+
+<!-- S2 reveal -->
+<div class="sc" id="s2">
+ <div class="t" id="s2a" style="top:250px;font-size:200px;text-align:center">FSM</div>
+ <div class="t" id="s2b" style="top:470px;font-size:58px;text-align:center;letter-spacing:-.02em">Field Services Mobile</div>
+ <div class="beam" id="s2beam" style="left:240px;top:1330px;width:600px;height:330px"></div>
+ <div class="ring" id="s2ring" style="left:340px;top:1600px;width:400px;height:90px"></div>
+ <div class="hphone" id="s2ph" style="left:345px;top:600px;width:390px;height:870px"><div class="scr"><img src="../fsm-brochure/img/scr-home-dark.png" style="top:0"><div class="scan"></div></div></div>
+ <div class="t" id="s2c" style="top:1720px;font-size:44px;text-align:center;font-weight:700;letter-spacing:0;color:#F4E9E0">La nueva app de <b style="position:static;color:#FF5000">Cimatic</b></div>
+</div>
+
+<!-- feature scenes -->
+<div class="sc feat" id="f1"><img class="bg" src="../fsm-social-v2/img/foto-canasta.jpg"><div class="shade"></div>
+ <div class="kick">01 · Órdenes</div>
+ <div class="t ft" style="top:1060px;font-size:96px">Órdenes de servicio <span class="or">en tu mano.</span></div>
+ <div class="holo hc" style="left:70px;top:1400px"><span class="ck"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Cerradas desde el sitio</div></div>
+<div class="sc feat" id="f2"><img class="bg" src="../fsm-social-v2/img/foto-gabinete.jpg"><div class="shade"></div>
+ <div class="kick">02 · Evidencia</div>
+ <div class="t ft" style="top:1060px;font-size:96px">Fotos con fecha, hora <span class="or">y GPS.</span></div>
+ <div class="holo hc" style="left:70px;top:1400px"><span class="ck"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Ligadas a cada orden</div></div>
+<div class="sc feat" id="f3"><img class="bg" src="../fsm-social-v2/img/foto-tormenta.jpg"><div class="shade"></div>
+ <div class="kick">03 · Sin señal</div>
+ <div class="t ft" style="top:1060px;font-size:96px">Sin señal, <span class="or">sigues trabajando.</span></div>
+ <div class="holo hc" style="left:70px;top:1400px"><span class="ck"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Se sincroniza al volver</div></div>
+<div class="sc feat" id="f4"><img class="bg" src="../fsm-social-v2/img/foto-vendedor.jpg"><div class="shade"></div>
+ <div class="kick">04 · Jornada</div>
+ <div class="t ft" style="top:1060px;font-size:96px">Entrada y salida <span class="or">con hora y GPS.</span></div>
+ <div class="holo hc" style="left:70px;top:1400px"><span class="ck"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Ubicación cada 5 min</div></div>
+<div class="sc feat" id="f5"><img class="bg" src="../fsm-social-v2/img/foto-supervisora-holo.jpg"><div class="shade"></div>
+ <div class="kick">05 · Control</div>
+ <div class="t ft" style="top:1060px;font-size:96px">Tu operación, <span class="or">en tiempo real.</span></div>
+ <div class="holo hc" style="left:70px;top:1400px"><span class="ck"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Directo a Infor SyteLine</div></div>
+
+<!-- app tour -->
+<div class="sc" id="s4">
+ <div class="t" id="s4a" style="top:250px;font-size:112px">Así se ve <span class="or">por dentro.</span></div>
+ <div class="beam" style="left:240px;top:1340px;width:600px;height:300px"></div>
+ <div class="hphone" id="s4ph" style="left:340px;top:520px;width:400px;height:892px"><div class="scr" id="s4scr">
+  <img class="tour" src="../fsm-brochure/img/scr-home-dark.png" style="top:0">
+  <img class="tour" src="../fsm-brochure/img/scr-citas.png" style="top:0">
+  <img class="tour" src="../fsm-brochure/img/scr-sro-operaciones.png" style="top:0">
+  <img class="tour" src="../fsm-brochure/img/scr-materiales.png" style="top:0">
+  <img class="tour" src="../fsm-brochure/img/scr-incidencias.png" style="top:0">
+  <div class="scan"></div></div></div>
+ <div class="holo tl" style="left:0;top:1470px">Inicio</div>
+ <div class="holo tl" style="left:0;top:1470px">Citas</div>
+ <div class="holo tl" style="left:0;top:1470px">Órdenes de servicio</div>
+ <div class="holo tl" style="left:0;top:1470px">Materiales</div>
+ <div class="holo tl" style="left:0;top:1470px">Incidencias</div>
+</div>
+
+<!-- benefits -->
+<div class="sc" id="s5">
+ <div class="kick" style="top:300px">¿En qué te apoya?</div>
+ <div class="t bl" style="top:460px;font-size:118px">Sin papel.</div>
+ <div class="t bl" style="top:640px;font-size:118px">Sin doble captura.</div>
+ <div class="t bl" style="top:930px;font-size:118px;color:#FF5000">Sin perder nada.</div>
+ <div class="bar" id="s5bar" style="top:1220px"></div>
+ <div class="t" id="s5c" style="top:1280px;font-size:56px;font-weight:700;letter-spacing:-.01em;color:#F4E9E0">Todo llega a Infor SyteLine, sin recapturar.</div>
+</div>
+
+<!-- CTA -->
+<div class="sc" id="s6">
+ <div class="ring" id="s6ring" style="left:190px;top:560px;width:700px;height:700px"></div>
+ <img id="s6logo" src="../fsm-brochure/img/logo-cimatic-blanco.png" style="left:175px;top:730px;width:730px;height:189px">
+ <div class="t" id="s6a" style="top:1000px;font-size:60px;text-align:center;letter-spacing:-.02em">FSM · Field Services Mobile</div>
+ <div id="s6btn" style="left:240px;top:1170px;width:600px;height:130px;border-radius:70px;background:#FF5000;color:#111;font-weight:800;font-size:56px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 60px rgba(255,90,0,.8)"><span style="position:static">Pide tu demo</span></div>
+ <div class="t" id="s6b" style="top:1350px;font-size:46px;text-align:center;font-weight:700;letter-spacing:0;color:#F4E9E0">cimatic.com.mx</div>
+</div>
+
+<div id="flash"></div>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const C=x=>Math.max(0,Math.min(1,x)),E=x=>1-Math.pow(1-C(x),3),EB=x=>{x=C(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const P=(t,a,b)=>E((t-a)/(b-a));
+const S=[['s1',0,2.8],['s2',2.8,6.0],['f1',6.0,8.0],['f2',8.0,10.0],['f3',10.0,12.0],['f4',12.0,14.0],['f5',14.0,16.0],['s4',16.0,20.2],['s5',20.2,23.6],['s6',23.6,27.0]];
+const DUR=27.0;
+function st(el,o,tr,f){el.style.opacity=o;if(tr!==undefined)el.style.transform=tr;if(f!==undefined)el.style.filter=f}
+function render(t){
+ $('#grid').style.transform=`translateY(${(t*30)%90}px)`;
+ let flash=0;
+ for(const [id,a,b] of S){const el=$('#'+id);const lt=t-a;
+  let o=(t>=a&&t<b)?1:0; if(id==='s6'&&t>=b)o=1;
+  el.style.opacity=o; if(!o)continue;
+  if(a>0) flash=Math.max(flash,0.55*(1-C(lt/0.22)));
+  sceneFns[id.startsWith('f')?'f':id](el,lt,b-a);
+ }
+ $('#flash').style.opacity=flash;
+}
+const sceneFns={
+ s1(el,lt){const A=$('#s1a'),B=$('#s1b');
+  const p=P(lt,0.15,0.7);st(A,p,`scale(${1.25-0.25*p})`,`blur(${(1-p)*18}px)`);
+  const q=P(lt,1.2,1.7);st(B,q,`scale(${1.25-0.25*q})`,`blur(${(1-q)*18}px)`);},
+ s2(el,lt){
+  st($('#s2beam'),P(lt,0,0.5),`scaleY(${P(lt,0,0.5)})`);
+  const r=(lt*1.2)%1; st($('#s2ring'),0.9*(1-r),`scale(${0.6+0.8*r})`);
+  const p=P(lt,0.25,1.1); st($('#s2ph'),p,`perspective(1400px) translateY(${(1-p)*260}px) rotateX(${22-14*p}deg) rotateY(${Math.sin(lt*1.6)*8}deg)`);
+  const a=P(lt,0.7,1.2); st($('#s2a'),a,`scale(${1.6-0.6*EB((lt-0.7)/0.5)})`,`blur(${(1-a)*20}px)`);
+  st($('#s2b'),P(lt,1.0,1.4),`translateY(${(1-P(lt,1.0,1.4))*40}px)`);
+  st($('#s2c'),P(lt,1.4,1.8),`translateY(${(1-P(lt,1.4,1.8))*40}px)`);},
+ f(el,lt,d){
+  const bg=el.querySelector('.bg'); bg.style.transform=`scale(${1.16-0.1*(lt/d)}) translateX(${(lt/d-0.5)*-30}px)`;
+  const k=el.querySelector('.kick'); st(k,P(lt,0.05,0.35),`translateX(${(1-P(lt,0.05,0.35))*-60}px)`);
+  const ft=el.querySelector('.ft'); const p=P(lt,0.1,0.5); st(ft,p,`translateX(${(1-p)*-120}px)`,`blur(${(1-p)*14}px)`);
+  const hc=el.querySelector('.hc'); const q=C((lt-0.55)/0.35); st(hc,C(q*1.5),`scale(${0.6+0.4*EB(q)})`);
+  hc.style.transformOrigin='0 50%';},
+ s4(el,lt){
+  st($('#s4a'),P(lt,0,0.4),`translateY(${(1-P(lt,0,0.4))*-40}px)`);
+  st($('#s4ph'),P(lt,0,0.5),`perspective(1400px) rotateY(${Math.sin(lt*1.4)*10}deg) translateY(${(1-P(lt,0,0.5))*200}px)`);
+  const imgs=$$('#s4 .tour'),labs=$$('#s4 .tl'),step=0.75,t0=0.45;
+  imgs.forEach((im,i)=>{const s=t0+i*step; const pin=i===0?1:P(lt,s,s+0.28); const vis=lt>=s-0.001||i===0;
+   im.style.opacity=vis?1:0; im.style.transform=`translateY(${(1-pin)*100}%)`; im.style.zIndex=i;});
+  labs.forEach((l,i)=>{const s=t0+i*step; const p=C((lt-s)/0.3); const on=lt>=s; const fade=i<labs.length-1?1-P(lt,s+step-0.05,s+step+0.1):1; l.style.left=((1080-l.offsetWidth)/2)+'px';
+   st(l,on?C(p*1.5)*fade:0,`scale(${0.6+0.4*EB(p)})`);});},
+ s5(el,lt){$$('#s5 .bl').forEach((b,i)=>{const p=P(lt,0.25+i*0.55,0.6+i*0.55);st(b,p,`translateX(${(1-p)*-140}px)`,`blur(${(1-p)*12}px)`)});
+  st($('#s5 .kick'),P(lt,0,0.3));
+  $('#s5bar').style.width=(940*P(lt,1.9,2.4))+'px'; $('#s5bar').style.opacity=1;
+  st($('#s5c'),P(lt,2.2,2.6),`translateY(${(1-P(lt,2.2,2.6))*30}px)`);},
+ s6(el,lt){const p=P(lt,0,0.6); st($('#s6logo'),p,`scale(${1.4-0.4*EB(lt/0.6)})`,`blur(${(1-p)*16}px)`);
+  const r=(lt*0.8)%1; st($('#s6ring'),0.8*(1-r)*P(lt,0,0.3),`scale(${0.5+0.6*r})`);
+  st($('#s6a'),P(lt,0.5,0.9),`translateY(${(1-P(lt,0.5,0.9))*30}px)`);
+  const b=C((lt-0.9)/0.4); st($('#s6btn'),C(b*1.5),`scale(${(0.6+0.4*EB(b))*(1+0.04*Math.sin(Math.max(0,lt-1.4)*6))})`);
+  st($('#s6b'),P(lt,1.2,1.6));}
+};
+window.render=render;window.DUR=DUR;render(0);
+</script>
+</body></html>
