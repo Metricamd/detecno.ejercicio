@@ -119,3 +119,7 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
   - **Logo grande y siempre visible** arriba (píldora blanca con borde de marca, logo de ~84 px de alto) y grande en el cierre.
   - CTA de cierre: **"Escríbenos por WhatsApp"** en botón verde WhatsApp con su ícono.
   - Calidad: el clip se vuelve a cortar desde el original escalado a 1080×1920 (lanczos + enfoque ligero, CRF 12), la cámara no pasa de ~1.32× y se renderiza con `--crf 12 --x264-preset slow --audio-bitrate 320k`.
+- **Música distinta por producto** (2026-12-15, a partir de Fispal #4 v2). Cada marca usa su propio fondo para que no suenen igual:
+  - **Fispal:** marimba-pop, 116 BPM, sol mayor (`scripts/make_music_marimba.py`), volumen 0,16 bajo la voz.
+  - **multiPAC.ai:** house de 124 BPM (`scripts/make_music_upbeat.py`), el de siempre.
+  - **SíConf.io:** pendiente de cambiar; hoy usa el mismo de multiPAC.
