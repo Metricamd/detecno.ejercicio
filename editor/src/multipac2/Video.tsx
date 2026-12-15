@@ -8,11 +8,14 @@
 // white cards with soft borders, chevron arrows for direction, the original
 // logo, and 3D assets + photos generated in Magnific from the toolkit prompts
 // (public/multipac2/*.png, foto-*.jpg).
+// v2: bigger always-on logo that pops when he names the brand, WhatsApp CTA, and
+// the pixelation fix (clip re-cut from the source and upscaled to 1080×1920 with
+// lanczos, camera zoom compressed to ≤ 1.32×, high-quality render).
 import React, { useEffect, useState } from "react";
 import { AbsoluteFill, Audio, continueRender, delayRender, Easing, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame } from "remotion";
 import { loadFont } from "@remotion/fonts";
 
-export const MULTIPAC2_DURATION = 1640; // 54.7 s at 30 fps (51.1 s of voice + end card)
+export const MULTIPAC2_DURATION = 1700; // 56.7 s at 30 fps (51.1 s of voice + end card)
 const VOICE_END = 51.11;
 
 // Brand Toolkit palette
@@ -42,22 +45,22 @@ const soft = (f: number, at: number, dur = 12) => interpolate(f, [at, at + dur],
 const FACE = { x: 525, y: 880 };
 type Shot = { at: number; s0: number; s1: number; y?: number; ease?: "in" | "out" | "inout" };
 const SHOTS: Shot[] = [
-  { at: 0, s0: 1.6, s1: 1.76, y: 840 }, // close-up push on the hook
-  { at: 2.674, s0: 1.3, s1: 1.3 }, // (under P1)
-  { at: 5.231, s0: 1.24, s1: 1.36, y: 900 }, // medium: "ante ello creamos"
-  { at: 7.221, s0: 1.2, s1: 1.2 }, // (under G1)
-  { at: 10.99, s0: 1.5, s1: 1.62, y: 860 }, // close: "con él puedes garantizar"
-  { at: 12.874, s0: 1.2, s1: 1.2 }, // (under G2)
-  { at: 17.43, s0: 1.78, s1: 1.9, y: 830 }, // punch-in: "¿qué quiere decir esto?"
-  { at: 18.734, s0: 1.02, s1: 1.1 }, // wide with the rule card
-  { at: 20.823, s0: 1.28, s1: 1.36, y: 960 }, // medium
-  { at: 22.57, s0: 1.14, s1: 1.04, ease: "out" }, // dolly out
-  { at: 24.388, s0: 1.32, s1: 1.42, y: 960 }, // medium push
-  { at: 25.61, s0: 1.2, s1: 1.2 }, // (under G3 / P3)
-  { at: 33.179, s0: 1.6, s1: 1.05, y: 880, ease: "inout" }, // dolly out: "un solo punto de conexión"
-  { at: 35.075, s0: 1.2, s1: 1.2 }, // (under P2 / P4)
-  { at: 44.411, s0: 1.4, s1: 1.72, y: 840, ease: "in" }, // push in on the close
-  { at: 46.61, s0: 1.2, s1: 1.2 }, // (under the end card)
+  { at: 0, s0: 1.216, s1: 1.274, y: 840 }, // close-up push on the hook
+  { at: 2.674, s0: 1.108, s1: 1.108 }, // (under P1)
+  { at: 5.231, s0: 1.086, s1: 1.13, y: 900 }, // medium: "ante ello creamos"
+  { at: 7.221, s0: 1.072, s1: 1.072 }, // (under G1)
+  { at: 10.99, s0: 1.18, s1: 1.223, y: 860 }, // close: "con él puedes garantizar"
+  { at: 12.874, s0: 1.072, s1: 1.072 }, // (under G2)
+  { at: 17.43, s0: 1.281, s1: 1.324, y: 830 }, // punch-in: "¿qué quiere decir esto?"
+  { at: 18.734, s0: 1.007, s1: 1.036 }, // wide with the rule card
+  { at: 20.823, s0: 1.101, s1: 1.13, y: 960 }, // medium
+  { at: 22.57, s0: 1.05, s1: 1.014, ease: "out" }, // dolly out
+  { at: 24.388, s0: 1.115, s1: 1.151, y: 960 }, // medium push
+  { at: 25.61, s0: 1.072, s1: 1.072 }, // (under G3 / P3)
+  { at: 33.179, s0: 1.216, s1: 1.018, y: 880, ease: "inout" }, // dolly out: "un solo punto de conexión"
+  { at: 35.075, s0: 1.072, s1: 1.072 }, // (under P2 / P4)
+  { at: 44.411, s0: 1.144, s1: 1.259, y: 840, ease: "in" }, // push in on the close
+  { at: 46.61, s0: 1.072, s1: 1.072 }, // (under the end card)
 ];
 
 const camAt = (sec: number) => {
@@ -82,7 +85,7 @@ const ARoll: React.FC = () => {
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
       <AbsoluteFill style={{ transformOrigin: "0 0", transform: `translate(${tx}px, ${ty}px) scale(${s})` }}>
-        <OffthreadVideo src={staticFile("multipac2/video.mp4")} style={{ width: 1080, height: 1920 }} />
+        <OffthreadVideo src={staticFile("multipac2/video-hq.mp4")} style={{ width: 1080, height: 1920 }} />
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(4,13,61,.3) 100%)" }} />
     </AbsoluteFill>
@@ -185,11 +188,8 @@ const StageBg: React.FC = () => {
   );
 };
 
-const StageLogo: React.FC = () => (
-  <div style={{ position: "absolute", top: 440, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-    <Img src={staticFile("multipac2/logo-white.png")} style={{ height: 58 }} />
-  </div>
-);
+// The big logo bug stays on over the inserts too, so the stages need no logo of their own.
+const StageLogo: React.FC = () => null;
 
 const Title: React.FC<{ at: number; top: number; children: React.ReactNode; size?: number; color?: string }> = ({ at, top, children, size = 56, color = "#fff" }) => {
   const f = useCurrentFrame();
@@ -318,23 +318,32 @@ const G3: React.FC = () => (
   </>
 );
 
-// End card — join the Detecno ecosystem, shield your stamping
+// WhatsApp glyph (speech bubble + handset) for the CTA.
+const WhatsApp: React.FC<{ size: number }> = ({ size }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" style={{ flexShrink: 0 }}>
+    <path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" fill="#fff" />
+    <path d="M8.6 7.6c.2-.4.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.5.7c-.1.2-.2.3 0 .6.5.9 1.5 1.9 2.5 2.4.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.2 1.2-.7 1.6-.5.4-1.3.7-2.1.5-1.8-.4-4.6-2.4-5.6-4.5-.6-1.2-.6-2.4-.1-3.1z" fill="#25D366" />
+  </svg>
+);
+
+// End card — big logo, shield your stamping, write to us on WhatsApp
 const G9: React.FC = () => {
   const f = useCurrentFrame();
+  const pulse = 1 + 0.03 * Math.max(0, Math.sin(((f - t(51.8)) / 30) * Math.PI * 1.6));
   return (
     <>
-      <Title at={t(46.7)} top={450} size={46} color="rgba(255,255,255,.85)">Súbete al ecosistema Detecno</Title>
-      <Illus3D src="multipac2/escudo.png" at={t(46.9)} y={720} size={360} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 930, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(47.72))})` }}>
-        <Img src={staticFile("multipac2/logo-white.png")} style={{ width: 560 }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 440, display: "flex", justifyContent: "center", transform: `scale(${bounce(f, t(47.72))})` }}>
+        <Img src={staticFile("multipac2/logo-white.png")} style={{ width: 800 }} />
       </div>
-      <Title at={t(49.62)} top={1040} size={52}>Blinda tu <span style={{ color: CYAN }}>operación de timbrado</span></Title>
-      <PopIn at={t(50.6)} top={1190}>
-        <div style={{ display: "flex", alignItems: "center", gap: 18, background: CYAN, borderRadius: 999, padding: "18px 40px", boxShadow: "0 18px 40px rgba(37,250,254,.35)" }}>
-          <span style={{ fontFamily: SANS, fontWeight: 700, fontSize: 42, color: DEEP }}>Conoce multipac.ai</span>
-          <Chevrons size={34} color={DEEP} />
+      <Illus3D src="multipac2/escudo.png" at={t(46.9)} y={760} size={280} />
+      <Title at={t(49.62)} top={930} size={48}>Blinda tu <span style={{ color: CYAN }}>operación de timbrado</span></Title>
+      <PopIn at={t(51.8)} top={1080}>
+        <div style={{ display: "flex", alignItems: "center", gap: 18, background: "#25D366", borderRadius: 999, padding: "20px 44px 20px 28px", boxShadow: "0 20px 44px rgba(37,211,102,.35)", transform: `scale(${f > t(52.4) ? pulse : 1})` }}>
+          <WhatsApp size={58} />
+          <span style={{ fontFamily: TITLE, fontWeight: 800, fontSize: 44, color: "#fff", letterSpacing: "-0.01em" }}>Escríbenos por WhatsApp</span>
         </div>
       </PopIn>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1215, textAlign: "center", fontFamily: SANS, fontWeight: 700, fontSize: 36, color: "rgba(255,255,255,.85)", opacity: soft(f, t(52.2), 10) }}>multipac.ai · Ecosistema Detecno</div>
     </>
   );
 };
@@ -350,7 +359,7 @@ const INSERTS: { from: number; to: number; C: React.FC }[] = [
   { from: 30.211, to: 33.179, C: P3 },
   { from: 35.075, to: 38.985, C: P2 },
   { from: 38.985, to: 44.411, C: P4 },
-  { from: 46.61, to: 55.0, C: G9 },
+  { from: 46.61, to: 57.0, C: G9 },
 ];
 
 const TR = 7; // frames of the blur-zoom transition
@@ -482,12 +491,14 @@ const Overlays: React.FC = () => {
 // y 300–370: below the Reels top UI (14 %) and inside the 4:5 crop.
 const LogoBug: React.FC = () => {
   const f = useCurrentFrame();
-  const inInsert = INSERTS.some(({ from, to }) => f >= t(from) - 2 && f < t(to) + TR);
-  const o = interpolate(f, [6, 18], [0, 1], clamp) * (inInsert ? 0 : 1);
+  const end = INSERTS[INSERTS.length - 1].from;
+  const o = interpolate(f, [4, 14], [0, 1], clamp) * interpolate(f, [t(end) - 5, t(end) + 4], [1, 0], clamp);
+  // pops when he says "multiPAC.ai"
+  const pop = [8.98].reduce((m, at) => Math.max(m, f >= t(at) ? Math.max(0, 1 - (f - t(at)) / 24) : 0), 0);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: 300, display: "flex", justifyContent: "center", opacity: o }}>
-      <div style={{ background: "rgba(255,255,255,.95)", borderRadius: 999, padding: "12px 30px", boxShadow: "0 10px 26px rgba(4,13,61,.2)", border: `2px solid ${MIST}` }}>
-        <Img src={staticFile("multipac2/logo-blue.png")} style={{ height: 46, display: "block" }} />
+    <div style={{ position: "absolute", left: 0, right: 0, top: 290, display: "flex", justifyContent: "center", opacity: o, transform: `scale(${1 + 0.18 * Math.sin(pop * Math.PI)})`, transformOrigin: "50% 0" }}>
+      <div style={{ background: "rgba(255,255,255,.97)", borderRadius: 999, padding: "14px 38px", boxShadow: "0 12px 30px rgba(4,13,61,.28)", border: `3px solid ${CYAN}` }}>
+        <Img src={staticFile("multipac2/logo-blue.png")} style={{ height: 80, display: "block" }} />
       </div>
     </div>
   );
@@ -570,7 +581,7 @@ const Subtitles: React.FC = () => {
 
 /* ================= sound ================= */
 const WHOOSHES = INSERTS.filter((i) => !INSERTS.some((j) => Math.abs(j.to - i.from) < 0.01)).map((i) => i.from);
-const POPS = [0.86, 1.94, 4.34, 5.94, 8.98, 12.06, 15.36, 17.54, 19.24, 21.88, 23.3, 29.08, 31.22, 32.26, 34.04, 37.82, 39.5, 41.58, 43.34, 45.46, 47.72, 50.6];
+const POPS = [0.86, 1.94, 4.34, 5.94, 8.98, 12.06, 15.36, 17.54, 19.24, 21.88, 23.3, 29.08, 31.22, 32.26, 34.04, 37.82, 39.5, 41.58, 43.34, 45.46, 47.72, 51.8];
 
 const Sound: React.FC = () => (
   <>
@@ -608,11 +619,11 @@ export const Multipac2Video: React.FC<{ showSafeZone?: boolean }> = ({ showSafeZ
     <AbsoluteFill style={{ background: DEEP }}>
       <ARollWithWhips />
       <Overlays />
-      <LogoBug />
       {INSERTS.map((i) => (
         <Insert key={i.from} {...i} />
       ))}
       <ChevronWipes />
+      <LogoBug />
       <Subtitles />
       <Sound />
       {showSafeZone && <SafeZone />}
