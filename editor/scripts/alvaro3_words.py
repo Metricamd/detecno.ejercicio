@@ -5,7 +5,7 @@ import json
 E = json.load(open("src/alvaro3/edit.json"))
 W = json.load(open("work/al3/words.json"))
 # Correcciones de lo que Whisper entiende mal en la voz de don Álvaro
-FIX = {"Cigarro": "cigarro", "Ni": "ni", "Pues": "pues", "Me": "me", "bueno": "Bueno,", "entonces": "entonces", "poquitos": "poquitos."}
+FIX = {"chitarle": "quitarle", "Bastante,": "¡Bastante!", "Para": "para", "Muy": "muy", "Así": "así", "Cigarro": "cigarro", "Ni": "ni", "Pues": "pues", "Me": "me", "bueno": "Bueno,", "entonces": "entonces", "poquitos": "poquitos."}
 DROP_AT = {(5.74, "pues")}
 out = []
 for sp in E["spans"]:

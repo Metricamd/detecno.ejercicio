@@ -1,7 +1,7 @@
 """Reel 3 de don Álvaro (ref/video3.mp4, con la entrevistadora): su edad, su secreto,
 "Libertad", la comida y la aplicación con la que ayuda la entrevistadora.
 
-Igual que scripts/alvaro2_cut.py (tramos, silencios > 0,3 s fuera, voz realzada y
+Como scripts/alvaro2_cut.py (tramos, pausas > 0,7 s fuera, voz realzada y
 trayectoria de las dos caras), pero cada cara sigue a la del instante anterior para no
 saltar a quien pasa por el fondo.
 Uso (desde editor/): python3 scripts/alvaro3_cut.py
@@ -12,28 +12,32 @@ import numpy as np
 from faster_whisper.vad import get_speech_timestamps, VadOptions
 
 SRC = "ref/video3.mp4"
-AIR = 0.08
+# Corrección del usuario (borrador 2): "que termine bien las frases". Solo se quitan
+# pausas de más de 0,7 s, se dejan 0,25 s de aire y cada tramo es una idea completa.
+MIN_SIL = 0.7
+AIR = 0.25
 # (inicio, fin, hablante) en el orden del reel. M = entrevistadora, H = don Álvaro
 SEGMENTS = [
-    (307.45, 308.75, "M"),  # "¿Cuántos años tiene usted?"
-    (309.75, 313.35, "H"),  # "Pues apenas voy a cumplir 96."
-    (314.40, 315.15, "M"),  # "¡Órale!"
-    (321.35, 325.10, "H"),  # "En 1964 dejé cigarro y trago."
-    (325.05, 326.26, "M"),  # "¿En el 64?"
-    (326.60, 329.70, "H"),  # "En el 64. Ni una copa."
-    (43.68, 45.12, "M"),  # "¿Qué ustedes necesitarían?"
-    (46.00, 46.62, "H"),  # "Libertad."
-    (47.12, 47.72, "M"),  # "¿Libertad?"
-    (52.38, 54.12, "H"),  # "Es que la cosa aquí es muy dura."
-    (84.05, 86.88, "M"),  # "¿Qué le gusta a usted comer para que se lo pueda traer?"
-    (87.40, 90.18, "H"),  # "Pues yo soy tan pobre, me gusta lo pobre."
-    (129.74, 136.96, "M"),  # "Bueno, entonces al siguiente le traigo sus frijoles con manteca y sus tortillas, ¿no?"
-    (182.46, 183.36, "H"),  # "¿Eres reportera?"
-    (183.55, 185.55, "M"),  # "Sí, no soy reportera,"
-    (189.62, 191.82, "M"),  # "una aplicación donde ayudo a gente." (sin "una asociación": corrección del usuario)
-    (0.00, 6.68, "M"),  # "Somos una empresa que se dedica a darle ayuda a las personas que lo necesitan."
-    (14.18, 16.14, "M"),  # "pero para ayudar, muy pocos, ¿verdad?"
-    (16.16, 16.94, "H"),  # "Muy pocos, muy poquitos."
+    (307.45, 308.85, "M"),  # "¿Cuántos años tiene usted?"
+    (309.70, 313.50, "H"),  # "Pues apenas voy a cumplir 96."
+    (314.35, 319.95, "M"),  # "¡Órale! Bastante, qué padre, me da gusto que siga llegando a muchísimos, muchísimos más."
+    (321.30, 325.06, "H"),  # "En 1964 dejé cigarro y trago."
+    (325.06, 326.45, "M"),  # "¿En el 64?"
+    (326.45, 331.40, "H"),  # "En el 64. Ni una copa. Para fiesta en mi casa."
+    (43.62, 45.25, "M"),  # "¿Qué ustedes necesitarían?"
+    (45.90, 46.80, "H"),  # "Libertad."
+    (47.05, 51.30, "M"),  # "¿Libertad? ¿Más paseos? ¿Que pudieran salir? No."
+    (52.30, 64.30, "H"),  # "Es que la cosa aquí es muy dura… el almuerzo… las dos tortillas."
+    (64.75, 67.40, "M"),  # "Ok, entonces necesita más alimentos, ¿no?"
+    (80.30, 84.05, "M"),  # "Ok, entonces, ¿y qué le gusta a usted comer para que se lo pueda traer?"
+    (87.35, 90.35, "H"),  # "Pues yo soy tan pobre. Me gusta lo pobre."
+    (129.70, 137.60, "M"),  # "Bueno, entonces al siguiente le traigo sus frijoles con manteca y sus tortillas, ¿no? Le gusta."
+    (182.40, 183.45, "H"),  # "¿Eres reportera?"
+    (183.50, 185.58, "M"),  # "Sí, no soy reportera,"
+    (189.62, 191.95, "M"),  # "una aplicación donde ayudo a gente." (sin "una asociación": corrección del usuario)
+    (0.00, 6.66, "M"),  # "Somos una empresa que se dedica a darle ayuda a las personas que lo necesitan."
+    (6.66, 16.16, "M"),  # "Hay muy pocos. ¿Ayuda? Ajá. Muy pocos; más bien para quitarle a uno, sí hay muchos. Sí, pero para ayudar, muy pocos, ¿verdad?"
+    (16.16, 17.54, "H"),  # "Muy pocos, muy poquitos. Así es."
 ]
 
 pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "work/al3/enh.wav", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
@@ -43,13 +47,13 @@ x = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
 pieces = []
 for si, (a, b, spk) in enumerate(SEGMENTS):
     seg = x[int(a * 16000):int(b * 16000)]
-    ts = get_speech_timestamps(seg, VadOptions(threshold=0.5, min_silence_duration_ms=300, speech_pad_ms=0, min_speech_duration_ms=100))
+    ts = get_speech_timestamps(seg, VadOptions(threshold=0.5, min_silence_duration_ms=int(MIN_SIL * 1000), speech_pad_ms=0, min_speech_duration_ms=100))
     sp = [(a + t["start"] / 16000, a + t["end"] / 16000) for t in ts]
     if not sp:
         continue
     cur = [a, sp[0][1]]
     for (s0, e0), (s1, e1) in zip(sp, sp[1:]):
-        if s1 - e0 > 0.3:
+        if s1 - e0 > MIN_SIL:
             pieces.append((cur[0], e0 + AIR, spk, si))
             cur = [s1 - AIR, e1]
         else:
@@ -115,11 +119,11 @@ for i, (a, b, _, _) in enumerate(pieces):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", SRC, "-ss", f"{a:.3f}", "-i", "work/al3/enh.wav", "-t", f"{d:.3f}",
                     "-map", "0:v:0", "-map", "1:a:0",
                     "-vf", "fps=30,scale=1080:1920:flags=lanczos,unsharp=5:5:0.6:5:5:0.0,setsar=1",
-                    "-af", f"afade=t=in:d=0.01,afade=t=out:st={d - 0.01:.3f}:d=0.01,aformat=channel_layouts=stereo,aresample=48000",
+                    "-af", f"afade=t=in:d=0.03,afade=t=out:st={d - 0.03:.3f}:d=0.03,aformat=channel_layouts=stereo,aresample=48000",
                     "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-c:a", "pcm_s16le", out], check=True)
     lst.append(f"file '{os.path.abspath(out)}'")
 open(f"{tmp}/list.txt", "w").write("\n".join(lst))
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt",
-                "-c:v", "libx264", "-crf", "18", "-preset", "slow", "-r", "30", "-c:a", "aac", "-b:a", "256k",
+                "-c:v", "libx264", "-crf", "22", "-preset", "slow", "-r", "30", "-c:a", "aac", "-b:a", "256k",
                 "public/alvaro3/edit.mp4"], check=True)
 print(f"{len(pieces)} tramos, {len(cuts)} cortes, duración {acc:.2f}s, {len(tracks["M"])}+{len(tracks["H"])} puntos de cara")

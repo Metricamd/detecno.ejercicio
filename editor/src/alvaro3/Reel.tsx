@@ -65,7 +65,7 @@ const Footage: React.FC = () => (
 );
 
 // Palabras clave que dan un golpe de zoom (s del reel)
-const BUMPS = [3.73, 7.72, 12.42, 14.53, 22.43, 33.18, 38.43, 43.7];
+const BUMPS = [4.36, 13.42, 18.62, 22.69, 29.19, 48.67, 60.48, 65.83, 78.97];
 
 const BUBBLE = { cx: 540, cy: 490, d: 580 };
 
@@ -75,9 +75,9 @@ const Camera: React.FC = () => {
   const k = Math.max(0, SPANS.findIndex((s) => t >= s.start && t < s.end));
   const span = SPANS[k] ?? SPANS[SPANS.length - 1];
   const hIndex = SPANS.slice(0, k + 1).filter((s) => s.speaker === "H").length;
-  // Las intervenciones cortas de ella (< 1,4 s: "¿Cuántos años tiene usted?", "¡Órale!",
+  // Las intervenciones cortas de ella (< 1,5 s: "¿Cuántos años tiene usted?", "¡Órale!",
   // "¿En el 64?") se quedan en don Álvaro: la burbuja no tapa gancho ni rótulos ni parpadea.
-  const isM = span.speaker === "M" && span.end - span.start >= 1.4;
+  const isM = span.speaker === "M" && span.end - span.start >= 1.5;
   const alv = faceAt(TRACK_H, t);
 
   // Plano principal: siempre don Álvaro. Habla él → close-up alterno (cara = 26 % / 21 % del alto).
@@ -224,17 +224,17 @@ const Captions: React.FC = () => {
 /* 3. Emojis que aparecen con la palabra                               */
 /* ------------------------------------------------------------------ */
 const EMOJIS: { e: string; at: number; x: number; y: number; size: number; rot: number }[] = [
-  { e: "🥳", at: 4.46, x: 870, y: 330, size: 180, rot: 8 },
-  { e: "🚭", at: 7.72, x: 40, y: 330, size: 180, rot: -8 },
-  { e: "🙅", at: 12.42, x: 870, y: 330, size: 180, rot: 8 },
-  { e: "🕊️", at: 14.53, x: 40, y: 330, size: 190, rot: -6 },
-  { e: "😔", at: 17.15, x: 870, y: 330, size: 170, rot: 6 },
-  { e: "🍽️", at: 18.57, x: 40, y: 330, size: 170, rot: -8 },
-  { e: "🙏", at: 22.43, x: 870, y: 330, size: 180, rot: 6 },
-  { e: "🌮", at: 28.91, x: 40, y: 330, size: 180, rot: -8 },
-  { e: "🎤", at: 29.99, x: 870, y: 330, size: 170, rot: 8 },
-  { e: "📱", at: 33.18, x: 40, y: 330, size: 180, rot: -8 },
-  { e: "🤝", at: 38.43, x: 870, y: 330, size: 180, rot: 6 },
+  { e: "🥳", at: 5.33, x: 870, y: 330, size: 180, rot: 8 },
+  { e: "🚭", at: 13.42, x: 40, y: 330, size: 180, rot: -8 },
+  { e: "🙅", at: 18.62, x: 870, y: 330, size: 180, rot: 8 },
+  { e: "🕊️", at: 22.69, x: 40, y: 330, size: 190, rot: -6 },
+  { e: "😔", at: 29.19, x: 870, y: 330, size: 170, rot: 6 },
+  { e: "🍽️", at: 32.23, x: 40, y: 330, size: 170, rot: -8 },
+  { e: "🙏", at: 48.67, x: 870, y: 330, size: 180, rot: 6 },
+  { e: "🌮", at: 55.34, x: 40, y: 330, size: 180, rot: -8 },
+  { e: "🎤", at: 57.12, x: 870, y: 330, size: 170, rot: 8 },
+  { e: "📱", at: 60.48, x: 40, y: 330, size: 180, rot: -8 },
+  { e: "🤝", at: 65.83, x: 870, y: 330, size: 180, rot: 6 },
 ];
 // En planos abiertos Álvaro está arriba a la derecha: los emojis van a la izquierda.
 const EMOJI_LIFE = 1.4;
@@ -380,9 +380,9 @@ const Pill: React.FC<{ text: string; bg?: string; color?: string; top?: number; 
 };
 // Rótulos que se suman a lo que se dice (s del reel)
 const PILLS: { text: string; from: number; to: number; bg: string; color?: string; top?: number }[] = [
-  { text: "Su secreto 🤫: desde 1964 🚭🍷", from: 5.2, to: 12.95, bg: "#fff" },
-  { text: "Una app para ayudar 📱💛", from: 32.73, to: 34.98, bg: `linear-gradient(90deg, ${Y_PINK}, ${Y_PURPLE})`, color: "#fff", top: 860 },
-  { text: "Sé de los pocos que ayudan 💛", from: 41.73, to: edit.duration, bg: YELLOW, top: 860 },
+  { text: "Su secreto 🤫: desde 1964 🚭🍷", from: 10.9, to: 20.9, bg: "#fff" },
+  { text: "Una app para ayudar 📱💛", from: 60.05, to: 62.43, bg: `linear-gradient(90deg, ${Y_PINK}, ${Y_PURPLE})`, color: "#fff", top: 860 },
+  { text: "Sé de los pocos que ayudan 💛", from: 76.6, to: edit.duration, bg: YELLOW, top: 860 },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -451,7 +451,7 @@ export const Alvaro3Reel: React.FC = () => {
       <Sequence durationInFrames={f(3.1)}>
         <Hook />
       </Sequence>
-      <Sequence from={f(1.33)} durationInFrames={f(4.4 - 1.33)}>
+      <Sequence from={f(1.5)} durationInFrames={f(5.2 - 1.5)}>
         <NameTag />
       </Sequence>
       {PILLS.map((p) => (
@@ -461,7 +461,7 @@ export const Alvaro3Reel: React.FC = () => {
       ))}
       <Captions />
       <Emojis />
-      <Sequence from={f(43.63)} durationInFrames={f(2.6)}>
+      <Sequence from={f(78.6)} durationInFrames={f(2.6)}>
         <HeartsUp />
       </Sequence>
       <Sequence durationInFrames={voiceEnd}>
