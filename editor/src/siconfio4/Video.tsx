@@ -148,7 +148,7 @@ const PopIn: React.FC<{ at: number; top: number; children: React.ReactNode }> = 
 // Light stage like the logo (white / ice) with big blue circles echoing the "Sí" mark.
 const StageBg: React.FC = () => {
   const f = useCurrentFrame();
-  const beat = 1 + 0.04 * Math.max(0, Math.cos(((f / 30) * 124) / 60 * Math.PI * 2)) ** 8; // pulses on the 124 BPM bed
+  const beat = 1 + 0.04 * Math.max(0, Math.cos(((f / 30) * 112) / 60 * Math.PI * 2)) ** 8; // pulses on the 112 BPM bed
   const drift = Math.sin(f / 60) * 30;
   return (
     <AbsoluteFill style={{ background: `linear-gradient(180deg, #FFFFFF 0%, ${ICE} 60%, #E4EEF9 100%)`, overflow: "hidden" }}>
@@ -456,7 +456,7 @@ const POPS = [0.6, 1.95, 2.52, 4.08, 5.9, 6.22, 6.94, 7.52, 9.96, 11.5, 12.76, 1
 
 const Sound: React.FC = () => (
   <>
-    <Audio src={staticFile("music/siconfio4.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, SICONFIO4_DURATION - 30, SICONFIO4_DURATION], [0, 0.2, 0.2, 0.38, 0.38, 0], clamp)} />
+    <Audio src={staticFile("music/siconfio-deephouse.wav")} volume={(f) => interpolate(f, [0, 10, t(VOICE_END), t(VOICE_END) + 10, SICONFIO4_DURATION - 30, SICONFIO4_DURATION], [0, 0.16, 0.16, 0.31, 0.31, 0], clamp)} />
     {WHOOSHES.map((s) => (
       <Sequence key={`w${s}`} from={Math.max(0, t(s) - 4)} durationInFrames={30}>
         <Audio src={staticFile("sfx/whoosh.wav")} volume={0.16} />

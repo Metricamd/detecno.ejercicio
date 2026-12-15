@@ -122,4 +122,4 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×2,33). `[SUPOSICION]
 - **Música distinta por producto** (2026-12-15, a partir de Fispal #4 v2). Cada marca usa su propio fondo para que no suenen igual:
   - **Fispal:** marimba-pop, 116 BPM, sol mayor (`scripts/make_music_marimba.py`), volumen 0,16 bajo la voz.
   - **multiPAC.ai:** house de 124 BPM (`scripts/make_music_upbeat.py`), el de siempre.
-  - **SíConf.io:** pendiente de cambiar; hoy usa el mismo de multiPAC.
+  - **SíConf.io:** deep-house, 112 BPM, la menor (`scripts/make_music_dark.py` → `music/siconfio-deephouse.wav`), volumen 0,16 bajo la voz.
