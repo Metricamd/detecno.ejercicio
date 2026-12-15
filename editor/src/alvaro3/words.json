@@ -1,0 +1,680 @@
+[
+{
+"text": "¿Cuántos",
+"start": 0.033,
+"end": 0.673,
+"speaker": "M"
+},
+{
+"text": "años",
+"start": 0.673,
+"end": 0.833,
+"speaker": "M"
+},
+{
+"text": "tiene",
+"start": 0.833,
+"end": 1.073,
+"speaker": "M"
+},
+{
+"text": "usted?",
+"start": 1.073,
+"end": 1.233,
+"speaker": "M"
+},
+{
+"text": "pues",
+"start": 1.334,
+"end": 1.974,
+"speaker": "H"
+},
+{
+"text": "apenas",
+"start": 1.974,
+"end": 2.254,
+"speaker": "H"
+},
+{
+"text": "voy",
+"start": 2.254,
+"end": 2.694,
+"speaker": "H"
+},
+{
+"text": "a",
+"start": 2.694,
+"end": 2.794,
+"speaker": "H"
+},
+{
+"text": "cumplir",
+"start": 2.794,
+"end": 3.274,
+"speaker": "H"
+},
+{
+"text": "96",
+"start": 3.727,
+"end": 4.367,
+"speaker": "H"
+},
+{
+"text": "¡Órale!",
+"start": 4.46,
+"end": 5.1,
+"speaker": "M"
+},
+{
+"text": "En",
+"start": 5.2,
+"end": 5.52,
+"speaker": "H"
+},
+{
+"text": "1964",
+"start": 5.52,
+"end": 6.16,
+"speaker": "H"
+},
+{
+"text": "dejé",
+"start": 6.16,
+"end": 7.08,
+"speaker": "H"
+},
+{
+"text": "cigarro",
+"start": 7.72,
+"end": 8.36,
+"speaker": "H"
+},
+{
+"text": "y",
+"start": 8.36,
+"end": 8.38,
+"speaker": "H"
+},
+{
+"text": "trago",
+"start": 8.38,
+"end": 8.86,
+"speaker": "H"
+},
+{
+"text": "¿En",
+"start": 8.9,
+"end": 9.2,
+"speaker": "M"
+},
+{
+"text": "el",
+"start": 9.313,
+"end": 9.453,
+"speaker": "M"
+},
+{
+"text": "64?",
+"start": 9.453,
+"end": 9.853,
+"speaker": "M"
+},
+{
+"text": "En",
+"start": 9.94,
+"end": 10.08,
+"speaker": "H"
+},
+{
+"text": "el",
+"start": 10.08,
+"end": 10.26,
+"speaker": "H"
+},
+{
+"text": "64",
+"start": 10.26,
+"end": 10.52,
+"speaker": "H"
+},
+{
+"text": "ni",
+"start": 10.52,
+"end": 11.4,
+"speaker": "H"
+},
+{
+"text": "una",
+"start": 11.4,
+"end": 12.42,
+"speaker": "H"
+},
+{
+"text": "copa",
+"start": 12.42,
+"end": 12.96,
+"speaker": "H"
+},
+{
+"text": "¿Qué",
+"start": 13.053,
+"end": 13.293,
+"speaker": "M"
+},
+{
+"text": "ustedes",
+"start": 13.293,
+"end": 13.493,
+"speaker": "M"
+},
+{
+"text": "necesitarían?",
+"start": 13.493,
+"end": 14.413,
+"speaker": "M"
+},
+{
+"text": "Libertad.",
+"start": 14.527,
+"end": 15.047,
+"speaker": "H"
+},
+{
+"text": "¿Libertad?",
+"start": 15.127,
+"end": 15.647,
+"speaker": "M"
+},
+{
+"text": "Es",
+"start": 15.753,
+"end": 16.273,
+"speaker": "H"
+},
+{
+"text": "que",
+"start": 16.273,
+"end": 16.413,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 16.413,
+"end": 16.553,
+"speaker": "H"
+},
+{
+"text": "cosa",
+"start": 16.553,
+"end": 16.733,
+"speaker": "H"
+},
+{
+"text": "aquí",
+"start": 16.733,
+"end": 16.933,
+"speaker": "H"
+},
+{
+"text": "es",
+"start": 16.933,
+"end": 17.013,
+"speaker": "H"
+},
+{
+"text": "muy",
+"start": 17.013,
+"end": 17.153,
+"speaker": "H"
+},
+{
+"text": "dura.",
+"start": 17.153,
+"end": 17.413,
+"speaker": "H"
+},
+{
+"text": "¿Qué",
+"start": 17.48,
+"end": 17.7,
+"speaker": "M"
+},
+{
+"text": "le",
+"start": 18.047,
+"end": 18.167,
+"speaker": "M"
+},
+{
+"text": "gusta",
+"start": 18.167,
+"end": 18.407,
+"speaker": "M"
+},
+{
+"text": "a",
+"start": 18.407,
+"end": 18.447,
+"speaker": "M"
+},
+{
+"text": "usted",
+"start": 18.447,
+"end": 18.567,
+"speaker": "M"
+},
+{
+"text": "comer",
+"start": 18.567,
+"end": 18.907,
+"speaker": "M"
+},
+{
+"text": "para",
+"start": 18.907,
+"end": 19.067,
+"speaker": "M"
+},
+{
+"text": "que",
+"start": 19.067,
+"end": 19.207,
+"speaker": "M"
+},
+{
+"text": "se",
+"start": 19.207,
+"end": 19.307,
+"speaker": "M"
+},
+{
+"text": "lo",
+"start": 19.307,
+"end": 19.387,
+"speaker": "M"
+},
+{
+"text": "pueda",
+"start": 19.387,
+"end": 19.567,
+"speaker": "M"
+},
+{
+"text": "traer?",
+"start": 19.567,
+"end": 19.907,
+"speaker": "M"
+},
+{
+"text": "pues",
+"start": 19.973,
+"end": 20.493,
+"speaker": "H"
+},
+{
+"text": "yo",
+"start": 20.493,
+"end": 20.673,
+"speaker": "H"
+},
+{
+"text": "soy",
+"start": 20.673,
+"end": 21.033,
+"speaker": "H"
+},
+{
+"text": "tan",
+"start": 21.033,
+"end": 21.253,
+"speaker": "H"
+},
+{
+"text": "pobre",
+"start": 21.253,
+"end": 21.633,
+"speaker": "H"
+},
+{
+"text": "me",
+"start": 21.633,
+"end": 21.953,
+"speaker": "H"
+},
+{
+"text": "gusta",
+"start": 21.953,
+"end": 22.233,
+"speaker": "H"
+},
+{
+"text": "lo",
+"start": 22.233,
+"end": 22.433,
+"speaker": "H"
+},
+{
+"text": "pobre",
+"start": 22.433,
+"end": 22.673,
+"speaker": "H"
+},
+{
+"text": "Bueno,",
+"start": 22.747,
+"end": 23.667,
+"speaker": "M"
+},
+{
+"text": "entonces",
+"start": 23.667,
+"end": 24.587,
+"speaker": "M"
+},
+{
+"text": "al",
+"start": 24.587,
+"end": 25.227,
+"speaker": "M"
+},
+{
+"text": "siguiente",
+"start": 25.227,
+"end": 25.687,
+"speaker": "M"
+},
+{
+"text": "le",
+"start": 25.687,
+"end": 25.887,
+"speaker": "M"
+},
+{
+"text": "traigo",
+"start": 25.887,
+"end": 26.147,
+"speaker": "M"
+},
+{
+"text": "sus",
+"start": 26.147,
+"end": 26.387,
+"speaker": "M"
+},
+{
+"text": "frijoles",
+"start": 26.387,
+"end": 27.487,
+"speaker": "M"
+},
+{
+"text": "con",
+"start": 27.487,
+"end": 27.767,
+"speaker": "M"
+},
+{
+"text": "manteca",
+"start": 27.767,
+"end": 28.227,
+"speaker": "M"
+},
+{
+"text": "y",
+"start": 28.227,
+"end": 28.527,
+"speaker": "M"
+},
+{
+"text": "sus",
+"start": 28.527,
+"end": 28.907,
+"speaker": "M"
+},
+{
+"text": "tortillas",
+"start": 28.907,
+"end": 29.707,
+"speaker": "M"
+},
+{
+"text": "¿no?",
+"start": 29.707,
+"end": 29.887,
+"speaker": "M"
+},
+{
+"text": "¿Eres",
+"start": 29.946,
+"end": 29.986,
+"speaker": "H"
+},
+{
+"text": "reportera?",
+"start": 29.986,
+"end": 30.786,
+"speaker": "H"
+},
+{
+"text": "Sí,",
+"start": 30.88,
+"end": 31.36,
+"speaker": "M"
+},
+{
+"text": "no",
+"start": 31.46,
+"end": 31.94,
+"speaker": "M"
+},
+{
+"text": "soy",
+"start": 31.94,
+"end": 32.2,
+"speaker": "M"
+},
+{
+"text": "reportera,",
+"start": 32.2,
+"end": 32.82,
+"speaker": "M"
+},
+{
+"text": "una",
+"start": 32.886,
+"end": 33.067,
+"speaker": "M"
+},
+{
+"text": "asociación,",
+"start": 33.147,
+"end": 33.947,
+"speaker": "M"
+},
+{
+"text": "una",
+"start": 33.947,
+"end": 34.347,
+"speaker": "M"
+},
+{
+"text": "aplicación",
+"start": 34.347,
+"end": 34.867,
+"speaker": "M"
+},
+{
+"text": "donde",
+"start": 34.867,
+"end": 35.327,
+"speaker": "M"
+},
+{
+"text": "ayudo",
+"start": 35.327,
+"end": 35.727,
+"speaker": "M"
+},
+{
+"text": "a",
+"start": 35.727,
+"end": 35.887,
+"speaker": "M"
+},
+{
+"text": "gente.",
+"start": 35.887,
+"end": 36.147,
+"speaker": "M"
+},
+{
+"text": "Somos",
+"start": 36.2,
+"end": 36.54,
+"speaker": "M"
+},
+{
+"text": "una",
+"start": 36.54,
+"end": 36.8,
+"speaker": "M"
+},
+{
+"text": "empresa",
+"start": 36.8,
+"end": 37.68,
+"speaker": "M"
+},
+{
+"text": "que",
+"start": 37.68,
+"end": 38.22,
+"speaker": "M"
+},
+{
+"text": "se",
+"start": 38.22,
+"end": 38.38,
+"speaker": "M"
+},
+{
+"text": "dedica",
+"start": 38.38,
+"end": 38.92,
+"speaker": "M"
+},
+{
+"text": "a",
+"start": 38.92,
+"end": 39.18,
+"speaker": "M"
+},
+{
+"text": "darle",
+"start": 39.18,
+"end": 39.6,
+"speaker": "M"
+},
+{
+"text": "ayuda",
+"start": 39.6,
+"end": 40.16,
+"speaker": "M"
+},
+{
+"text": "a",
+"start": 40.16,
+"end": 40.68,
+"speaker": "M"
+},
+{
+"text": "las",
+"start": 40.68,
+"end": 41.22,
+"speaker": "M"
+},
+{
+"text": "personas",
+"start": 41.22,
+"end": 41.62,
+"speaker": "M"
+},
+{
+"text": "que",
+"start": 41.62,
+"end": 41.94,
+"speaker": "M"
+},
+{
+"text": "lo",
+"start": 42.12,
+"end": 42.2,
+"speaker": "M"
+},
+{
+"text": "necesitan",
+"start": 42.2,
+"end": 42.84,
+"speaker": "M"
+},
+{
+"text": "pero",
+"start": 42.92,
+"end": 43.28,
+"speaker": "M"
+},
+{
+"text": "para",
+"start": 43.28,
+"end": 43.5,
+"speaker": "M"
+},
+{
+"text": "ayudar",
+"start": 43.5,
+"end": 43.84,
+"speaker": "M"
+},
+{
+"text": "muy",
+"start": 43.84,
+"end": 44.14,
+"speaker": "M"
+},
+{
+"text": "pocos,",
+"start": 44.14,
+"end": 44.54,
+"speaker": "M"
+},
+{
+"text": "¿verdad?",
+"start": 44.54,
+"end": 44.82,
+"speaker": "M"
+},
+{
+"text": "Muy",
+"start": 44.866,
+"end": 44.946,
+"speaker": "H"
+},
+{
+"text": "pocos,",
+"start": 44.946,
+"end": 44.946,
+"speaker": "H"
+},
+{
+"text": "muy",
+"start": 45.086,
+"end": 45.206,
+"speaker": "H"
+},
+{
+"text": "poquitos.",
+"start": 45.206,
+"end": 45.566,
+"speaker": "H"
+}
+]
