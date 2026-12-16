@@ -5,10 +5,12 @@ import json
 E = json.load(open("src/lina2/edit.json"))
 W = json.load(open("work/al4/words.json"))
 # Correcciones de lo que Whisper entiende mal en la voz de don Álvaro
-FIX = {"Chichinocuerto,": "Chicxulub Puerto,", "Ninguno,": "Ninguno,", "ay": "Ay,"}
-DROP_AT = {(11.68, "pues"), (18.56, "pues"), (21.66, "pues"), (242.06, "pues")}
+FIX = {"Chichinocuerto,": "Chicxulub Puerto,", "Chichlú": "Chicxulub", "ay": "Ay,", "Ninguno,": "Ninguno,"}
+DROP_AT = {(269.92, "ha")}  # "Chicxulub ha pegado con Progreso" → "Chicxulub, pegado con Progreso"
 out = []
 for sp in E["spans"]:
+    if sp.get("mute"):  # b-roll sin voz: sin subtítulos
+        continue
     a = sp["src"]; b = a + (sp["end"] - sp["start"])
     for w in W:
         s, e = w["startMs"] / 1000, w["endMs"] / 1000

@@ -1,650 +1,842 @@
 [
 {
-"text": "ninguno",
-"start": 0.08,
-"end": 0.6,
+"text": "que",
+"start": 0.0,
+"end": 0.033,
 "speaker": "H"
 },
 {
-"text": "de",
-"start": 0.6,
-"end": 0.78,
+"text": "sí",
+"start": 0.033,
+"end": 0.213,
+"speaker": "H"
+},
+{
+"text": "todos",
+"start": 0.213,
+"end": 0.453,
 "speaker": "H"
 },
 {
 "text": "nosotros",
-"start": 0.78,
-"end": 1.1,
+"start": 0.453,
+"end": 0.893,
+"speaker": "H"
+},
+{
+"text": "ninguno",
+"start": 1.913,
+"end": 2.433,
+"speaker": "H"
+},
+{
+"text": "de",
+"start": 2.433,
+"end": 2.613,
+"speaker": "H"
+},
+{
+"text": "nosotros",
+"start": 2.613,
+"end": 2.933,
 "speaker": "H"
 },
 {
 "text": "somos",
-"start": 1.1,
-"end": 1.56,
+"start": 2.933,
+"end": 3.393,
 "speaker": "H"
 },
 {
 "text": "diabéticos",
-"start": 1.56,
-"end": 2.26,
+"start": 3.393,
+"end": 4.093,
 "speaker": "H"
 },
 {
 "text": "Ay,",
-"start": 2.3,
-"end": 2.573,
+"start": 4.1,
+"end": 4.373,
 "speaker": "M"
 },
 {
 "text": "qué",
-"start": 2.573,
-"end": 2.713,
+"start": 4.373,
+"end": 4.513,
 "speaker": "M"
 },
 {
 "text": "bueno,",
-"start": 2.713,
-"end": 2.933,
+"start": 4.513,
+"end": 4.733,
 "speaker": "M"
 },
 {
 "text": "qué",
-"start": 3.033,
-"end": 3.453,
+"start": 4.833,
+"end": 5.253,
 "speaker": "M"
 },
 {
 "text": "bueno",
-"start": 3.453,
-"end": 3.653,
+"start": 5.253,
+"end": 5.453,
 "speaker": "M"
 },
 {
 "text": "Ninguno,",
-"start": 3.687,
-"end": 4.1,
+"start": 5.467,
+"end": 6.534,
 "speaker": "H"
 },
 {
 "text": "porque",
-"start": 4.1,
-"end": 4.54,
+"start": 6.534,
+"end": 6.974,
 "speaker": "H"
 },
 {
 "text": "nosotros",
-"start": 4.54,
-"end": 5.22,
+"start": 6.974,
+"end": 7.654,
 "speaker": "H"
 },
 {
 "text": "como",
-"start": 5.22,
-"end": 6.84,
+"start": 7.654,
+"end": 9.274,
 "speaker": "H"
 },
 {
 "text": "vivimos",
-"start": 6.84,
-"end": 7.32,
+"start": 9.274,
+"end": 9.754,
 "speaker": "H"
 },
 {
 "text": "aquí",
-"start": 7.32,
-"end": 7.54,
+"start": 9.754,
+"end": 9.974,
 "speaker": "H"
 },
 {
 "text": "en",
-"start": 7.54,
-"end": 7.68,
+"start": 9.974,
+"end": 10.114,
 "speaker": "H"
 },
 {
 "text": "el",
-"start": 7.68,
-"end": 7.8,
+"start": 10.114,
+"end": 10.234,
 "speaker": "H"
 },
 {
 "text": "puerto",
-"start": 7.8,
-"end": 8.14,
+"start": 10.234,
+"end": 10.574,
 "speaker": "H"
 },
 {
 "text": "de",
-"start": 8.14,
-"end": 8.28,
+"start": 10.574,
+"end": 10.714,
 "speaker": "H"
 },
 {
 "text": "Chicxulub Puerto,",
-"start": 8.28,
-"end": 9.18,
+"start": 10.714,
+"end": 11.614,
+"speaker": "H"
+},
+{
+"text": "pero",
+"start": 11.667,
+"end": 12.974,
+"speaker": "H"
+},
+{
+"text": "ya",
+"start": 12.974,
+"end": 13.254,
+"speaker": "H"
+},
+{
+"text": "estábamos",
+"start": 13.254,
+"end": 14.254,
+"speaker": "H"
+},
+{
+"text": "aquí",
+"start": 14.254,
+"end": 14.514,
+"speaker": "H"
+},
+{
+"text": "viviendo,",
+"start": 14.514,
+"end": 15.314,
+"speaker": "H"
+},
+{
+"text": "se",
+"start": 15.414,
+"end": 15.894,
+"speaker": "H"
+},
+{
+"text": "vendió",
+"start": 15.894,
+"end": 16.214,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 16.214,
+"end": 16.314,
+"speaker": "H"
+},
+{
+"text": "casa,",
+"start": 16.314,
+"end": 16.634,
+"speaker": "H"
+},
+{
+"text": "pues",
+"start": 16.794,
+"end": 18.974,
 "speaker": "H"
 },
 {
 "text": "comíamos",
-"start": 11.473,
-"end": 12.533,
+"start": 18.974,
+"end": 20.034,
 "speaker": "H"
 },
 {
 "text": "mucho",
-"start": 12.533,
-"end": 12.893,
+"start": 20.034,
+"end": 20.394,
 "speaker": "H"
 },
 {
 "text": "pescado,",
-"start": 12.893,
-"end": 13.373,
+"start": 20.394,
+"end": 20.867,
 "speaker": "H"
 },
 {
 "text": "mi",
-"start": 13.373,
-"end": 13.493,
+"start": 20.874,
+"end": 20.994,
 "speaker": "H"
 },
 {
 "text": "papá",
-"start": 13.493,
-"end": 13.773,
+"start": 20.994,
+"end": 21.274,
 "speaker": "H"
 },
 {
 "text": "era",
-"start": 13.773,
-"end": 13.913,
+"start": 21.274,
+"end": 21.414,
 "speaker": "H"
 },
 {
 "text": "pescador,",
-"start": 13.913,
-"end": 14.513,
-"speaker": "H"
-},
-{
-"text": "lo",
-"start": 14.627,
-"end": 15.027,
-"speaker": "H"
-},
-{
-"text": "mejor",
-"start": 15.027,
-"end": 15.307,
-"speaker": "H"
-},
-{
-"text": "era",
-"start": 15.307,
-"end": 15.507,
-"speaker": "H"
-},
-{
-"text": "para",
-"start": 15.507,
-"end": 15.707,
-"speaker": "H"
-},
-{
-"text": "sus",
-"start": 15.707,
-"end": 15.887,
-"speaker": "H"
-},
-{
-"text": "hijos,",
-"start": 15.887,
-"end": 16.207,
-"speaker": "H"
-},
-{
-"text": "cuando",
-"start": 16.387,
-"end": 17.367,
-"speaker": "H"
-},
-{
-"text": "traía",
-"start": 17.367,
-"end": 17.727,
-"speaker": "H"
-},
-{
-"text": "un",
-"start": 17.727,
-"end": 17.847,
-"speaker": "H"
-},
-{
-"text": "mero",
-"start": 17.847,
-"end": 18.127,
-"speaker": "H"
-},
-{
-"text": "era",
-"start": 18.127,
-"end": 18.287,
-"speaker": "H"
-},
-{
-"text": "para",
-"start": 18.287,
-"end": 18.507,
-"speaker": "H"
-},
-{
-"text": "sus",
-"start": 18.507,
-"end": 18.667,
-"speaker": "H"
-},
-{
-"text": "hijos,",
-"start": 18.667,
-"end": 19.027,
-"speaker": "H"
-},
-{
-"text": "y",
-"start": 19.147,
-"end": 20.387,
+"start": 21.414,
+"end": 22.014,
 "speaker": "H"
 },
 {
 "text": "todo",
-"start": 20.387,
-"end": 20.747,
+"start": 22.194,
+"end": 23.934,
 "speaker": "H"
 },
 {
 "text": "lo",
-"start": 20.747,
-"end": 20.947,
+"start": 23.934,
+"end": 24.174,
 "speaker": "H"
 },
 {
 "text": "mejor",
-"start": 20.947,
-"end": 21.267,
+"start": 24.174,
+"end": 24.454,
 "speaker": "H"
 },
 {
-"text": "lo",
-"start": 21.267,
-"end": 21.387,
+"text": "era",
+"start": 24.454,
+"end": 24.694,
 "speaker": "H"
 },
 {
-"text": "hemos",
-"start": 21.387,
-"end": 21.627,
+"text": "para",
+"start": 24.694,
+"end": 24.934,
 "speaker": "H"
 },
 {
-"text": "comido",
-"start": 21.627,
-"end": 21.887,
+"text": "nosotros.",
+"start": 24.934,
+"end": 25.274,
 "speaker": "H"
 },
 {
-"text": "y",
-"start": 21.887,
-"end": 21.907,
+"text": "nosotros.",
+"start": 25.274,
+"end": 25.394,
 "speaker": "H"
 },
 {
-"text": "más,",
-"start": 21.907,
-"end": 22.107,
+"text": "pulpo,",
+"start": 26.5,
+"end": 28.58,
 "speaker": "H"
+},
+{
+"text": "calamar,",
+"start": 28.66,
+"end": 30.54,
+"speaker": "H"
+},
+{
+"text": "cazón.",
+"start": 30.54,
+"end": 32.96,
+"speaker": "H"
+},
+{
+"text": "¿Ahí",
+"start": 33.16,
+"end": 33.3,
+"speaker": "M"
+},
+{
+"text": "en",
+"start": 33.3,
+"end": 33.42,
+"speaker": "M"
+},
+{
+"text": "Progreso",
+"start": 33.42,
+"end": 33.72,
+"speaker": "M"
+},
+{
+"text": "se",
+"start": 33.72,
+"end": 34.0,
+"speaker": "M"
+},
+{
+"text": "da",
+"start": 34.0,
+"end": 34.12,
+"speaker": "M"
+},
+{
+"text": "el...",
+"start": 34.12,
+"end": 34.52,
+"speaker": "M"
 },
 {
 "text": "o",
-"start": 22.267,
-"end": 22.727,
-"speaker": "H"
+"start": 34.52,
+"end": 35.62,
+"speaker": "M"
 },
 {
-"text": "sea,",
-"start": 22.727,
-"end": 22.847,
-"speaker": "H"
-},
-{
-"text": "nos",
-"start": 22.887,
-"end": 23.147,
-"speaker": "H"
-},
-{
-"text": "alimentaba",
-"start": 23.147,
-"end": 23.767,
-"speaker": "H"
-},
-{
-"text": "a",
-"start": 23.767,
-"end": 23.827,
-"speaker": "H"
-},
-{
-"text": "los",
-"start": 23.827,
-"end": 23.927,
-"speaker": "H"
-},
-{
-"text": "hijos.",
-"start": 23.927,
-"end": 24.167,
-"speaker": "H"
-},
-{
-"text": "Ay,",
-"start": 24.28,
-"end": 24.48,
+"text": "en",
+"start": 35.62,
+"end": 35.92,
 "speaker": "M"
 },
 {
 "text": "qué",
-"start": 24.48,
-"end": 24.58,
+"start": 35.92,
+"end": 36.1,
 "speaker": "M"
 },
 {
-"text": "bueno,",
-"start": 24.58,
-"end": 24.8,
-"speaker": "M"
-},
-{
-"text": "qué",
-"start": 24.92,
-"end": 25.1,
-"speaker": "M"
-},
-{
-"text": "bueno,",
-"start": 25.1,
-"end": 25.3,
-"speaker": "M"
-},
-{
-"text": "por",
-"start": 25.34,
-"end": 25.42,
-"speaker": "M"
-},
-{
-"text": "eso",
-"start": 25.42,
-"end": 25.6,
-"speaker": "M"
-},
-{
-"text": "no",
-"start": 25.6,
-"end": 25.8,
-"speaker": "M"
-},
-{
-"text": "está",
-"start": 25.8,
-"end": 26.36,
-"speaker": "M"
-},
-{
-"text": "tan",
-"start": 26.36,
-"end": 26.9,
-"speaker": "M"
-},
-{
-"text": "enferma",
-"start": 26.9,
-"end": 27.44,
-"speaker": "M"
-},
-{
-"text": "ahorita.",
-"start": 27.44,
-"end": 27.84,
-"speaker": "M"
-},
-{
-"text": "Ni",
-"start": 27.947,
-"end": 28.127,
-"speaker": "H"
-},
-{
-"text": "ellos",
-"start": 28.127,
-"end": 28.407,
-"speaker": "H"
-},
-{
-"text": "fueron",
-"start": 28.407,
-"end": 28.687,
-"speaker": "H"
-},
-{
-"text": "diabéticos.",
-"start": 28.687,
-"end": 29.467,
-"speaker": "H"
-},
-{
-"text": "Ay,",
-"start": 29.6,
-"end": 29.76,
-"speaker": "M"
-},
-{
-"text": "qué",
-"start": 29.76,
-"end": 29.84,
-"speaker": "M"
-},
-{
-"text": "bueno,",
-"start": 29.84,
-"end": 30.06,
-"speaker": "M"
-},
-{
-"text": "bendito",
-"start": 30.18,
-"end": 30.54,
-"speaker": "M"
-},
-{
-"text": "Dios.",
-"start": 30.54,
-"end": 30.76,
-"speaker": "M"
-},
-{
-"text": "Bueno,",
-"start": 30.893,
-"end": 31.453,
+"text": "puerto",
+"start": 36.1,
+"end": 36.4,
 "speaker": "M"
 },
 {
 "text": "me",
-"start": 31.593,
-"end": 31.713,
+"start": 36.4,
+"end": 36.54,
 "speaker": "M"
 },
 {
-"text": "presento,",
-"start": 31.713,
-"end": 32.213,
+"text": "dijo?",
+"start": 36.54,
+"end": 36.72,
 "speaker": "M"
 },
 {
-"text": "yo",
-"start": 32.233,
-"end": 32.393,
+"text": "Chicxulub",
+"start": 36.98,
+"end": 37.38,
+"speaker": "H"
+},
+{
+"text": "puerto.",
+"start": 37.38,
+"end": 37.74,
+"speaker": "H"
+},
+{
+"text": "Ah,",
+"start": 37.9,
+"end": 37.96,
 "speaker": "M"
 },
 {
-"text": "soy",
-"start": 32.393,
-"end": 32.633,
+"text": "Chicxulub",
+"start": 38.04,
+"end": 38.42,
 "speaker": "M"
 },
 {
-"text": "Valeria,",
-"start": 32.633,
-"end": 33.053,
+"text": "pegado",
+"start": 38.54,
+"end": 38.96,
 "speaker": "M"
 },
 {
-"text": "estoy",
-"start": 33.133,
-"end": 33.813,
+"text": "con",
+"start": 38.96,
+"end": 39.1,
 "speaker": "M"
 },
 {
-"text": "haciendo",
-"start": 34.333,
-"end": 35.193,
+"text": "Progreso.",
+"start": 39.1,
+"end": 39.52,
 "speaker": "M"
 },
 {
-"text": "como",
-"start": 35.273,
-"end": 35.833,
+"text": "Sí,",
+"start": 39.52,
+"end": 39.66,
 "speaker": "M"
 },
 {
-"text": "videos",
-"start": 35.833,
-"end": 36.213,
+"text": "sí,",
+"start": 39.7,
+"end": 39.8,
 "speaker": "M"
 },
 {
-"text": "para",
-"start": 36.213,
-"end": 36.633,
+"text": "sí.",
+"start": 39.84,
+"end": 39.94,
 "speaker": "M"
 },
 {
-"text": "recolectar",
-"start": 36.633,
-"end": 37.413,
+"text": "¿Y",
+"start": 40.06,
+"end": 40.28,
 "speaker": "M"
 },
 {
-"text": "justamente",
-"start": 37.413,
-"end": 37.753,
+"text": "ahí",
+"start": 40.28,
+"end": 40.38,
 "speaker": "M"
 },
 {
-"text": "ayuda",
-"start": 37.753,
-"end": 38.493,
+"text": "se",
+"start": 40.38,
+"end": 40.5,
 "speaker": "M"
 },
 {
-"text": "para",
-"start": 38.493,
-"end": 38.893,
+"text": "da",
+"start": 40.5,
+"end": 40.68,
 "speaker": "M"
 },
 {
-"text": "personas",
-"start": 39.453,
-"end": 39.993,
+"text": "todo",
+"start": 40.68,
+"end": 41.02,
 "speaker": "M"
 },
 {
-"text": "que",
-"start": 39.993,
-"end": 40.273,
+"text": "eso",
+"start": 41.02,
+"end": 41.44,
 "speaker": "M"
+},
+{
+"text": "que...?",
+"start": 41.44,
+"end": 42.04,
+"speaker": "M"
+},
+{
+"text": "Sí,",
+"start": 42.067,
+"end": 42.38,
+"speaker": "H"
+},
+{
+"text": "pues",
+"start": 42.6,
+"end": 43.44,
+"speaker": "H"
+},
+{
+"text": "mi",
+"start": 43.44,
+"end": 43.58,
+"speaker": "H"
+},
+{
+"text": "papá",
+"start": 43.58,
+"end": 43.96,
+"speaker": "H"
+},
+{
+"text": "conocía",
+"start": 43.96,
+"end": 44.32,
+"speaker": "H"
+},
+{
+"text": "a",
+"start": 44.32,
+"end": 44.52,
+"speaker": "H"
+},
+{
+"text": "la",
+"start": 44.52,
+"end": 44.56,
+"speaker": "H"
+},
+{
+"text": "pescaría,",
+"start": 44.56,
+"end": 45.4,
+"speaker": "H"
 },
 {
 "text": "lo",
-"start": 40.273,
-"end": 40.353,
+"start": 45.46,
+"end": 45.86,
+"speaker": "H"
+},
+{
+"text": "mejor",
+"start": 45.86,
+"end": 46.14,
+"speaker": "H"
+},
+{
+"text": "era",
+"start": 46.14,
+"end": 46.34,
+"speaker": "H"
+},
+{
+"text": "para",
+"start": 46.34,
+"end": 46.54,
+"speaker": "H"
+},
+{
+"text": "sus",
+"start": 46.54,
+"end": 46.72,
+"speaker": "H"
+},
+{
+"text": "hijos,",
+"start": 46.72,
+"end": 47.04,
+"speaker": "H"
+},
+{
+"text": "cuando",
+"start": 47.22,
+"end": 48.2,
+"speaker": "H"
+},
+{
+"text": "traía",
+"start": 48.2,
+"end": 48.56,
+"speaker": "H"
+},
+{
+"text": "un",
+"start": 48.56,
+"end": 48.68,
+"speaker": "H"
+},
+{
+"text": "mero",
+"start": 48.68,
+"end": 48.96,
+"speaker": "H"
+},
+{
+"text": "era",
+"start": 48.96,
+"end": 49.12,
+"speaker": "H"
+},
+{
+"text": "para",
+"start": 49.12,
+"end": 49.34,
+"speaker": "H"
+},
+{
+"text": "sus",
+"start": 49.34,
+"end": 49.5,
+"speaker": "H"
+},
+{
+"text": "hijos,",
+"start": 49.5,
+"end": 49.86,
+"speaker": "H"
+},
+{
+"text": "y",
+"start": 49.98,
+"end": 51.2,
+"speaker": "H"
+},
+{
+"text": "todo",
+"start": 51.22,
+"end": 51.58,
+"speaker": "H"
+},
+{
+"text": "lo",
+"start": 51.58,
+"end": 51.78,
+"speaker": "H"
+},
+{
+"text": "mejor",
+"start": 51.78,
+"end": 52.1,
+"speaker": "H"
+},
+{
+"text": "lo",
+"start": 52.1,
+"end": 52.22,
+"speaker": "H"
+},
+{
+"text": "hemos",
+"start": 52.22,
+"end": 52.46,
+"speaker": "H"
+},
+{
+"text": "comido",
+"start": 52.46,
+"end": 52.72,
+"speaker": "H"
+},
+{
+"text": "y",
+"start": 52.72,
+"end": 52.74,
+"speaker": "H"
+},
+{
+"text": "más,",
+"start": 52.74,
+"end": 52.94,
+"speaker": "H"
+},
+{
+"text": "o",
+"start": 53.1,
+"end": 53.56,
+"speaker": "H"
+},
+{
+"text": "sea,",
+"start": 53.56,
+"end": 53.68,
+"speaker": "H"
+},
+{
+"text": "nos",
+"start": 53.72,
+"end": 53.98,
+"speaker": "H"
+},
+{
+"text": "alimentaba",
+"start": 53.98,
+"end": 54.6,
+"speaker": "H"
+},
+{
+"text": "a",
+"start": 54.6,
+"end": 54.66,
+"speaker": "H"
+},
+{
+"text": "los",
+"start": 54.66,
+"end": 54.76,
+"speaker": "H"
+},
+{
+"text": "hijos.",
+"start": 54.76,
+"end": 55.0,
+"speaker": "H"
+},
+{
+"text": "Ay,",
+"start": 55.18,
+"end": 55.38,
 "speaker": "M"
 },
 {
-"text": "necesitan,",
-"start": 40.353,
-"end": 40.973,
+"text": "qué",
+"start": 55.38,
+"end": 55.48,
 "speaker": "M"
 },
 {
-"text": "¿no?",
-"start": 40.993,
-"end": 41.073,
+"text": "bueno,",
+"start": 55.48,
+"end": 55.7,
 "speaker": "M"
 },
 {
-"text": "Ahorita",
-"start": 41.133,
-"end": 41.373,
+"text": "qué",
+"start": 55.82,
+"end": 56.0,
 "speaker": "M"
 },
 {
-"text": "ya",
-"start": 41.373,
-"end": 41.533,
+"text": "bueno,",
+"start": 56.0,
+"end": 56.2,
 "speaker": "M"
 },
 {
-"text": "trajimos",
-"start": 41.533,
-"end": 41.993,
+"text": "por",
+"start": 56.24,
+"end": 56.32,
 "speaker": "M"
 },
 {
-"text": "productos",
-"start": 42.593,
-"end": 42.893,
+"text": "eso",
+"start": 56.32,
+"end": 56.5,
 "speaker": "M"
 },
 {
-"text": "de",
-"start": 42.893,
-"end": 43.253,
+"text": "no",
+"start": 56.5,
+"end": 56.7,
 "speaker": "M"
 },
 {
-"text": "limpieza,",
-"start": 43.253,
-"end": 44.033,
+"text": "está",
+"start": 56.7,
+"end": 57.26,
 "speaker": "M"
 },
 {
-"text": "ya",
-"start": 44.053,
-"end": 44.353,
+"text": "tan",
+"start": 57.26,
+"end": 57.8,
 "speaker": "M"
 },
 {
-"text": "trajimos",
-"start": 44.353,
-"end": 44.773,
+"text": "enferma",
+"start": 57.8,
+"end": 58.34,
 "speaker": "M"
 },
 {
-"text": "pañales,",
-"start": 44.773,
-"end": 45.473,
+"text": "ahorita.",
+"start": 58.34,
+"end": 58.74,
+"speaker": "M"
+},
+{
+"text": "Ni",
+"start": 58.98,
+"end": 59.16,
+"speaker": "H"
+},
+{
+"text": "ellos",
+"start": 59.16,
+"end": 59.44,
+"speaker": "H"
+},
+{
+"text": "fueron",
+"start": 59.44,
+"end": 59.72,
+"speaker": "H"
+},
+{
+"text": "diabéticos.",
+"start": 59.72,
+"end": 60.5,
+"speaker": "H"
+},
+{
+"text": "Ay,",
+"start": 60.7,
+"end": 60.86,
+"speaker": "M"
+},
+{
+"text": "qué",
+"start": 60.86,
+"end": 60.94,
+"speaker": "M"
+},
+{
+"text": "bueno,",
+"start": 60.94,
+"end": 61.16,
+"speaker": "M"
+},
+{
+"text": "bendito",
+"start": 61.28,
+"end": 61.64,
+"speaker": "M"
+},
+{
+"text": "Dios.",
+"start": 61.64,
+"end": 61.86,
 "speaker": "M"
 }
 ]

@@ -1,8 +1,11 @@
 """Reel 2 de doña Lina (ref/video4.mp4): su infancia en Chicxulub Puerto, hija de pescador,
-"nadie en su familia es diabético", y el puente a Yolapp con la entrega de ayuda.
+"nadie en su familia es diabético". Cierre con imágenes de la entrega de Yolapp.
 
-Como scripts/lina_cut.py. Novedad: un tramo con 4.º campo "wide" va en plano abierto
-(b-roll de la entrega: bolsas y productos), sin seguir caras ni burbuja.
+Corrección del usuario: "más conectada a la plática". La plática va SEGUIDA y en orden
+(224–293 s del original). Solo se quita "tortuga, huevo de tortuga, huevo de gaviota"
+(especies protegidas). Los tramos contiguos se cortan solo para cambiar el zoom: el audio
+sigue sin saltos (sin fundidos donde no hay corte real).
+Modos (4.º campo): "wide" = plano abierto sin seguir caras; "mute" = sin la voz del original.
 Uso (desde editor/): python3 scripts/lina2_cut.py
 Escribe public/lina2/edit.mp4 y src/lina2/edit.json.
 """
@@ -13,21 +16,29 @@ from faster_whisper.vad import get_speech_timestamps, VadOptions
 SRC = "ref/video4.mp4"
 # Corrección del usuario (borrador 2): "que termine bien las frases". Solo se quitan
 # pausas de más de 0,7 s, se dejan 0,25 s de aire y cada tramo es una idea completa.
-MIN_SIL = 0.7
-AIR = 0.25
+MIN_SIL = 1.0  # sin uso: en este reel no se quitan pausas (ver bucle de tramos)
+AIR = 0.35
 # (inicio, fin, hablante) en el orden del reel. M = entrevistadora, H = don Álvaro
 SEGMENTS = [
-    (227.10, 229.40, "H"),  # "Ninguno de nosotros somos diabéticos."
-    (229.36, 230.74, "M"),  # "Ay, qué bueno, qué bueno."
-    (230.70, 236.95, "H"),  # "Ninguno, porque nosotros como vivimos aquí en el puerto de Chicxulub Puerto,"
-    (242.00, 247.32, "H"),  # "pues comíamos mucho pescado, mi papá era pescador,"
-    (276.90, 286.56, "H"),  # "lo mejor era para sus hijos, cuando traía un mero era para sus hijos… nos alimentaba a los hijos."
-    (286.62, 290.30, "M"),  # "Ay, qué bueno, qué bueno, por eso no está tan enferma ahorita."
-    (290.42, 292.06, "H"),  # "Ni ellos fueron diabéticos."
-    (292.14, 293.42, "M"),  # "Ay, qué bueno, bendito Dios."
-    (8.70, 13.10, "M"),  # "Bueno, me presento, yo soy Valeria, estoy pues haciendo"
-    (14.90, 20.78, "M", "wide"),  # "como videos para recolectar justamente ayuda para personas que lo necesitan, ¿no?" (b-roll entrega)
-    (20.78, 25.18, "M", "wide"),  # "Ahorita ya trajimos productos de limpieza, ya trajimos pañales," (b-roll entrega)
+    (225.28, 229.38, "H"),  # "Lo que sí, todos nosotros, ninguno de nosotros somos diabéticos."
+    (229.38, 230.74, "M"),  # "Ay, qué bueno, qué bueno."
+    (230.74, 236.92, "H"),  # "Ninguno, porque nosotros como vivimos aquí en el puerto de Chicxulub Puerto,"
+    (236.92, 242.04, "H"),  # "pero ya estábamos aquí viviendo, se vendió la casa,"
+    (242.04, 246.14, "H"),  # "pues comíamos mucho pescado,"
+    (246.14, 251.70, "H"),  # "mi papá era pescador, todo lo mejor era para nosotros."
+    #  (251.70–257.95 fuera: "Y ya comí tortuga, huevo de tortuga, huevo de gaviota,")
+    (257.95, 264.60, "H"),  # "pulpo, calamar, cazón."
+    (264.60, 268.34, "M"),  # "¿Ahí en Progreso se da el… o en qué puerto me dijo?"
+    (268.34, 269.34, "H"),  # "Chicxulub Puerto."
+    (269.34, 271.50, "M"),  # "Ah, Chicxulub, pegado con Progreso." "Sí, sí, sí."
+    (271.50, 273.56, "M"),  # "¿Y ahí se da todo eso que…?"
+    (273.56, 278.60, "H"),  # "Sí, pues mi papá conocía la pesca, lo mejor era para sus hijos,"
+    (278.60, 282.70, "H"),  # "cuando traía un mero era para sus hijos,"
+    (282.70, 286.60, "H"),  # "y todo lo mejor lo hemos comido y más, o sea, nos alimentaba a los hijos."
+    (286.60, 290.38, "M"),  # "Ay, qué bueno, qué bueno, por eso no está tan enferma ahorita."
+    (290.38, 292.10, "H"),  # "Ni ellos fueron diabéticos."
+    (292.10, 293.50, "M"),  # "Ay, qué bueno, bendito Dios."
+    (17.20, 21.70, "B", "wide", "mute"),  # cierre: la entrega de Yolapp (bolsas y productos), solo música
 ]
 
 pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "work/al4/enh.wav", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
@@ -36,6 +47,9 @@ x = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
 
 pieces = []
 for si, (a, b, spk, *mode) in enumerate(SEGMENTS):
+    if True:  # plática seguida: se usa entera (el VAD confundía su voz baja con silencio)
+        pieces.append((a, b, spk, si))
+        continue
     seg = x[int(a * 16000):int(b * 16000)]
     ts = get_speech_timestamps(seg, VadOptions(threshold=0.5, min_silence_duration_ms=int(MIN_SIL * 1000), speech_pad_ms=0, min_speech_duration_ms=100))
     sp = [(a + t["start"] / 16000, a + t["end"] / 16000) for t in ts]
@@ -91,7 +105,7 @@ for (a, b, spk, si) in pieces:
     ts_ = np.arange(a, b, 0.1)
     m_cover = sum(1 for t in ts_ if face_at(t, "M")) / max(1, len(ts_))
     spans.append({"start": round(acc, 3), "end": round(acc + b - a, 3), "src": a, "speaker": spk, "seg": si, "mCover": round(m_cover, 2),
-                  "wide": len(SEGMENTS[si]) > 3 and SEGMENTS[si][3] == "wide"})
+                  "wide": "wide" in SEGMENTS[si][3:], "mute": "mute" in SEGMENTS[si][3:]})
     for who in ("M", "H"):
         pts = [(acc + t - a, *p) for t in np.arange(a, b, 0.1) if (p := face_at(t, who))]
         if pts:
@@ -109,13 +123,24 @@ json.dump({"duration": round(acc, 3), "cuts": cuts, "spans": spans, "trackM": tr
 tmp = "work/al4/pieces2"
 os.makedirs(tmp, exist_ok=True)
 lst = []
-for i, (a, b, _, _) in enumerate(pieces):
+for i, (a, b, _, si) in enumerate(pieces):
     d = b - a
     out = f"{tmp}/p{i:02d}.mp4"
+    # fundido solo donde hay corte real (no entre tramos contiguos: ahí el audio sigue igual)
+    cont_in = i > 0 and abs(pieces[i - 1][1] - a) < 0.02
+    cont_out = i + 1 < len(pieces) and abs(pieces[i + 1][0] - b) < 0.02
+    af = []
+    if not cont_in:
+        af.append("afade=t=in:d=0.03")
+    if not cont_out:
+        af.append(f"afade=t=out:st={d - 0.03:.3f}:d=0.03")
+    if "mute" in SEGMENTS[si][3:]:
+        af = ["volume=0"]
+    af += ["aformat=channel_layouts=stereo", "aresample=48000"]
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", SRC, "-ss", f"{a:.3f}", "-i", "work/al4/enh.wav", "-t", f"{d:.3f}",
                     "-map", "0:v:0", "-map", "1:a:0",
                     "-vf", "fps=30,scale=1080:1920:flags=lanczos,unsharp=5:5:0.6:5:5:0.0,setsar=1",
-                    "-af", f"afade=t=in:d=0.03,afade=t=out:st={d - 0.03:.3f}:d=0.03,aformat=channel_layouts=stereo,aresample=48000",
+                    "-af", ",".join(af),
                     "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-c:a", "pcm_s16le", out], check=True)
     lst.append(f"file '{os.path.abspath(out)}'")
 open(f"{tmp}/list.txt", "w").write("\n".join(lst))

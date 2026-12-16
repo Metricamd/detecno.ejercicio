@@ -1,7 +1,8 @@
-// Reel 2 de doña Lina para Yolapp (ref/video4.mp4): infancia en Chicxulub Puerto, hija de
-// pescador, "nadie en su familia es diabético", y el puente a Yolapp con la entrega de ayuda.
-// Corte y voz realzada: scripts/lina2_cut.py → public/lina2/edit.mp4.
-// Mismo estilo aprobado. Los tramos "wide" van en plano abierto (b-roll de la entrega).
+// Reel 2 de doña Lina para Yolapp (ref/video4.mp4): la plática seguida sobre su infancia en
+// Chicxulub Puerto (hija de pescador, "nadie en su familia es diabético") y cierre con las
+// imágenes de la entrega de Yolapp. Corte: scripts/lina2_cut.py → public/lina2/edit.mp4.
+// Corrección del usuario: "más conectada a la plática" → plática entera y en orden, sin
+// diálogo de otros momentos. Sin burbuja: en esta parte no se le ve la cara a Valeria.
 import { loadFont } from "@remotion/fonts";
 import React from "react";
 import { AbsoluteFill, Audio, Img, interpolate, OffthreadVideo, Sequence, spring, staticFile, useCurrentFrame } from "remotion";
@@ -63,7 +64,7 @@ const Footage: React.FC = () => (
 );
 
 // Palabras clave que dan un golpe de zoom (s del reel)
-const BUMPS = [1.56, 8.28, 13.91, 17.85, 26.9, 28.69, 37.75];
+const BUMPS = [3.39, 10.71, 21.41, 26.5, 48.68, 57.8, 59.72];
 
 const BUBBLE = { cx: 540, cy: 490, d: 580 };
 
@@ -75,9 +76,7 @@ const Camera: React.FC = () => {
   const hIndex = SPANS.slice(0, k + 1).filter((s) => s.speaker === "H").length;
   // Las intervenciones cortas de ella (< 1,5 s: "¿Cuántos años tiene usted?", "¡Órale!",
   // "Qué bueno") y las que no se le ve la cara (de espaldas) se quedan en doña Lina.
-  // Burbuja solo cuando Valeria se presenta (tramo 8): en sus reacciones de 286–293 s
-  // del original se le ve el brazo con el micrófono, no la cara.
-  const isM = !span.wide && span.seg === 8 && span.speaker === "M" && span.mCover >= 0.6;
+  const isM = false; // sin burbuja en este reel (ver cabecera)
   const alv = faceAt(TRACK_H, t);
 
   // Plano principal: siempre don Álvaro. Habla él → close-up alterno (cara = 26 % / 21 % del alto).
@@ -172,6 +171,7 @@ const Captions: React.FC = () => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
   if (t >= edit.duration) return null;
+  if (SPANS.some((sp) => sp.speaker === "B" && t >= sp.start)) return null; // sin subtítulos sobre el b-roll final
   const idx = PAGES.findIndex((p, i) => t >= p[0].start - 0.05 && (i + 1 >= PAGES.length || t < PAGES[i + 1][0].start - 0.05));
   if (idx < 0) return null;
   const page = PAGES[idx];
@@ -225,16 +225,16 @@ const Captions: React.FC = () => {
 /* 3. Emojis que aparecen con la palabra                               */
 /* ------------------------------------------------------------------ */
 const EMOJIS: { e: string; at: number; x: number; y: number; size: number; rot: number }[] = [
-  { e: "🙅", at: 1.56, x: 870, y: 330, size: 170, rot: 8 },
-  { e: "🌊", at: 8.28, x: 40, y: 330, size: 180, rot: -8 },
-  { e: "🐟", at: 12.89, x: 870, y: 330, size: 180, rot: 8 },
-  { e: "🎣", at: 13.91, x: 40, y: 330, size: 180, rot: -8 },
-  { e: "🐠", at: 17.85, x: 870, y: 330, size: 170, rot: 8 },
-  { e: "😋", at: 21.63, x: 40, y: 330, size: 180, rot: -6 },
-  { e: "💪", at: 26.9, x: 870, y: 330, size: 180, rot: 6 },
-  { e: "🙏", at: 30.18, x: 40, y: 330, size: 170, rot: -8 },
-  { e: "🤝", at: 37.75, x: 870, y: 330, size: 180, rot: 6 },
-  { e: "🧽", at: 43.25, x: 40, y: 330, size: 170, rot: -8 },
+  { e: "🙅", at: 3.39, x: 870, y: 330, size: 170, rot: 8 },
+  { e: "🌊", at: 10.71, x: 40, y: 330, size: 180, rot: -8 },
+  { e: "🐟", at: 20.39, x: 870, y: 330, size: 180, rot: 8 },
+  { e: "🎣", at: 21.41, x: 40, y: 330, size: 180, rot: -8 },
+  { e: "🐙", at: 26.5, x: 870, y: 330, size: 180, rot: 8 },
+  { e: "🦑", at: 28.66, x: 40, y: 330, size: 180, rot: -8 },
+  { e: "🐠", at: 48.68, x: 870, y: 330, size: 170, rot: 8 },
+  { e: "😋", at: 52.46, x: 40, y: 330, size: 180, rot: -6 },
+  { e: "💪", at: 57.8, x: 870, y: 330, size: 180, rot: 6 },
+  { e: "🙏", at: 61.28, x: 40, y: 330, size: 170, rot: -8 },
 ];
 // En planos abiertos Álvaro está arriba a la derecha: los emojis van a la izquierda.
 const EMOJI_LIFE = 1.4;
@@ -380,10 +380,9 @@ const Pill: React.FC<{ text: string; bg?: string; color?: string; top?: number; 
 };
 // Rótulos que se suman a lo que se dice (s del reel)
 const PILLS: { text: string; from: number; to: number; bg: string; color?: string; top?: number; size?: number }[] = [
-  { text: "📍 Chicxulub Puerto 🌊", from: 8.28, to: 11.4, bg: "#fff" },
-  { text: "Hija de pescador 🎣", from: 13.91, to: 19.1, bg: "#fff" },
-  { text: "Valeria · Yolapp 💛", from: 32.2, to: 35.2, bg: `linear-gradient(90deg, ${Y_PINK}, ${Y_PURPLE})`, color: "#fff", top: 860 },
-  { text: "Lo que ya le llevamos con Yolapp 🛍️💛", from: 41.1, to: edit.duration, bg: YELLOW, size: 46 },
+  { text: "📍 Chicxulub Puerto 🌊", from: 10.71, to: 15.4, bg: "#fff" },
+  { text: "Hija de pescador 🎣", from: 21.41, to: 26.4, bg: "#fff" },
+  { text: "Hoy le llevamos ayuda con Yolapp 🛍️💛", from: 62.0, to: edit.duration, bg: YELLOW, size: 46 },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -452,7 +451,7 @@ export const Lina2Reel: React.FC = () => {
       <Sequence durationInFrames={f(3.1)}>
         <Hook />
       </Sequence>
-      <Sequence from={f(3.67)} durationInFrames={f(7.0 - 3.67)}>
+      <Sequence from={f(5.47)} durationInFrames={f(9.0 - 5.47)}>
         <NameTag />
       </Sequence>
       {PILLS.map((p) => (
@@ -462,7 +461,7 @@ export const Lina2Reel: React.FC = () => {
       ))}
       <Captions />
       <Emojis />
-      <Sequence from={f(24.28)} durationInFrames={f(2.6)}>
+      <Sequence from={f(55.18)} durationInFrames={f(2.6)}>
         <HeartsUp />
       </Sequence>
       <Sequence durationInFrames={voiceEnd}>
