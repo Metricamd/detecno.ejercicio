@@ -27,6 +27,7 @@ import { ALVARO_DURATION, AlvaroReel } from "./alvaro/Reel";
 import { ALVARO2_DURATION, Alvaro2Reel } from "./alvaro2/Reel";
 import { ALVARO3_DURATION, Alvaro3Reel } from "./alvaro3/Reel";
 import { LINA_DURATION, LinaReel } from "./lina/Reel";
+import { LINA2_DURATION, Lina2Reel } from "./lina2/Reel";
 import { CUENTA_DURATION, CuentaReel } from "./cuenta/Reel";
 import { FispalReel, REEL_DURATION } from "./fispal/Reel";
 import { BUSCAR_DURATION, BuscarReel } from "./buscar/Reel";
@@ -195,6 +196,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Alvaro2Reel" component={Alvaro2Reel} durationInFrames={ALVARO2_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="Alvaro3Reel" component={Alvaro3Reel} durationInFrames={ALVARO3_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="LinaReel" component={LinaReel} durationInFrames={LINA_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="Lina2Reel" component={Lina2Reel} durationInFrames={LINA2_DURATION} fps={30} width={1080} height={1920} />
     </>
   );
 };
