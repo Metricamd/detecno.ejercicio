@@ -792,15 +792,15 @@
 "speaker": "F"
 },
 {
-"text": "tú",
-"start": 38.889,
-"end": 39.245,
-"speaker": "F"
-},
-{
 "text": "Si",
 "start": 38.978,
 "end": 39.378,
+"speaker": "F"
+},
+{
+"text": "tú",
+"start": 39.178,
+"end": 39.578,
 "speaker": "F"
 },
 {
