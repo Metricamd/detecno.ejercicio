@@ -126,3 +126,10 @@ Valores en px convertidos a lienzo **1080×1920** (factor ×1,875). `[SUPOSICION
 - **Música dinámica:** pop alegre de 124 BPM al **0,24** bajo la voz y al 0,5 en el cierre.
 - **Efectos de sonido por evento:** boom en reacciones o memes (con golpe de zoom y temblor), ka-ching en dinero o comisiones, subidón + destello antes y al revelar un gráfico clave, notificación en mensajes de chat, deslizamiento en cada cambio de quien habla, ding en cada paso marcado y pop en emojis.
 - **Mockups:** aparecen justo cuando se menciona lo que muestran; mientras están en pantalla, la cámara abre el plano y los subtítulos bajan a y ≈ 1690. En capturas reales de la app no se muestran causas ni caras de terceros.
+
+### Versión para reel de Instagram (pedido del usuario, 2026-12-22)
+- **Velocidad 1.2×** con `atempo` (misma voz, más rápida) y `setpts` en el vídeo.
+- **Sin silencios:** pausas de más de 0,35 s → ~0,2 s. Los cortes de frase se hacen en el silencio real entre palabras (se mira la energía del audio), nunca en el tiempo de fin de palabra de Whisper.
+- **Mensaje de reel:** solo frases completas en orden (qué vimos → qué necesitan → qué haremos en Yolapp → cómo ayudar). Se pueden unir dos frases suyas que digan lo mismo si la unión suena natural (p. ej., «vamos a crear una causa en Yolapp a nombre de los abuelitos» + «para hacerles una tipo posada»). Duración ≈ 75–80 s.
+- **Solo una persona en pantalla:** encuadre cerrado (1,6–1,85×) siguiendo su cara; el seguimiento descarta caras del lado del acompañante.
+- **Sin repeticiones ni ruidos:** se quitan las frases dichas dos veces (se queda la buena) y los ruidos como sorbidos o carraspeos (pedido del usuario en el reel «Yolapp sí cumple»).
