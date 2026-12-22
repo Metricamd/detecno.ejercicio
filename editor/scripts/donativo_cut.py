@@ -2,7 +2,8 @@
 David, que compartió su causa en redes. Petición del usuario: quitar donde se equivoca, que
 la edición se sienta fluida, y acelerar a 1.2×.
 
-Tramos = lo que dice bien, en orden. Errores quitados: "y que justo está recuperando…",
+Tramos = lo que dice bien, en orden. Errores quitados: "y que justo está recuperando…", el "estuvo" repetido, "para poder generar más
+donativos" (repetía "más donativos") con el sorbido de después,
 "y aparte…" (primer intento), "donde le deposito", y la segunda versión de "si tú también
 subiste tu causa". Pausas de más de 0,6 s dentro de un tramo → ~0,36 s. Luego todo a 1.2×
 (atempo: misma voz, más rápida).
@@ -19,7 +20,11 @@ KEEP = [
     (0.00, 8.66),  # "Oigan, el otro día estaba en Yolapp… un señor que se llama David que se quemó una pierna"
     (11.35, 21.48),  # "que justo está recaudando fondos para poder hacer sus curaciones"
     (26.22, 52.00),  # "y aparte su rehabilitación… y aquí te enseño la prueba"
-    (54.65, 74.42),  # "donde le hago una donación de 500 pesos… para poder generar más donativos. Si tú estás en la misma situación y ya subiste tu causa,"
+    (54.65, 59.95),  # "donde le hago una donación de 500 pesos porque se movilizó muchísimo y"
+    #  (59.95–62.25 fuera: primer "estuvo…" repetido — corrección del usuario)
+    (62.25, 65.94),  # "estuvo compartiendo su link en todas sus plataformas, en sus redes sociales."
+    #  (65.94–70.62 fuera: "para poder generar más donativos" + sorbido + "más donativos" otra vez — corrección del usuario)
+    (70.62, 74.42),  # "Si tú estás en la misma situación y ya subiste tu causa,"
     (80.22, 91.60),  # "¿qué esperas? Tú, como David, comparte tu link… Esto es para que veas que Yolapp sí cumple."
 ]
 AIR = 0.18

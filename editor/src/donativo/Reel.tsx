@@ -51,8 +51,8 @@ const G = {
   david: { from: at(5.38), to: at(31.5) + 1.2 }, // la causa de David
   trato: { from: at(40.44), to: at(50.0) }, // "si llegaba a recaudar más donativos… le iba a ayudar con un apoyo extra"
   prueba: { from: at(50.44), to: at(62.6) }, // "aquí te enseño la prueba… donación de 500 pesos… se movilizó muchísimo"
-  redes: { from: at(62.82), to: at(67.9) }, // "compartiendo su link en todas sus plataformas, en sus redes sociales"
-  cta: { from: at(69.86), to: at(86.9) }, // "si ya subiste tu causa, ¿qué esperas? comparte tu link… se incrementan día con día"
+  redes: { from: at(62.82), to: at(65.9) + 0.3 }, // "compartiendo su link en todas sus plataformas, en sus redes sociales"
+  cta: { from: at(70.7), to: at(86.9) }, // "si ya subiste tu causa, ¿qué esperas? comparte tu link… se incrementan día con día"
   cumple: { from: at(88.65), to: edit.duration }, // "Yolapp sí cumple"
 };
 const GRAPHICS = Object.values(G);

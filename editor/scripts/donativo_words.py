@@ -18,7 +18,7 @@ for sp in E["spans"]:
                 continue
             out.append({"text": t, "start": round(sp["start"] + max(0, s - a) / SP, 3), "end": round(sp["start"] + (min(e, b) - a) / SP, 3), "speaker": "F"})
 # Palabras que Whisper sitúa justo antes del inicio real (en el audio sí están): (texto, tiempo real en el original)
-EXTRA = [("hacer", 20.12)]
+EXTRA = [("hacer", 20.12), ("estuvo", 62.33), ("Si", 70.74)]
 for t, src in EXTRA:
     for sp in E["spans"]:
         if sp["src"] <= src < sp["src"] + (sp["end"] - sp["start"]) * SP:

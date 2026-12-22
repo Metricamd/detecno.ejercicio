@@ -716,343 +716,313 @@
 {
 "text": "y",
 "start": 35.338,
-"end": 35.972,
+"end": 35.833,
 "speaker": "F"
 },
 {
 "text": "estuvo",
-"start": 35.972,
-"end": 36.917,
+"start": 35.886,
+"end": 36.286,
 "speaker": "F"
 },
 {
 "text": "compartiendo",
-"start": 37.406,
-"end": 37.939,
+"start": 36.294,
+"end": 36.827,
 "speaker": "F"
 },
 {
 "text": "su",
-"start": 37.939,
-"end": 38.073,
+"start": 36.827,
+"end": 36.961,
 "speaker": "F"
 },
 {
 "text": "link",
-"start": 38.073,
-"end": 38.256,
+"start": 36.961,
+"end": 37.144,
 "speaker": "F"
 },
 {
 "text": "en",
-"start": 38.256,
-"end": 38.489,
+"start": 37.144,
+"end": 37.377,
 "speaker": "F"
 },
 {
 "text": "todas",
-"start": 38.489,
-"end": 38.639,
+"start": 37.377,
+"end": 37.527,
 "speaker": "F"
 },
 {
 "text": "sus",
-"start": 38.639,
-"end": 38.773,
+"start": 37.527,
+"end": 37.661,
 "speaker": "F"
 },
 {
 "text": "plataformas,",
-"start": 38.773,
-"end": 39.389,
+"start": 37.661,
+"end": 38.277,
 "speaker": "F"
 },
 {
 "text": "en",
-"start": 39.389,
-"end": 39.523,
+"start": 38.277,
+"end": 38.411,
 "speaker": "F"
 },
 {
 "text": "sus",
-"start": 39.523,
-"end": 39.623,
+"start": 38.411,
+"end": 38.511,
 "speaker": "F"
 },
 {
 "text": "redes",
-"start": 39.623,
-"end": 39.773,
+"start": 38.511,
+"end": 38.661,
 "speaker": "F"
 },
 {
 "text": "sociales",
-"start": 39.773,
-"end": 40.023,
-"speaker": "F"
-},
-{
-"text": "para",
-"start": 40.023,
-"end": 40.573,
-"speaker": "F"
-},
-{
-"text": "poder",
-"start": 40.573,
-"end": 40.856,
-"speaker": "F"
-},
-{
-"text": "generar",
-"start": 40.856,
-"end": 41.206,
-"speaker": "F"
-},
-{
-"text": "más",
-"start": 41.206,
-"end": 41.356,
-"speaker": "F"
-},
-{
-"text": "donativos.",
-"start": 41.356,
-"end": 41.689,
-"speaker": "F"
-},
-{
-"text": "Si",
-"start": 42.689,
-"end": 43.189,
+"start": 38.661,
+"end": 38.889,
 "speaker": "F"
 },
 {
 "text": "tú",
-"start": 43.189,
-"end": 43.689,
+"start": 38.889,
+"end": 39.245,
+"speaker": "F"
+},
+{
+"text": "Si",
+"start": 38.978,
+"end": 39.378,
 "speaker": "F"
 },
 {
 "text": "estás",
-"start": 43.689,
-"end": 44.122,
+"start": 39.245,
+"end": 39.678,
 "speaker": "F"
 },
 {
 "text": "en",
-"start": 44.122,
-"end": 44.372,
+"start": 39.678,
+"end": 39.928,
 "speaker": "F"
 },
 {
 "text": "la",
-"start": 44.372,
-"end": 44.455,
+"start": 39.928,
+"end": 40.011,
 "speaker": "F"
 },
 {
 "text": "misma",
-"start": 44.455,
-"end": 44.639,
+"start": 40.011,
+"end": 40.195,
 "speaker": "F"
 },
 {
 "text": "situación",
-"start": 44.639,
-"end": 44.889,
+"start": 40.195,
+"end": 40.445,
 "speaker": "F"
 },
 {
 "text": "y",
-"start": 44.889,
-"end": 45.239,
+"start": 40.445,
+"end": 40.795,
 "speaker": "F"
 },
 {
 "text": "ya",
-"start": 45.239,
-"end": 45.439,
+"start": 40.795,
+"end": 40.995,
 "speaker": "F"
 },
 {
 "text": "subiste",
-"start": 45.439,
-"end": 45.805,
+"start": 40.995,
+"end": 41.361,
 "speaker": "F"
 },
 {
 "text": "tu",
-"start": 45.805,
-"end": 46.005,
+"start": 41.361,
+"end": 41.561,
 "speaker": "F"
 },
 {
 "text": "causa,",
-"start": 46.005,
-"end": 46.255,
+"start": 41.561,
+"end": 41.811,
 "speaker": "F"
 },
 {
 "text": "¿qué",
-"start": 46.5,
-"end": 46.622,
+"start": 42.056,
+"end": 42.178,
 "speaker": "F"
 },
 {
 "text": "esperas?",
-"start": 46.622,
-"end": 47.089,
+"start": 42.178,
+"end": 42.645,
 "speaker": "F"
 },
 {
 "text": "Tú",
-"start": 47.089,
-"end": 47.422,
+"start": 42.645,
+"end": 42.978,
 "speaker": "F"
 },
 {
 "text": "como",
-"start": 47.422,
-"end": 47.556,
+"start": 42.978,
+"end": 43.112,
 "speaker": "F"
 },
 {
 "text": "David,",
-"start": 47.556,
-"end": 47.772,
+"start": 43.112,
+"end": 43.328,
 "speaker": "F"
 },
 {
 "text": "comparte",
-"start": 47.939,
-"end": 48.406,
+"start": 43.495,
+"end": 43.962,
 "speaker": "F"
 },
 {
 "text": "tu",
-"start": 48.406,
-"end": 48.506,
+"start": 43.962,
+"end": 44.062,
 "speaker": "F"
 },
 {
 "text": "link",
-"start": 48.506,
-"end": 48.656,
+"start": 44.062,
+"end": 44.212,
 "speaker": "F"
 },
 {
 "text": "y",
-"start": 48.656,
-"end": 48.806,
+"start": 44.212,
+"end": 44.362,
 "speaker": "F"
 },
 {
 "text": "verás",
-"start": 48.806,
-"end": 49.106,
+"start": 44.362,
+"end": 44.662,
 "speaker": "F"
 },
 {
 "text": "cómo",
-"start": 49.106,
-"end": 49.372,
+"start": 44.662,
+"end": 44.928,
 "speaker": "F"
 },
 {
 "text": "tus",
-"start": 49.372,
-"end": 49.606,
+"start": 44.928,
+"end": 45.162,
 "speaker": "F"
 },
 {
 "text": "donaciones",
-"start": 49.606,
-"end": 50.422,
+"start": 45.162,
+"end": 45.978,
 "speaker": "F"
 },
 {
 "text": "se",
-"start": 50.422,
-"end": 50.922,
+"start": 45.978,
+"end": 46.478,
 "speaker": "F"
 },
 {
 "text": "incrementan",
-"start": 50.922,
-"end": 51.456,
+"start": 46.478,
+"end": 47.012,
 "speaker": "F"
 },
 {
 "text": "día",
-"start": 51.456,
-"end": 51.622,
+"start": 47.012,
+"end": 47.178,
 "speaker": "F"
 },
 {
 "text": "con",
-"start": 51.622,
-"end": 51.822,
+"start": 47.178,
+"end": 47.378,
 "speaker": "F"
 },
 {
 "text": "día.",
-"start": 51.822,
-"end": 52.006,
+"start": 47.378,
+"end": 47.562,
 "speaker": "F"
 },
 {
 "text": "Esto",
-"start": 52.361,
-"end": 52.661,
+"start": 47.917,
+"end": 48.217,
 "speaker": "F"
 },
 {
 "text": "es",
-"start": 52.661,
-"end": 52.811,
+"start": 48.217,
+"end": 48.367,
 "speaker": "F"
 },
 {
 "text": "para",
-"start": 52.811,
-"end": 52.978,
+"start": 48.367,
+"end": 48.534,
 "speaker": "F"
 },
 {
 "text": "que",
-"start": 52.978,
-"end": 53.094,
+"start": 48.534,
+"end": 48.65,
 "speaker": "F"
 },
 {
 "text": "veas",
-"start": 53.094,
-"end": 53.461,
+"start": 48.65,
+"end": 49.017,
 "speaker": "F"
 },
 {
 "text": "que",
-"start": 53.461,
-"end": 53.594,
+"start": 49.017,
+"end": 49.15,
 "speaker": "F"
 },
 {
 "text": "Yolapp",
-"start": 53.594,
-"end": 53.894,
+"start": 49.15,
+"end": 49.45,
 "speaker": "F"
 },
 {
 "text": "sí",
-"start": 53.894,
-"end": 54.228,
+"start": 49.45,
+"end": 49.784,
 "speaker": "F"
 },
 {
 "text": "cumple.",
-"start": 54.228,
-"end": 54.578,
+"start": 49.784,
+"end": 50.134,
 "speaker": "F"
 }
 ]
