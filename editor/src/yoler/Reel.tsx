@@ -1,6 +1,7 @@
 // Reel "Modo Yoler" para Yolapp (ref/video5.mp4): sketch en el que ella le explica a él
 // cómo ganar comisiones compartiendo causas de Yolapp.
-// Corte fluido: scripts/yoler_cut.py → public/yoler/edit.mp4 (solo se quitan huecos entre frases).
+// Corte fluido: scripts/yoler_cut.py → public/yoler/edit.mp4 (solo se quitan huecos entre frases;
+// borrador 2: respiros de ~0,35 s y colas de palabra completas). Música dinámica (124 BPM) y más efectos.
 // Petición del usuario: fluido, emojis, memes, subtítulos, música divertida, mockups e
 // ilustraciones de lo que se habla. Estilo TikTok aprobado en los reels anteriores.
 import { loadFont } from "@remotion/fonts";
@@ -540,6 +541,18 @@ const SFX: { src: string; at: number; volume: number }[] = [
   ...PASOS.map((p) => ({ src: "sfx/ding.wav", at: p.at, volume: 0.22 })),
   { src: "sfx/ding.wav", at: at(65.22) + 1.3, volume: 0.3 },
   { src: "sfx/whoosh.wav", at: edit.duration - 0.1, volume: 0.35 },
+  // Borrador 2: más efectos (pedido del usuario)
+  ...SPANS.filter((sp, i) => i > 0 && sp.speaker !== SPANS[i - 1].speaker).map((sp) => ({ src: "sfx/swipe.wav", at: sp.start - 0.08, volume: 0.14 })),
+  { src: "sfx/riser.wav", at: G.modo.from - 0.85, volume: 0.3 },
+  { src: "sfx/sparkle.wav", at: G.modo.from + 0.05, volume: 0.35 },
+  { src: "sfx/sparkle.wav", at: G.phone.from + 1.6, volume: 0.28 },
+  ...CHAT.map((c) => ({ src: "sfx/notif.wav", at: G.share.from + c.at - 2.2, volume: 0.3 })),
+  { src: "sfx/pop.wav", at: G.comision.from, volume: 0.25 },
+  { src: "sfx/pop.wav", at: G.comision.from + 0.9, volume: 0.25 },
+  { src: "sfx/click.wav", at: at(65.22) - 0.1, volume: 0.4 },
+  { src: "sfx/riser.wav", at: G.cta.from - 0.85, volume: 0.25 },
+  { src: "sfx/sparkle.wav", at: G.cta.from + 0.05, volume: 0.35 },
+  { src: "sfx/sparkle.wav", at: edit.duration + 0.3, volume: 0.3 },
 ];
 
 const Window: React.FC<{ g: { from: number; to: number }; children: React.ReactNode }> = ({ g, children }) => (
@@ -594,7 +607,7 @@ export const YolerReel: React.FC = () => {
         <Outro />
       </Sequence>
 
-      <Audio src={staticFile("yoler/music.m4a")} volume={(fr) => interpolate(fr, [0, 10, voiceEnd - 5, voiceEnd + 5, total - 20, total], [0, 0.1, 0.1, 0.25, 0.25, 0], clamp)} />
+      <Audio src={staticFile("yoler/music.m4a")} volume={(fr) => interpolate(fr, [0, 10, voiceEnd - 5, voiceEnd + 5, total - 20, total], [0, 0.24, 0.24, 0.5, 0.5, 0], clamp)} />
       {SFX.filter((s) => s.at >= 0).map((s, i) => (
         <Sequence key={i} from={Math.max(0, f(s.at))}>
           <Audio src={staticFile(s.src)} volume={s.volume} />

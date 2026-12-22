@@ -1,986 +1,998 @@
 [
 {
 "text": "Oye,",
-"start": 0.06,
-"end": 0.54,
+"start": 0.16,
+"end": 0.64,
 "speaker": "F"
 },
 {
 "text": "yo",
-"start": 0.54,
-"end": 0.66,
+"start": 0.64,
+"end": 0.76,
 "speaker": "F"
 },
 {
 "text": "veo",
-"start": 0.66,
-"end": 0.84,
-"speaker": "F"
-},
-{
-"text": "que",
-"start": 0.84,
+"start": 0.76,
 "end": 0.94,
 "speaker": "F"
 },
 {
-"text": "tú",
+"text": "que",
 "start": 0.94,
-"end": 1.06,
+"end": 1.04,
+"speaker": "F"
+},
+{
+"text": "tú",
+"start": 1.04,
+"end": 1.16,
 "speaker": "F"
 },
 {
 "text": "compartes",
-"start": 1.06,
-"end": 1.54,
+"start": 1.16,
+"end": 1.64,
 "speaker": "F"
 },
 {
 "text": "mucho",
-"start": 1.54,
-"end": 1.76,
+"start": 1.64,
+"end": 1.86,
 "speaker": "F"
 },
 {
 "text": "links",
-"start": 1.76,
-"end": 2.1,
+"start": 1.86,
+"end": 2.2,
 "speaker": "F"
 },
 {
 "text": "en",
-"start": 2.1,
-"end": 2.28,
+"start": 2.2,
+"end": 2.38,
 "speaker": "F"
 },
 {
 "text": "WhatsApp.",
-"start": 2.28,
-"end": 2.46,
+"start": 2.38,
+"end": 2.56,
 "speaker": "F"
 },
 {
 "text": "¿Ya",
-"start": 2.72,
-"end": 3.0,
+"start": 2.82,
+"end": 3.1,
 "speaker": "F"
 },
 {
 "text": "activaste",
-"start": 3.0,
-"end": 3.3,
+"start": 3.1,
+"end": 3.4,
 "speaker": "F"
 },
 {
 "text": "tu",
-"start": 3.3,
-"end": 3.44,
+"start": 3.4,
+"end": 3.54,
 "speaker": "F"
 },
 {
 "text": "modo",
-"start": 3.44,
-"end": 3.58,
+"start": 3.54,
+"end": 3.68,
 "speaker": "F"
 },
 {
 "text": "Yoler?",
-"start": 3.58,
-"end": 3.88,
+"start": 3.68,
+"end": 3.98,
 "speaker": "F"
 },
 {
 "text": "¿Mi",
-"start": 4.034,
-"end": 4.474,
+"start": 4.2,
+"end": 4.64,
 "speaker": "M"
 },
 {
 "text": "modo",
-"start": 4.474,
-"end": 4.714,
+"start": 4.64,
+"end": 4.88,
 "speaker": "M"
 },
 {
 "text": "qué?",
-"start": 4.714,
-"end": 4.974,
+"start": 4.88,
+"end": 5.14,
 "speaker": "M"
 },
 {
 "text": "Tu",
-"start": 5.14,
-"end": 5.42,
+"start": 5.44,
+"end": 5.72,
 "speaker": "F"
 },
 {
 "text": "modo",
-"start": 5.42,
-"end": 5.58,
+"start": 5.72,
+"end": 5.88,
 "speaker": "F"
 },
 {
 "text": "Yoler.",
-"start": 5.58,
-"end": 6.12,
+"start": 5.88,
+"end": 6.42,
 "speaker": "F"
 },
 {
 "text": "¿Qué",
-"start": 6.2,
-"end": 6.36,
+"start": 6.5,
+"end": 6.66,
 "speaker": "M"
 },
 {
 "text": "es",
-"start": 6.36,
-"end": 6.48,
+"start": 6.66,
+"end": 6.78,
 "speaker": "M"
 },
 {
 "text": "eso?",
-"start": 6.48,
-"end": 6.64,
+"start": 6.78,
+"end": 6.94,
 "speaker": "M"
 },
 {
 "text": "¿Cómo",
-"start": 6.74,
-"end": 6.96,
-"speaker": "M"
-},
-{
-"text": "se",
-"start": 6.96,
-"end": 7.08,
-"speaker": "M"
-},
-{
-"text": "come?",
-"start": 7.08,
+"start": 7.04,
 "end": 7.26,
 "speaker": "M"
 },
 {
+"text": "se",
+"start": 7.26,
+"end": 7.38,
+"speaker": "M"
+},
+{
+"text": "come?",
+"start": 7.38,
+"end": 7.56,
+"speaker": "M"
+},
+{
 "text": "¿Se",
-"start": 7.467,
-"end": 7.947,
+"start": 8.0,
+"end": 8.48,
 "speaker": "F"
 },
 {
 "text": "come?",
-"start": 7.947,
-"end": 8.187,
+"start": 8.48,
+"end": 8.72,
 "speaker": "F"
 },
 {
 "text": "No,",
-"start": 8.38,
-"end": 8.86,
+"start": 9.247,
+"end": 9.727,
 "speaker": "F"
 },
 {
 "text": "es",
-"start": 9.02,
-"end": 9.34,
+"start": 9.887,
+"end": 10.207,
 "speaker": "F"
 },
 {
 "text": "la",
-"start": 9.34,
-"end": 9.46,
+"start": 10.207,
+"end": 10.327,
 "speaker": "F"
 },
 {
 "text": "nueva",
-"start": 9.46,
-"end": 9.64,
+"start": 10.327,
+"end": 10.507,
 "speaker": "F"
 },
 {
 "text": "forma",
-"start": 9.64,
-"end": 9.9,
+"start": 10.507,
+"end": 10.767,
 "speaker": "F"
 },
 {
 "text": "de",
-"start": 9.9,
-"end": 10.06,
+"start": 10.767,
+"end": 10.927,
 "speaker": "F"
 },
 {
 "text": "recibir",
-"start": 10.06,
-"end": 10.34,
+"start": 10.927,
+"end": 11.207,
 "speaker": "F"
 },
 {
 "text": "comisiones",
-"start": 10.34,
-"end": 10.94,
+"start": 11.207,
+"end": 11.807,
 "speaker": "F"
 },
 {
 "text": "en",
-"start": 10.94,
-"end": 11.04,
+"start": 11.807,
+"end": 11.907,
 "speaker": "F"
 },
 {
 "text": "Yolapp.",
-"start": 11.04,
-"end": 11.28,
+"start": 11.907,
+"end": 12.147,
 "speaker": "F"
 },
 {
 "text": "¿Comisiones?",
-"start": 11.427,
-"end": 11.907,
+"start": 12.727,
+"end": 13.207,
 "speaker": "M"
 },
 {
 "text": "¿Recibir?",
-"start": 12.053,
-"end": 12.533,
+"start": 13.686,
+"end": 14.166,
 "speaker": "M"
 },
 {
 "text": "Cuéntame.",
-"start": 12.673,
-"end": 13.113,
+"start": 14.406,
+"end": 14.846,
 "speaker": "M"
 },
 {
 "text": "Mira,",
-"start": 13.273,
-"end": 13.753,
+"start": 15.34,
+"end": 15.82,
 "speaker": "F"
 },
 {
 "text": "eliges",
-"start": 13.753,
-"end": 14.233,
+"start": 15.82,
+"end": 16.3,
 "speaker": "F"
 },
 {
 "text": "una",
-"start": 14.233,
-"end": 14.393,
+"start": 16.3,
+"end": 16.46,
 "speaker": "F"
 },
 {
 "text": "causa",
-"start": 14.393,
-"end": 14.713,
+"start": 16.46,
+"end": 16.78,
 "speaker": "F"
 },
 {
 "text": "que",
-"start": 14.713,
-"end": 14.993,
+"start": 16.78,
+"end": 17.06,
 "speaker": "F"
 },
 {
 "text": "tenga",
-"start": 14.993,
-"end": 15.193,
+"start": 17.06,
+"end": 17.26,
 "speaker": "F"
 },
 {
 "text": "habilitada",
-"start": 15.193,
-"end": 16.013,
+"start": 17.26,
+"end": 18.08,
 "speaker": "F"
 },
 {
 "text": "la",
-"start": 16.013,
-"end": 16.133,
+"start": 18.08,
+"end": 18.2,
 "speaker": "F"
 },
 {
 "text": "opción",
-"start": 16.133,
-"end": 16.373,
+"start": 18.2,
+"end": 18.44,
 "speaker": "F"
 },
 {
 "text": "de",
-"start": 16.373,
-"end": 16.493,
+"start": 18.44,
+"end": 18.56,
 "speaker": "F"
 },
 {
 "text": "monetizar.",
-"start": 16.493,
-"end": 16.953,
+"start": 18.56,
+"end": 19.02,
 "speaker": "F"
 },
 {
 "text": "Copias",
-"start": 17.1,
-"end": 17.58,
+"start": 19.5,
+"end": 19.98,
 "speaker": "F"
 },
 {
 "text": "el",
-"start": 17.58,
-"end": 17.72,
+"start": 19.98,
+"end": 20.12,
 "speaker": "F"
 },
 {
 "text": "link,",
-"start": 17.72,
-"end": 17.92,
+"start": 20.12,
+"end": 20.32,
 "speaker": "F"
 },
 {
 "text": "lo",
-"start": 18.12,
-"end": 18.32,
+"start": 20.52,
+"end": 20.72,
 "speaker": "F"
 },
 {
 "text": "compartes",
-"start": 18.32,
-"end": 18.9,
+"start": 20.72,
+"end": 21.3,
 "speaker": "F"
 },
 {
 "text": "en",
-"start": 18.9,
-"end": 19.08,
+"start": 21.3,
+"end": 21.48,
 "speaker": "F"
 },
 {
 "text": "tus",
-"start": 19.08,
-"end": 19.26,
+"start": 21.48,
+"end": 21.66,
 "speaker": "F"
 },
 {
 "text": "redes,",
-"start": 19.26,
-"end": 19.52,
+"start": 21.66,
+"end": 21.92,
 "speaker": "F"
 },
 {
 "text": "puede",
-"start": 19.7,
-"end": 19.84,
+"start": 22.1,
+"end": 22.24,
 "speaker": "F"
 },
 {
 "text": "ser",
-"start": 19.84,
-"end": 20.08,
+"start": 22.24,
+"end": 22.48,
 "speaker": "F"
 },
 {
 "text": "con",
-"start": 20.08,
-"end": 20.24,
+"start": 22.48,
+"end": 22.64,
 "speaker": "F"
 },
 {
 "text": "tus",
-"start": 20.24,
-"end": 20.38,
+"start": 22.64,
+"end": 22.78,
 "speaker": "F"
 },
 {
 "text": "amigos,",
-"start": 20.38,
-"end": 20.76,
+"start": 22.78,
+"end": 23.16,
 "speaker": "F"
 },
 {
 "text": "familiares,",
-"start": 20.94,
-"end": 21.64,
+"start": 23.34,
+"end": 24.04,
 "speaker": "F"
 },
 {
 "text": "con",
-"start": 21.7,
-"end": 21.88,
+"start": 24.1,
+"end": 24.28,
 "speaker": "F"
 },
 {
 "text": "quien",
-"start": 21.88,
-"end": 22.12,
+"start": 24.28,
+"end": 24.52,
 "speaker": "F"
 },
 {
 "text": "sea",
-"start": 22.12,
-"end": 22.38,
+"start": 24.52,
+"end": 24.78,
 "speaker": "F"
 },
 {
 "text": "y",
-"start": 22.38,
-"end": 22.66,
+"start": 24.78,
+"end": 25.06,
 "speaker": "F"
 },
 {
 "text": "si",
-"start": 22.66,
-"end": 22.8,
+"start": 25.06,
+"end": 25.2,
 "speaker": "F"
 },
 {
 "text": "ellos",
-"start": 22.8,
-"end": 23.06,
+"start": 25.2,
+"end": 25.46,
 "speaker": "F"
 },
 {
 "text": "donan",
-"start": 23.06,
-"end": 23.58,
+"start": 25.46,
+"end": 25.98,
 "speaker": "F"
 },
 {
 "text": "a",
-"start": 23.58,
-"end": 23.74,
+"start": 25.98,
+"end": 26.14,
 "speaker": "F"
 },
 {
 "text": "partir",
-"start": 23.74,
-"end": 24.06,
+"start": 26.14,
+"end": 26.46,
 "speaker": "F"
 },
 {
 "text": "de",
-"start": 24.06,
-"end": 24.3,
+"start": 26.46,
+"end": 26.7,
 "speaker": "F"
 },
 {
 "text": "tu",
-"start": 24.3,
-"end": 24.44,
+"start": 26.7,
+"end": 26.84,
 "speaker": "F"
 },
 {
 "text": "link,",
-"start": 24.44,
-"end": 24.74,
+"start": 26.84,
+"end": 27.14,
 "speaker": "F"
 },
 {
 "text": "tú",
-"start": 24.92,
-"end": 25.22,
+"start": 27.32,
+"end": 27.62,
 "speaker": "F"
 },
 {
 "text": "te",
-"start": 25.22,
-"end": 25.38,
+"start": 27.62,
+"end": 27.78,
 "speaker": "F"
 },
 {
 "text": "llevas",
-"start": 25.38,
-"end": 25.62,
+"start": 27.78,
+"end": 28.02,
 "speaker": "F"
 },
 {
 "text": "una",
-"start": 25.62,
-"end": 25.78,
+"start": 28.02,
+"end": 28.18,
 "speaker": "F"
 },
 {
 "text": "comisión",
-"start": 25.78,
-"end": 26.34,
+"start": 28.18,
+"end": 28.74,
 "speaker": "F"
 },
 {
 "text": "de",
-"start": 26.34,
-"end": 26.66,
+"start": 28.74,
+"end": 29.06,
 "speaker": "F"
 },
 {
 "text": "lo",
-"start": 26.66,
-"end": 26.78,
+"start": 29.06,
+"end": 29.18,
 "speaker": "F"
 },
 {
 "text": "que",
-"start": 26.78,
-"end": 26.94,
+"start": 29.18,
+"end": 29.34,
 "speaker": "F"
 },
 {
 "text": "ellos",
-"start": 26.94,
-"end": 27.12,
+"start": 29.34,
+"end": 29.52,
 "speaker": "F"
 },
 {
 "text": "donen",
-"start": 27.12,
-"end": 27.5,
+"start": 29.52,
+"end": 29.9,
 "speaker": "F"
 },
 {
 "text": "Recibir",
-"start": 27.614,
-"end": 28.094,
+"start": 30.58,
+"end": 31.06,
 "speaker": "M"
 },
 {
 "text": "comisión,",
-"start": 28.094,
-"end": 28.574,
+"start": 31.06,
+"end": 31.54,
 "speaker": "M"
 },
 {
 "text": "compartir",
-"start": 28.774,
-"end": 29.254,
+"start": 31.74,
+"end": 32.22,
 "speaker": "M"
 },
 {
 "text": "links,",
-"start": 29.254,
-"end": 29.774,
+"start": 32.22,
+"end": 32.74,
 "speaker": "M"
 },
 {
 "text": "¿y",
-"start": 30.114,
-"end": 31.034,
+"start": 33.08,
+"end": 34.0,
 "speaker": "M"
 },
 {
 "text": "eso",
-"start": 31.034,
-"end": 31.214,
+"start": 34.0,
+"end": 34.18,
 "speaker": "M"
 },
 {
 "text": "cómo",
-"start": 31.214,
-"end": 31.454,
+"start": 34.18,
+"end": 34.42,
 "speaker": "M"
 },
 {
 "text": "se",
-"start": 31.454,
-"end": 31.614,
+"start": 34.42,
+"end": 34.58,
 "speaker": "M"
 },
 {
 "text": "hace?",
-"start": 31.614,
-"end": 31.834,
+"start": 34.58,
+"end": 34.8,
 "speaker": "M"
 },
 {
 "text": "Es",
-"start": 31.947,
-"end": 32.427,
+"start": 35.247,
+"end": 35.727,
 "speaker": "F"
 },
 {
 "text": "súper",
-"start": 32.427,
-"end": 32.667,
+"start": 35.727,
+"end": 35.967,
 "speaker": "F"
 },
 {
 "text": "sencillo,",
-"start": 32.667,
-"end": 33.247,
-"speaker": "F"
-},
-{
-"text": "te",
-"start": 33.287,
-"end": 34.347,
-"speaker": "F"
-},
-{
-"text": "metes",
-"start": 34.347,
-"end": 34.667,
-"speaker": "F"
-},
-{
-"text": "a",
-"start": 34.667,
-"end": 34.767,
-"speaker": "F"
-},
-{
-"text": "Yolapp,",
-"start": 34.767,
-"end": 35.167,
-"speaker": "F"
-},
-{
-"text": "te",
-"start": 35.167,
-"end": 35.327,
-"speaker": "F"
-},
-{
-"text": "registras,",
-"start": 35.327,
-"end": 36.027,
-"speaker": "F"
-},
-{
-"text": "activas",
-"start": 36.107,
+"start": 35.967,
 "end": 36.547,
 "speaker": "F"
 },
 {
-"text": "tu",
+"text": "te",
 "start": 36.547,
-"end": 36.647,
+"end": 36.687,
+"speaker": "F"
+},
+{
+"text": "metes",
+"start": 36.687,
+"end": 36.8,
+"speaker": "F"
+},
+{
+"text": "te",
+"start": 36.92,
+"end": 37.98,
+"speaker": "F"
+},
+{
+"text": "metes",
+"start": 37.98,
+"end": 38.3,
+"speaker": "F"
+},
+{
+"text": "a",
+"start": 38.3,
+"end": 38.4,
+"speaker": "F"
+},
+{
+"text": "Yolapp,",
+"start": 38.4,
+"end": 38.8,
+"speaker": "F"
+},
+{
+"text": "te",
+"start": 38.8,
+"end": 38.96,
+"speaker": "F"
+},
+{
+"text": "registras,",
+"start": 38.96,
+"end": 39.66,
+"speaker": "F"
+},
+{
+"text": "activas",
+"start": 39.74,
+"end": 40.18,
+"speaker": "F"
+},
+{
+"text": "tu",
+"start": 40.18,
+"end": 40.28,
 "speaker": "F"
 },
 {
 "text": "modo",
-"start": 36.647,
-"end": 36.787,
+"start": 40.28,
+"end": 40.42,
 "speaker": "F"
 },
 {
 "text": "Yoler",
-"start": 36.787,
-"end": 37.047,
+"start": 40.42,
+"end": 40.68,
 "speaker": "F"
 },
 {
 "text": "y",
-"start": 37.047,
-"end": 37.227,
+"start": 40.68,
+"end": 40.86,
 "speaker": "F"
 },
 {
 "text": "comienzas",
-"start": 37.227,
-"end": 37.567,
+"start": 40.86,
+"end": 41.2,
 "speaker": "F"
 },
 {
 "text": "a",
-"start": 37.567,
-"end": 37.667,
+"start": 41.2,
+"end": 41.3,
 "speaker": "F"
 },
 {
 "text": "compartir",
-"start": 37.667,
-"end": 37.967,
+"start": 41.3,
+"end": 41.6,
 "speaker": "F"
 },
 {
 "text": "la",
-"start": 37.967,
-"end": 38.367,
+"start": 41.6,
+"end": 42.0,
 "speaker": "F"
 },
 {
 "text": "causa",
-"start": 38.367,
-"end": 38.627,
+"start": 42.0,
+"end": 42.26,
 "speaker": "F"
 },
 {
 "text": "que",
-"start": 38.627,
-"end": 38.867,
+"start": 42.26,
+"end": 42.5,
 "speaker": "F"
 },
 {
 "text": "más",
-"start": 38.867,
-"end": 38.987,
+"start": 42.5,
+"end": 42.62,
 "speaker": "F"
 },
 {
 "text": "quieras",
-"start": 38.987,
-"end": 39.447,
+"start": 42.62,
+"end": 43.08,
 "speaker": "F"
 },
 {
 "text": "Ok,",
-"start": 39.447,
-"end": 39.5,
+"start": 43.08,
+"end": 43.133,
 "speaker": "F"
 },
 {
 "text": "Yolapp",
-"start": 40.347,
-"end": 41.247,
+"start": 43.98,
+"end": 44.88,
 "speaker": "M"
 },
 {
 "text": "Compárteme",
-"start": 42.187,
-"end": 42.787,
+"start": 45.82,
+"end": 46.42,
 "speaker": "M"
 },
 {
 "text": "la",
-"start": 42.787,
-"end": 42.927,
+"start": 46.42,
+"end": 46.56,
 "speaker": "M"
 },
 {
 "text": "liga,",
-"start": 42.927,
-"end": 43.227,
+"start": 46.56,
+"end": 46.86,
 "speaker": "M"
 },
 {
 "text": "cómo",
-"start": 43.287,
-"end": 43.547,
+"start": 46.92,
+"end": 47.18,
 "speaker": "M"
 },
 {
 "text": "lo",
-"start": 43.547,
-"end": 43.767,
+"start": 47.18,
+"end": 47.4,
 "speaker": "M"
 },
 {
 "text": "descargo?",
-"start": 43.767,
-"end": 44.247,
+"start": 47.4,
+"end": 47.88,
 "speaker": "M"
 },
 {
 "text": "¿Dónde",
-"start": 44.247,
-"end": 44.707,
+"start": 47.88,
+"end": 48.34,
 "speaker": "M"
 },
 {
 "text": "lo",
-"start": 44.707,
-"end": 45.287,
+"start": 48.34,
+"end": 48.92,
 "speaker": "M"
 },
 {
 "text": "hago?",
-"start": 45.287,
-"end": 45.547,
+"start": 48.92,
+"end": 49.18,
 "speaker": "M"
 },
 {
 "text": "Claro",
-"start": 45.58,
-"end": 45.94,
-"speaker": "F"
+"start": 49.18,
+"end": 49.433,
+"speaker": "M"
 },
 {
 "text": "que",
-"start": 45.94,
-"end": 46.1,
+"start": 49.906,
+"end": 50.066,
 "speaker": "F"
 },
 {
 "text": "sí,",
-"start": 46.1,
-"end": 46.3,
+"start": 50.066,
+"end": 50.266,
 "speaker": "F"
 },
 {
 "text": "mira,",
-"start": 46.38,
-"end": 46.58,
+"start": 50.346,
+"end": 50.546,
 "speaker": "F"
 },
 {
 "text": "solamente",
-"start": 46.66,
-"end": 46.98,
+"start": 50.626,
+"end": 50.946,
 "speaker": "F"
 },
 {
 "text": "métete",
-"start": 46.98,
-"end": 47.44,
+"start": 50.946,
+"end": 51.406,
 "speaker": "F"
 },
 {
 "text": "a",
-"start": 47.44,
-"end": 47.68,
+"start": 51.406,
+"end": 51.646,
 "speaker": "F"
 },
 {
 "text": "App",
-"start": 47.68,
-"end": 47.96,
+"start": 51.646,
+"end": 51.926,
 "speaker": "F"
 },
 {
 "text": "Store",
-"start": 47.96,
-"end": 48.22,
+"start": 51.926,
+"end": 52.186,
 "speaker": "F"
 },
 {
 "text": "y",
-"start": 48.22,
-"end": 48.84,
+"start": 52.186,
+"end": 52.806,
 "speaker": "F"
 },
 {
 "text": "aquí",
-"start": 48.84,
-"end": 49.06,
+"start": 52.806,
+"end": 53.026,
 "speaker": "F"
 },
 {
 "text": "está",
-"start": 49.06,
-"end": 49.26,
+"start": 53.026,
+"end": 53.226,
 "speaker": "F"
 },
 {
 "text": "Yolapp",
-"start": 49.26,
-"end": 49.62,
+"start": 53.226,
+"end": 53.586,
 "speaker": "F"
 },
 {
 "text": "Ok.",
-"start": 49.773,
-"end": 50.373,
+"start": 54.206,
+"end": 54.806,
 "speaker": "M"
 },
 {
 "text": "Descargando…",
-"start": 50.48,
-"end": 51.08,
+"start": 55.28,
+"end": 55.88,
 "speaker": "M"
 },
 {
 "text": "¿Y",
-"start": 51.18,
-"end": 51.78,
+"start": 56.58,
+"end": 57.18,
 "speaker": "M"
 },
 {
 "text": "es",
-"start": 51.78,
-"end": 51.88,
+"start": 57.18,
+"end": 57.28,
 "speaker": "M"
 },
 {
 "text": "todo?",
-"start": 51.88,
-"end": 52.08,
+"start": 57.28,
+"end": 57.48,
 "speaker": "M"
 },
 {
 "text": "Es",
-"start": 52.193,
-"end": 52.413,
+"start": 57.66,
+"end": 57.88,
 "speaker": "F"
 },
 {
 "text": "todo",
-"start": 52.413,
-"end": 52.653,
+"start": 57.88,
+"end": 58.12,
 "speaker": "F"
 },
 {
 "text": "¿Sólo",
-"start": 52.667,
-"end": 53.094,
+"start": 58.133,
+"end": 58.56,
 "speaker": "M"
 },
 {
 "text": "comparto?",
-"start": 53.094,
-"end": 53.534,
+"start": 58.56,
+"end": 59.0,
 "speaker": "M"
 },
 {
 "text": "Sólo",
-"start": 53.614,
-"end": 53.954,
+"start": 59.08,
+"end": 59.42,
 "speaker": "F"
 },
 {
 "text": "compartes",
-"start": 53.954,
-"end": 54.414,
+"start": 59.42,
+"end": 59.88,
 "speaker": "F"
 },
 {
 "text": "¡Genial!",
-"start": 54.573,
-"end": 55.173,
+"start": 60.373,
+"end": 60.973,
 "speaker": "M"
 },
 {
 "text": "empezaremos",
-"start": 55.173,
-"end": 55.773,
+"start": 60.973,
+"end": 61.573,
 "speaker": "M"
 },
 {
 "text": "a",
-"start": 55.773,
-"end": 56.033,
+"start": 61.573,
+"end": 61.833,
 "speaker": "M"
 },
 {
 "text": "monetizar",
-"start": 56.033,
-"end": 56.467,
+"start": 61.833,
+"end": 62.267,
 "speaker": "M"
 },
 {
 "text": "¡Empieza",
-"start": 56.474,
-"end": 56.974,
+"start": 62.274,
+"end": 62.774,
 "speaker": "F"
 },
 {
 "text": "a",
-"start": 56.974,
-"end": 57.054,
+"start": 62.774,
+"end": 62.854,
 "speaker": "F"
 },
 {
 "text": "monetizar",
-"start": 57.054,
-"end": 57.474,
+"start": 62.854,
+"end": 63.274,
 "speaker": "F"
 },
 {
 "text": "desde",
-"start": 57.474,
-"end": 57.894,
+"start": 63.274,
+"end": 63.694,
 "speaker": "F"
 },
 {
 "text": "ya!",
-"start": 57.894,
-"end": 58.194,
+"start": 63.694,
+"end": 63.994,
 "speaker": "F"
 }
 ]

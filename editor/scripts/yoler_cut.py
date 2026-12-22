@@ -4,6 +4,10 @@ comisiones compartiendo causas de Yolapp.
 Petición del usuario: que se escuche fluido. Cada tramo es una frase entera; solo se quitan
 los huecos muertos ENTRE frases (y la repetición "te metes a Yolab, registras"). No se cortan
 pausas dentro de una frase.
+Corrección (borrador 2, "se ve cortado, muy abrupto"): cada frase se alarga 0,25 s al final
+y 0,10 s al principio para no comerse colas; si en el original dos frases seguidas estaban
+a menos de 0,6 s se dejan unidas tal cual, y si había más hueco se deja un respiro de ~0,35 s.
+Sin fundidos donde el audio es continuo.
 Uso (desde editor/): python3 scripts/yoler_cut.py
 Necesita work/v5/enh.wav y work/v5/faces.json. Escribe public/yoler/edit.mp4 y src/yoler/edit.json.
 """
@@ -66,7 +70,22 @@ def smooth_track(pts):
         arr[:, c] = np.convolve(pad, np.ones(n) / n, mode="valid")
     return [[round(float(r[0]), 2), round(float(r[1]), 4), round(float(r[2]), 4), round(float(r[3]), 4)] for r in arr]
 
-pieces = [(round(a * 30) / 30, round(b * 30) / 30, s, i) for i, (a, b, s) in enumerate(SEGMENTS)]
+HEAD, TAIL, JOIN = 0.10, 0.25, 0.6
+padded = []
+for i, (a, b, s_) in enumerate(SEGMENTS):
+    prev_b = SEGMENTS[i - 1][1] if i > 0 else -1
+    next_a = SEGMENTS[i + 1][0] if i + 1 < len(SEGMENTS) else 1e9
+    # unir con la siguiente si en el original iban seguidas (hueco corto y en orden)
+    if 0 <= next_a - b <= JOIN:
+        b2 = next_a
+    else:
+        b2 = min(b + TAIL, next_a) if next_a > b else b + TAIL
+    if i > 0 and 0 <= a - prev_b <= JOIN:
+        a2 = a  # ya viene pegada a la anterior
+    else:
+        a2 = max(a - HEAD, prev_b if 0 <= a - prev_b else a - HEAD)
+    padded.append((a2, b2, s_))
+pieces = [(round(a * 30) / 30, round(b * 30) / 30, s, i) for i, (a, b, s) in enumerate(padded)]
 spans, cuts, tracks, acc = [], [], {"F": [], "M": []}, 0.0
 for (a, b, spk, si) in pieces:
     spans.append({"start": round(acc, 3), "end": round(acc + b - a, 3), "src": a, "speaker": spk, "seg": si})
@@ -88,9 +107,12 @@ lst = []
 for i, (a, b, _, _) in enumerate(pieces):
     d = b - a
     out = f"{tmp}/p{i:02d}.mp4"
+    cont_in = i > 0 and abs(pieces[i - 1][1] - a) < 0.02
+    cont_out = i + 1 < len(pieces) and abs(pieces[i + 1][0] - b) < 0.02
+    af = ([] if cont_in else ["afade=t=in:d=0.06"]) + ([] if cont_out else [f"afade=t=out:st={d - 0.08:.3f}:d=0.08"])
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", SRC, "-ss", f"{a:.3f}", "-i", "work/v5/enh.wav", "-t", f"{d:.3f}",
                     "-map", "0:v:0", "-map", "1:a:0", "-vf", "fps=30,scale=1080:1920,setsar=1",
-                    "-af", f"afade=t=in:d=0.03,afade=t=out:st={d - 0.03:.3f}:d=0.03,aformat=channel_layouts=stereo,aresample=48000",
+                    "-af", ",".join(af + ["aformat=channel_layouts=stereo", "aresample=48000"]),
                     "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-c:a", "pcm_s16le", out], check=True)
     lst.append(f"file '{os.path.abspath(out)}'")
 open(f"{tmp}/list.txt", "w").write("\n".join(lst))
