@@ -30,6 +30,7 @@ import { LINA_DURATION, LinaReel } from "./lina/Reel";
 import { LINA2_DURATION, Lina2Reel } from "./lina2/Reel";
 import { YOLER_DURATION, YolerReel } from "./yoler/Reel";
 import { ABUELITOS_DURATION, AbuelitosReel } from "./abuelitos/Reel";
+import { DONATIVO_DURATION, DonativoReel } from "./donativo/Reel";
 import { CUENTA_DURATION, CuentaReel } from "./cuenta/Reel";
 import { FispalReel, REEL_DURATION } from "./fispal/Reel";
 import { BUSCAR_DURATION, BuscarReel } from "./buscar/Reel";
@@ -201,6 +202,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Lina2Reel" component={Lina2Reel} durationInFrames={LINA2_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="YolerReel" component={YolerReel} durationInFrames={YOLER_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="AbuelitosReel" component={AbuelitosReel} durationInFrames={ABUELITOS_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="DonativoReel" component={DonativoReel} durationInFrames={DONATIVO_DURATION} fps={30} width={1080} height={1920} />
     </>
   );
 };
