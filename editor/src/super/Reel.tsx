@@ -167,7 +167,7 @@ const EMOJIS: { e: string; src: number; x: number; y: number; size: number; rot:
   { e: "🛒", src: 0.94, x: 840, y: 240, size: 180, rot: 8 },
   { e: "👵", src: 4.18, x: 60, y: 240, size: 180, rot: -8 },
   { e: "👀", src: 6.68, x: 840, y: 240, size: 180, rot: 8 },
-  { e: "👋", src: 43.5, x: 840, y: 240, size: 180, rot: 8 },
+  { e: "👋", src: 45.4, x: 840, y: 240, size: 180, rot: 8 },
   { e: "🙏", src: 50.26, x: 60, y: 240, size: 180, rot: -8 },
 ] as { e: string; src: number; x: number; y: number; size: number; rot: number }[]).map((m) => ({ ...m, at: at(m.src) }));
 

@@ -1,7 +1,8 @@
 """Reel "Al súper para los abuelitos" (ref/video8.mp4): ella presenta, montaje de compras en el
 súper y cierre en selfie "gracias a sus donaciones".
 
-Tramos con su propia velocidad: lo hablado a 1×; el recorrido de compras a 1.6× (atempo: el
+Tramos con su propia velocidad (borrador 2: todo un 20 % más rápido, pedido del usuario): lo hablado
+a 1.2×; el recorrido de compras a 1.92× (atempo: el
 audio del súper se oye acelerado pero sin voz de ardilla, y más bajo para que mande la música).
 Uso (desde editor/): python3 scripts/super_cut.py
 Necesita work/v8/enh.wav. Escribe public/super/edit.mp4 y src/super/edit.json.
@@ -11,9 +12,9 @@ import json, os, subprocess
 SRC = "ref/video8.mp4"
 # (inicio, fin, velocidad, volumen, tipo)
 SEGMENTS = [
-    (0.00, 7.95, 1.0, 1.0, "voz"),  # "Venimos al supermercado para poder grabar todo lo que le compramos a los viejitos… Acompáñenme a ver qué tanto llevamos."
-    (7.95, 43.35, 1.6, 0.45, "compras"),  # recorrido: pañales ("hombre y mujer, ¿no?"), pasta, jabón, limpiadores, shampoo, toallitas, papel
-    (43.40, 52.30, 1.0, 1.0, "voz"),  # "Hola, venimos a comprar aquí en el súper los insumos para la casa de abuelitos en Mérida y todo gracias a sus donaciones. Así es."
+    (0.00, 7.95, 1.2, 1.0, "voz"),  # "Venimos al supermercado para poder grabar todo lo que le compramos a los viejitos… Acompáñenme a ver qué tanto llevamos."
+    (7.95, 43.35, 1.92, 0.45, "compras"),  # recorrido: pañales ("hombre y mujer, ¿no?"), pasta, jabón, limpiadores, shampoo, toallitas, papel
+    (44.06, 52.30, 1.2, 1.0, "voz"),  # (sin "Hola", que caía sobre el carrito) "venimos a comprar aquí en el súper los insumos para la casa de abuelitos en Mérida y todo gracias a sus donaciones. Así es."
 ]
 spans, acc = [], 0.0
 for i, (a, b, sp, vol, kind) in enumerate(SEGMENTS):

@@ -1,27 +1,27 @@
 {
- "duration": 38.975,
+ "duration": 31.929,
  "spans": [
   {
    "start": 0.0,
-   "end": 7.95,
+   "end": 6.625,
    "src": 0.0,
-   "speed": 1.0,
+   "speed": 1.2,
    "kind": "voz",
    "seg": 0
   },
   {
-   "start": 7.95,
-   "end": 30.075,
+   "start": 6.625,
+   "end": 25.062,
    "src": 7.95,
-   "speed": 1.6,
+   "speed": 1.92,
    "kind": "compras",
    "seg": 1
   },
   {
-   "start": 30.075,
-   "end": 38.975,
-   "src": 43.4,
-   "speed": 1.0,
+   "start": 25.062,
+   "end": 31.929,
+   "src": 44.06,
+   "speed": 1.2,
    "kind": "voz",
    "seg": 2
   }
