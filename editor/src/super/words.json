@@ -1,0 +1,320 @@
+[
+{
+"text": "Venimos",
+"start": 0.0,
+"end": 0.76,
+"speaker": "F"
+},
+{
+"text": "al",
+"start": 0.76,
+"end": 0.94,
+"speaker": "F"
+},
+{
+"text": "supermercado",
+"start": 0.94,
+"end": 1.7,
+"speaker": "F"
+},
+{
+"text": "para",
+"start": 1.7,
+"end": 1.94,
+"speaker": "F"
+},
+{
+"text": "poder",
+"start": 1.94,
+"end": 2.32,
+"speaker": "F"
+},
+{
+"text": "grabar",
+"start": 2.32,
+"end": 2.86,
+"speaker": "F"
+},
+{
+"text": "todo",
+"start": 2.86,
+"end": 3.02,
+"speaker": "F"
+},
+{
+"text": "lo",
+"start": 3.02,
+"end": 3.14,
+"speaker": "F"
+},
+{
+"text": "que",
+"start": 3.14,
+"end": 3.28,
+"speaker": "F"
+},
+{
+"text": "le",
+"start": 3.28,
+"end": 3.34,
+"speaker": "F"
+},
+{
+"text": "compramos",
+"start": 3.34,
+"end": 3.88,
+"speaker": "F"
+},
+{
+"text": "a",
+"start": 3.88,
+"end": 4.06,
+"speaker": "F"
+},
+{
+"text": "los",
+"start": 4.06,
+"end": 4.18,
+"speaker": "F"
+},
+{
+"text": "viejitos",
+"start": 4.18,
+"end": 4.6,
+"speaker": "F"
+},
+{
+"text": "para",
+"start": 4.6,
+"end": 5.04,
+"speaker": "F"
+},
+{
+"text": "la",
+"start": 5.04,
+"end": 5.36,
+"speaker": "F"
+},
+{
+"text": "causa",
+"start": 5.36,
+"end": 5.6,
+"speaker": "F"
+},
+{
+"text": "hogar.",
+"start": 5.6,
+"end": 6.02,
+"speaker": "F"
+},
+{
+"text": "Acompáñenme",
+"start": 6.68,
+"end": 7.1,
+"speaker": "F"
+},
+{
+"text": "a",
+"start": 7.1,
+"end": 7.14,
+"speaker": "F"
+},
+{
+"text": "ver",
+"start": 7.14,
+"end": 7.24,
+"speaker": "F"
+},
+{
+"text": "qué",
+"start": 7.24,
+"end": 7.4,
+"speaker": "F"
+},
+{
+"text": "tanto",
+"start": 7.4,
+"end": 7.52,
+"speaker": "F"
+},
+{
+"text": "llevamos.",
+"start": 7.52,
+"end": 7.86,
+"speaker": "F"
+},
+{
+"text": "Hombre",
+"start": 8.969,
+"end": 9.231,
+"speaker": "F"
+},
+{
+"text": "y",
+"start": 9.231,
+"end": 9.269,
+"speaker": "F"
+},
+{
+"text": "mujer,",
+"start": 9.269,
+"end": 9.444,
+"speaker": "F"
+},
+{
+"text": "¿no?",
+"start": 9.506,
+"end": 9.606,
+"speaker": "F"
+},
+{
+"text": "Hola,",
+"start": 30.175,
+"end": 30.695,
+"speaker": "F"
+},
+{
+"text": "venimos",
+"start": 30.775,
+"end": 31.115,
+"speaker": "F"
+},
+{
+"text": "a",
+"start": 31.115,
+"end": 31.275,
+"speaker": "F"
+},
+{
+"text": "comprar",
+"start": 31.275,
+"end": 31.535,
+"speaker": "F"
+},
+{
+"text": "aquí",
+"start": 31.535,
+"end": 31.795,
+"speaker": "F"
+},
+{
+"text": "en",
+"start": 31.795,
+"end": 31.895,
+"speaker": "F"
+},
+{
+"text": "el",
+"start": 31.895,
+"end": 32.015,
+"speaker": "F"
+},
+{
+"text": "súper",
+"start": 32.015,
+"end": 32.335,
+"speaker": "F"
+},
+{
+"text": "los",
+"start": 32.335,
+"end": 32.915,
+"speaker": "F"
+},
+{
+"text": "insumos",
+"start": 32.915,
+"end": 33.835,
+"speaker": "F"
+},
+{
+"text": "para",
+"start": 33.835,
+"end": 34.135,
+"speaker": "F"
+},
+{
+"text": "la",
+"start": 34.135,
+"end": 34.455,
+"speaker": "F"
+},
+{
+"text": "casa",
+"start": 34.455,
+"end": 34.715,
+"speaker": "F"
+},
+{
+"text": "de",
+"start": 34.715,
+"end": 35.215,
+"speaker": "F"
+},
+{
+"text": "abuelitos",
+"start": 35.215,
+"end": 35.975,
+"speaker": "F"
+},
+{
+"text": "en",
+"start": 35.975,
+"end": 36.155,
+"speaker": "F"
+},
+{
+"text": "Mérida",
+"start": 36.155,
+"end": 36.515,
+"speaker": "F"
+},
+{
+"text": "y",
+"start": 36.515,
+"end": 36.695,
+"speaker": "F"
+},
+{
+"text": "todo",
+"start": 36.695,
+"end": 36.935,
+"speaker": "F"
+},
+{
+"text": "gracias",
+"start": 36.935,
+"end": 37.175,
+"speaker": "F"
+},
+{
+"text": "a",
+"start": 37.175,
+"end": 37.515,
+"speaker": "F"
+},
+{
+"text": "sus",
+"start": 37.515,
+"end": 37.615,
+"speaker": "F"
+},
+{
+"text": "donaciones.",
+"start": 37.615,
+"end": 38.135,
+"speaker": "F"
+},
+{
+"text": "Así",
+"start": 38.295,
+"end": 38.515,
+"speaker": "F"
+},
+{
+"text": "es.",
+"start": 38.515,
+"end": 38.715,
+"speaker": "F"
+}
+]
